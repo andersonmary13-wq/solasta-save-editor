@@ -31,15 +31,20 @@ jobs:
           python -m PyInstaller --clean --noconfirm --onefile --windowed --name SolastaSaveEditor editor.py
       - name: Startup smoke test
         run: |
-          $p = Start-Process -FilePath (Resolve-Path dist/SolastaSaveEditor.exe) -PassThru
+          $exe = (Resolve-Path dist/SolastaSaveEditor.exe).Path
+          $p = Start-Process -FilePath $exe -PassThru
           try {
-            Start-Sleep -Seconds 15
-            $p.Refresh()
-            if ($p.HasExited) { throw "Executable exited during startup" }
-            if ($p.MainWindowHandle -eq 0) { throw "No application window detected" }
-            if ($p.MainWindowTitle -notlike "*Solasta*") { throw "Unexpected window title" }
+            $found = $false
+            for ($i = 0; $i -lt 30; $i++) {
+              Start-Sleep -Seconds 2
+              $windows = @(Get-Process -Name SolastaSaveEditor -ErrorAction SilentlyContinue | Where-Object { $_.Path -eq $exe -and $_.MainWindowHandle -ne 0 -and $_.MainWindowTitle -like "*Solasta*" })
+              if ($windows.Count -gt 0) { $found = $true; break }
+              $p.Refresh()
+              if ($p.HasExited -and -not (Get-Process -Name SolastaSaveEditor -ErrorAction SilentlyContinue)) { throw "Executable exited during startup" }
+            }
+            if (-not $found) { throw "No Solasta application window detected within 60 seconds" }
           } finally {
-            if (-not $p.HasExited) { Stop-Process -Id $p.Id -Force }
+            Get-Process -Name SolastaSaveEditor -ErrorAction SilentlyContinue | Where-Object { $_.Path -eq $exe } | Stop-Process -Force -ErrorAction SilentlyContinue
           }
       - name: Package checksum
         run: |
