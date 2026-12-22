@@ -1,0 +1,55 @@
+name: Build Windows executable
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/build-windows.yml'
+permissions:
+  contents: read
+jobs:
+  build:
+    runs-on: windows-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          architecture: x64
+      - name: Public regression tests
+        run: |
+          python test_i18n.py
+          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+          python -m compileall -q .
+      - name: Build executable
+        run: |
+          python -m pip install pyinstaller==6.11.1
+          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+          python -m PyInstaller --clean --noconfirm --onefile --windowed --name SolastaSaveEditor editor.py
+      - name: Startup smoke test
+        run: |
+          $p = Start-Process -FilePath (Resolve-Path dist/SolastaSaveEditor.exe) -PassThru
+          try {
+            Start-Sleep -Seconds 15
+            $p.Refresh()
+            if ($p.HasExited) { throw "Executable exited during startup" }
+            if ($p.MainWindowHandle -eq 0) { throw "No application window detected" }
+            if ($p.MainWindowTitle -notlike "*Solasta*") { throw "Unexpected window title" }
+          } finally {
+            if (-not $p.HasExited) { Stop-Process -Id $p.Id -Force }
+          }
+      - name: Package checksum
+        run: |
+          $hash = (Get-FileHash dist/SolastaSaveEditor.exe -Algorithm SHA256).Hash.ToLower()
+          "$hash  SolastaSaveEditor.exe" | Set-Content -Encoding ascii dist/SHA256SUMS.txt
+          Copy-Item LICENSE dist/LICENSE
+      - uses: actions/upload-artifact@v4
+        with:
+          name: SolastaSaveEditor-Windows-x64
+          path: |
+            dist/SolastaSaveEditor.exe
+            dist/SHA256SUMS.txt
+            dist/LICENSE
+          if-no-files-found: error
