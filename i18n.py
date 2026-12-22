@@ -1,14 +1,21 @@
 """Presentation translations; never translate serialized definition names or GUIDs."""
+
 import os, re
-LANG = os.environ.get('SOLASTA_LANG', 'en')
-if LANG not in ('en','pt'): LANG='en'
+
+LANG = os.environ.get("SOLASTA_LANG", "en")
+if LANG not in ("en", "pt"):
+    LANG = "en"
+
+
 def set_language(lang):
     global LANG
-    if lang not in ('en','pt'): raise ValueError('Unsupported language')
-    LANG=lang
+    if lang not in ("en", "pt"):
+        raise ValueError("Unsupported language")
+    LANG = lang
+
 
 # Each line is a Portuguese UI message and its English equivalent. Internal IDs stay unchanged.
-_PAIRS = '''
+_PAIRS = """
 Abrir save|Open save
 Restaurar tela|Reset edits
 Comparar saves|Compare saves
@@ -239,37 +246,85 @@ Saqueadores|Scavengers
 Torre do Conhecimento|Tower of Knowledge
 Mochila|Backpack
 Equipado|Equipped
-'''
-TRANSLATIONS=dict(line.split('|',1) for line in _PAIRS.strip().splitlines())
-TRANSLATIONS.update({
-'XP não altera nível diretamente. PV: apenas cura de heróis vivos; altere atributos e cure em exportações separadas.\nModo avançado aumenta o limite natural sem apagar aumentos dos manuais. Equipamentos podem alterar o valor efetivo.':'XP does not directly change level. HP restoration is for living heroes; edit abilities and heal in separate exports.\nAdvanced mode raises natural limits without removing manual bonuses. Equipment can alter effective values.',
-'\n\nNovo save e backup. Teste no jogo.':'\n\nNew save and backup. Test in game.',
-'\nNenhum save exportado. A fila foi preservada.':'\nNo save exported. The queue was preserved.',
-' - Editado':' - Edited',
-})
+"""
+TRANSLATIONS = dict(line.split("|", 1) for line in _PAIRS.strip().splitlines())
+TRANSLATIONS.update(
+    {
+        "XP não altera nível diretamente. PV: apenas cura de heróis vivos; altere atributos e cure em exportações separadas.\nModo avançado aumenta o limite natural sem apagar aumentos dos manuais. Equipamentos podem alterar o valor efetivo.": "XP does not directly change level. HP restoration is for living heroes; edit abilities and heal in separate exports.\nAdvanced mode raises natural limits without removing manual bonuses. Equipment can alter effective values.",
+        "\n\nNovo save e backup. Teste no jogo.": "\n\nNew save and backup. Test in game.",
+        "\nNenhum save exportado. A fila foi preservada.": "\nNo save exported. The queue was preserved.",
+        " - Editado": " - Edited",
+    }
+)
 # For dynamic messages only, translate distinctive phrases, never internal names.
-_FRAGMENTS={
-' heróis  |  ':' heroes  |  ',' | PV ':' | HP ','Nível ':'Level ','Limite de edição: ':'Edit limit: ',
-'Itens pendentes: ':'Pending items: ',' itens':' items',' no personagem. Espaço para mais ':' on character. Room for ', ' nas pilhas atuais.':' more in existing stacks.',
-': pode criar 1 unidade na mochila (':': can create 1 unit in backpack (','). Exporte uma cópia e teste no jogo.':'). Export a copy and test in game.',
-': já pertence ao personagem. Nenhuma pilha editável com espaço livre.':': already owned. No editable stack with free capacity.',
-': o personagem não possui este item. Sem modelo compatível para criar nesta versão.':': not owned. No compatible creation template in this version.',
-'Quantas unidades deseja acrescentar? (1 a ':'How many units to add? (1 to ','. Exporte novo save para aplicar.':'. Export a new save to apply.',
-': informe um número inteiro.':': enter an integer.', ' fora do intervalo 1–':' outside range 1–',' Marque “Modo avançado”.':' Enable advanced mode.',': valor ':': value ',
-'Não suportado: ':'Unsupported: ',': excluir a instância e toda a pilha? Itens equipados ou de missão podem ter referências externas.':': delete the entire instance and stack? Equipped or quest items may have external references.',
-' — 1 a ':' — 1 to ',': restaurar PV':': restore HP',': limite de ':': limit of ',': adicionar ':': add ','Excluir item ':'Delete item ',
-'\n... mais ':'\n... and ',' alterações':' edits','Save exportado e relido.':'Save exported and re-read.','Teste no jogo.':'Test in game.','Exportado: ':'Exported: ',
-'no grupo':'in party','referência externa':'external reference','\nSem GUID: ':'\nMissing GUID: ',': todas as ':': all ',
-' definições disponíveis já foram aprendidas ou estão na fila.':' available definitions are already learned or queued.', ' definições disponíveis?':' available definitions?', ' novas definições na fila.':' new definitions queued.',
-' vínculos de objetos identificados como incompatíveis? Os itens não serão excluídos. Itens desconhecidos não serão alterados.':' attunements on known incompatible items? Items will not be deleted. Unknown items are not changed.',
-': limpar vínculo de ':': clear attunement on ', '/18 definições de perícias conhecidas. O botão inclui todas as disponíveis, não inventa GUIDs. Importe outros saves para completar.':'/18 known skill definitions. The button adds all available definitions, without inventing GUIDs. Import other saves to complete the list.',
-'Sintonizado: ':'Attuned: ','Na fila: ':'Queued: ','Pendente: ':'Pending: ',' — já está na fila.':' — already queued.',' — já possui; nada acrescentado.':' — already owned; nothing added.',
-': reputação ':': reputation ',': XP para nível ':': XP for level ',': talento ':': feat ',': perícia ':': skill ',' (registro)':' (record)',' (definição manual)':' (manual definition)',
-': sintonizar ':': attune ',': dessintonizar ':': unattune ','Remover ':'Remove ', 'Moeda ':'Currency ','PV atuais: ':'Current HP: ','Herói adicionado/removido: ':'Hero added/removed: ','Inventário não comparável: ':'Inventory not comparable: ','Bytes diferentes (descompactados): ':'Different uncompressed bytes: ','Tamanho descompactado: ':'Uncompressed size: ',' bytes; offsets não comparáveis diretamente.':' bytes; offsets cannot be compared directly.', 'Comparação semântica parcial; não abrange todos os estados, missões ou objetos do mundo.':'Partial semantic comparison; does not cover all states, quests or world objects.',
-'Novo save e backup.':'New save and backup.','Nenhum save exportado. A fila foi preservada.':'No save exported. The queue was preserved.',
+_FRAGMENTS = {
+    " heróis  |  ": " heroes  |  ",
+    " | PV ": " | HP ",
+    "Nível ": "Level ",
+    "Limite de edição: ": "Edit limit: ",
+    "Itens pendentes: ": "Pending items: ",
+    " itens": " items",
+    " no personagem. Espaço para mais ": " on character. Room for ",
+    " nas pilhas atuais.": " more in existing stacks.",
+    ": pode criar 1 unidade na mochila (": ": can create 1 unit in backpack (",
+    "). Exporte uma cópia e teste no jogo.": "). Export a copy and test in game.",
+    ": já pertence ao personagem. Nenhuma pilha editável com espaço livre.": ": already owned. No editable stack with free capacity.",
+    ": o personagem não possui este item. Sem modelo compatível para criar nesta versão.": ": not owned. No compatible creation template in this version.",
+    "Quantas unidades deseja acrescentar? (1 a ": "How many units to add? (1 to ",
+    ". Exporte novo save para aplicar.": ". Export a new save to apply.",
+    ": informe um número inteiro.": ": enter an integer.",
+    " fora do intervalo 1–": " outside range 1–",
+    " Marque “Modo avançado”.": " Enable advanced mode.",
+    ": valor ": ": value ",
+    "Não suportado: ": "Unsupported: ",
+    ": excluir a instância e toda a pilha? Itens equipados ou de missão podem ter referências externas.": ": delete the entire instance and stack? Equipped or quest items may have external references.",
+    " — 1 a ": " — 1 to ",
+    ": restaurar PV": ": restore HP",
+    ": limite de ": ": limit of ",
+    ": adicionar ": ": add ",
+    "Excluir item ": "Delete item ",
+    "\n... mais ": "\n... and ",
+    " alterações": " edits",
+    "Save exportado e relido.": "Save exported and re-read.",
+    "Teste no jogo.": "Test in game.",
+    "Exportado: ": "Exported: ",
+    "no grupo": "in party",
+    "referência externa": "external reference",
+    "\nSem GUID: ": "\nMissing GUID: ",
+    ": todas as ": ": all ",
+    " definições disponíveis já foram aprendidas ou estão na fila.": " available definitions are already learned or queued.",
+    " definições disponíveis?": " available definitions?",
+    " novas definições na fila.": " new definitions queued.",
+    " vínculos de objetos identificados como incompatíveis? Os itens não serão excluídos. Itens desconhecidos não serão alterados.": " attunements on known incompatible items? Items will not be deleted. Unknown items are not changed.",
+    ": limpar vínculo de ": ": clear attunement on ",
+    "/18 definições de perícias conhecidas. O botão inclui todas as disponíveis, não inventa GUIDs. Importe outros saves para completar.": "/18 known skill definitions. The button adds all available definitions, without inventing GUIDs. Import other saves to complete the list.",
+    "Sintonizado: ": "Attuned: ",
+    "Na fila: ": "Queued: ",
+    "Pendente: ": "Pending: ",
+    " — já está na fila.": " — already queued.",
+    " — já possui; nada acrescentado.": " — already owned; nothing added.",
+    ": reputação ": ": reputation ",
+    ": XP para nível ": ": XP for level ",
+    ": talento ": ": feat ",
+    ": perícia ": ": skill ",
+    " (registro)": " (record)",
+    " (definição manual)": " (manual definition)",
+    ": sintonizar ": ": attune ",
+    ": dessintonizar ": ": unattune ",
+    "Remover ": "Remove ",
+    "Moeda ": "Currency ",
+    "PV atuais: ": "Current HP: ",
+    "Herói adicionado/removido: ": "Hero added/removed: ",
+    "Inventário não comparável: ": "Inventory not comparable: ",
+    "Bytes diferentes (descompactados): ": "Different uncompressed bytes: ",
+    "Tamanho descompactado: ": "Uncompressed size: ",
+    " bytes; offsets não comparáveis diretamente.": " bytes; offsets cannot be compared directly.",
+    "Comparação semântica parcial; não abrange todos os estados, missões ou objetos do mundo.": "Partial semantic comparison; does not cover all states, quests or world objects.",
+    "Novo save e backup.": "New save and backup.",
+    "Nenhum save exportado. A fila foi preservada.": "No save exported. The queue was preserved.",
 }
 # Diagnostics shown by the existing binary editor.
-_DIAGNOSTICS='''
+_DIAGNOSTICS = """
 Alteração fora dos campos autorizados.|Edit outside authorized fields.
 Atributo duplicado ou inválido|Duplicate or invalid attribute
 Atributo truncado|Truncated attribute
@@ -355,35 +410,90 @@ Nome longo|Long name
 Personagem inválido|Invalid character
 Mochila cheia. Libere um espaço no jogo.|Backpack full. Free a slot in game.
 Não foi encontrado um par de IDs livres após 4096 tentativas. Nenhum save exportado.|No free ID pair found after 4096 attempts. No save exported.
-'''
-_FRAGMENTS.update(dict(line.split('|',1) for line in _DIAGNOSTICS.strip().splitlines()))
+"""
+_FRAGMENTS.update(
+    dict(line.split("|", 1) for line in _DIAGNOSTICS.strip().splitlines())
+)
+
+
 # Exact names are converted at the presentation boundary, never in save fields.
 def tr(value):
-    if LANG=='pt' or not isinstance(value,str): return value
-    if value in TRANSLATIONS:return TRANSLATIONS[value]
+    if LANG == "pt" or not isinstance(value, str):
+        return value
+    if value in TRANSLATIONS:
+        return TRANSLATIONS[value]
     # Single pass prevents cascading replacements.
-    return _PATTERN.sub(lambda m:_FRAGMENTS[m.group(0)],value)
-_PATTERN=re.compile('|'.join(re.escape(k) for k in sorted(_FRAGMENTS,key=len,reverse=True)))
+    return _PATTERN.sub(lambda m: _FRAGMENTS[m.group(0)], value)
+
+
+_PATTERN = re.compile(
+    "|".join(re.escape(k) for k in sorted(_FRAGMENTS, key=len, reverse=True))
+)
+
+
 def display_internal(name):
-    name=name.replace('_',' ')
-    name=re.sub(r'(?<=[a-z0-9])(?=[A-Z])',' ',name)
-    name=re.sub(r'(?<=[A-Za-z])(?=\+\d)',' ',name)
-    return ' '.join(name.split())
+    name = name.replace("_", " ")
+    name = re.sub(r"(?<=[a-z0-9])(?=[A-Z])", " ", name)
+    name = re.sub(r"(?<=[A-Za-z])(?=\+\d)", " ", name)
+    return " ".join(name.split())
+
 
 def risk_warning():
-    if LANG=='pt':return 'RECURSOS EXPERIMENTAIS: testes limitados não garantem segurança futura. Missões, magias, perícias, talentos, proficiências, sintonização e recursos de classe podem causar bugs mais adiante, inclusive bloquear a campanha. Mantenha backups separados e teste em outro slot.'
-    return 'EXPERIMENTAL FEATURES: limited tests do not guarantee future safety. Quest, spell, skill, feat, proficiency, attunement and class-specific edits may cause delayed bugs or block campaign progression. Keep separate backups and test in another slot.'
+    if LANG == "pt":
+        return "RECURSOS EXPERIMENTAIS: testes limitados não garantem segurança futura. Missões, magias, perícias, talentos, proficiências, sintonização e recursos de classe podem causar bugs mais adiante, inclusive bloquear a campanha. Mantenha backups separados e teste em outro slot."
+    return "EXPERIMENTAL FEATURES: limited tests do not guarantee future safety. Quest, spell, skill, feat, proficiency, attunement and class-specific edits may cause delayed bugs or block campaign progression. Keep separate backups and test in another slot."
+
+
 def tr_values(values):
     return tuple(tr(x) for x in values)
-def tr_filetypes(values):
-    return [(tr(label),pattern) for label,pattern in values]
 
-TRANSLATIONS.update({'Antiquaristas':'Antiquarians','Principado de Masgarth':'Principality of Masgarth','Catadores':'Scavengers','—':'—','Campo':'Field'})
+
+def tr_filetypes(values):
+    return [(tr(label), pattern) for label, pattern in values]
+
+
+TRANSLATIONS.update(
+    {
+        "Antiquaristas": "Antiquarians",
+        "Principado de Masgarth": "Principality of Masgarth",
+        "Catadores": "Scavengers",
+        "—": "—",
+        "Campo": "Field",
+    }
+)
 # Phrase translation for compound labels; omit short ambiguous words and internal identifiers.
-_FRAGMENTS.update({k:v for k,v in TRANSLATIONS.items() if len(k)>=8 and any(c in k for c in (' ','ã','ç','é','ó','í','ê','ú','á'))})
-_PATTERN=re.compile('|'.join(re.escape(k) for k in sorted(_FRAGMENTS,key=len,reverse=True)))
+_FRAGMENTS.update(
+    {
+        k: v
+        for k, v in TRANSLATIONS.items()
+        if len(k) >= 8
+        and any(c in k for c in (" ", "ã", "ç", "é", "ó", "í", "ê", "ú", "á"))
+    }
+)
+_PATTERN = re.compile(
+    "|".join(re.escape(k) for k in sorted(_FRAGMENTS, key=len, reverse=True))
+)
+
 
 def feature_warning(kind):
-    en=("Observed in game; not tested throughout the campaign.","Partial: XP editing does not grant levels or class choices directly.","Experimental: feat effects and later level-up interactions are unverified.","Partial: an off-class spell appeared in a repertoire; casting and later progression are not fully tested.","Partial: proficiency edits observed; class progression and all equipment combinations unverified.","Partial: trained skills observed; not all skill definitions are available or tested.","Experimental: more than three effective attunements are not proven.","High risk: delayed quest locks, missed rewards or broken events are possible.")
-    pt=("Observado no jogo; não testado em toda a campanha.","Parcial: editar XP não concede níveis ou escolhas de classe diretamente.","Experimental: efeitos dos talentos e progressão posterior não validados.","Parcial: magia de outra classe apareceu no repertório; conjuração e progressão não foram testadas integralmente.","Parcial: proficiências observadas; progressão e todas as combinações de equipamento não validadas.","Parcial: perícias treinadas observadas; nem todas as definições estão disponíveis ou testadas.","Experimental: mais de três sintonizações efetivas não comprovadas.","Alto risco: possíveis bloqueios posteriores, recompensas perdidas ou eventos quebrados.")
-    return (en if LANG=='en' else pt)[kind]
+    en = (
+        "Observed in game; not tested throughout the campaign.",
+        "Partial: XP editing does not grant levels or class choices directly.",
+        "Experimental: feat effects and later level-up interactions are unverified.",
+        "Partial: an off-class spell appeared in a repertoire; casting and later progression are not fully tested.",
+        "Partial: proficiency edits observed; class progression and all equipment combinations unverified.",
+        "Partial: trained skills observed; not all skill definitions are available or tested.",
+        "Experimental: more than three effective attunements are not proven.",
+        "High risk: delayed quest locks, missed rewards or broken events are possible.",
+    )
+    pt = (
+        "Observado no jogo; não testado em toda a campanha.",
+        "Parcial: editar XP não concede níveis ou escolhas de classe diretamente.",
+        "Experimental: efeitos dos talentos e progressão posterior não validados.",
+        "Parcial: magia de outra classe apareceu no repertório; conjuração e progressão não foram testadas integralmente.",
+        "Parcial: proficiências observadas; progressão e todas as combinações de equipamento não validadas.",
+        "Parcial: perícias treinadas observadas; nem todas as definições estão disponíveis ou testadas.",
+        "Experimental: mais de três sintonizações efetivas não comprovadas.",
+        "Alto risco: possíveis bloqueios posteriores, recompensas perdidas ou eventos quebrados.",
+    )
+    return (en if LANG == "en" else pt)[kind]
