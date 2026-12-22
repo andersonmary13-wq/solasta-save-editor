@@ -117,13 +117,14 @@ class Save:
         need(p==ce,'Tesouro inconsistente.')
         self.coin_values=[i(b,k) for k in self.coins]
 
-    def ability_plan(self,a,target,advanced=False):
+    def ability_plan(self,a,target,advanced=False,natural_cap=None):
         """Natural target, including racial bonuses, excluding temporary gear effects.
         Never infer a negative bonus from a previously capped current value.
         Raise caps in the same direction as the in-game manuals; never lower existing caps.
         """
         need(type(target) is int and 1<=target<=(30 if advanced else 20),'Valor fora do intervalo permitido.')
-        cap=max(a['editable'],target) if advanced else a['editable']
+        need(natural_cap is None or (advanced and type(natural_cap) is int and 30<=natural_cap<=40),'Invalid experimental natural cap.')
+        cap=max(a['editable'],target,natural_cap or 0) if advanced else a['editable']
         maximum=a['max']+cap-a['editable']
         if advanced or a['base_value']>a['editable'] or a['value']>=a['editable'] or a['editable']>20:
             b=self.data; start=a['children_start']; end=a['children_end']; bonus=0
@@ -147,7 +148,8 @@ class Save:
         need(a['min']<=base<=min(cap,maximum),'Valor-base fora dos limites após considerar os bônus raciais.')
         return base,cap,maximum
 
-    def edit(self,changes=None,coin=None,new_name=None,*,coins=None,quantities=None,heal=(),advanced=False):
+    def edit(self,changes=None,coin=None,new_name=None,*,coins=None,quantities=None,heal=(),advanced=False,natural_cap=None):
+        need(natural_cap is None or (advanced and type(natural_cap) is int and 30<=natural_cap<=40),'Invalid experimental natural cap.')
         changes=changes or {}; b=bytearray(self.data); allowed=set()
         def set_i(p,v):
             need(type(v) is int and -2147483648<=v<=2147483647,'Valor inteiro inválido.'); struct.pack_into('<i',b,p,v); allowed.update(range(p,p+4))
@@ -155,10 +157,10 @@ class Save:
             need(type(idx) is int and 0<=idx<len(self.heroes),'Herói inválido.'); attrs=self.heroes[idx]['attrs']; dirty=False
             for key,target in vals.items():
                 need(key in FIELDS and type(target) is int,'Campo não editável ou valor inválido.'); a=attrs[key]
-                if target==a['value'] and not (key in ABILITIES and advanced and target>a['editable']): continue
+                if target==a['value'] and not (key in ABILITIES and advanced and max(target,natural_cap or 0)>a['editable']): continue
                 delta=a['value']-a['base_value']; base=target-delta
                 if key in ABILITIES:
-                    base,cap,maximum=self.ability_plan(a,target,advanced); dirty=True
+                    base,cap,maximum=self.ability_plan(a,target,advanced,natural_cap); dirty=True
                     if cap!=a['editable']:
                         set_i(a['editable_pos'],cap);set_i(a['max_pos'],maximum)
                 else: need(a['min']<=target<=a['max'] and a['min']<=base<=a['max'],'XP fora dos limites do save.')
@@ -186,9 +188,10 @@ class Save:
         for idx,vals in changes.items():
             need(all(check.heroes[idx]['attrs'][k]['value']==v for k,v in vals.items()),'Falha ao reler atributos.')
             for k,v in vals.items():
-                if k in ABILITIES and advanced and v>self.heroes[idx]['attrs'][k]['editable']:
+                if k in ABILITIES and advanced and max(v,natural_cap or 0)>self.heroes[idx]['attrs'][k]['editable']:
                     old=self.heroes[idx]['attrs'][k];new=check.heroes[idx]['attrs'][k]
-                    need(new['editable']==v and new['max']==old['max']+v-old['editable'],'Falha ao reler limites de atributos.')
+                    expected=max(v,natural_cap or 0)
+                    need(new['editable']==expected and new['max']==old['max']+expected-old['editable'],'Falha ao reler limites de atributos.')
         if coin is not None: need(check.coin_values[1]==coin,'Falha ao reler tesouro.')
         for j,v in coins.items(): need(check.coin_values[j]==v,'Falha ao reler moeda')
         for (idx,guid),v in quantities.items():

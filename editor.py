@@ -17,7 +17,7 @@ def display(name):return f'{friendly(name)} ({name})' if friendly(name)!=name el
 class App:
     def __init__(self,root):
         self.root=root;root.title(tr('Solasta Save Editor | v0.5.3 preview'));root.geometry('1120x770');root.minsize(920,660)
-        self.s=None;self.src=None;self.advanced=tk.BooleanVar(value=False);self.quantities={};self.ability_controls=[]
+        self.s=None;self.src=None;self.advanced=tk.BooleanVar(value=False);self.natural_cap=tk.BooleanVar(value=False);self.quantities={};self.ability_controls=[]
         style=ttk.Style(root);style.theme_use('clam');style.configure('Head.TLabel',font=('Segoe UI',19,'bold'));style.configure('TButton',padding=6);style.configure('TNotebook.Tab',padding=(12,7))
         main=ttk.Frame(root,padding=16);main.pack(fill='both',expand=True);self.main=main
         language=ttk.Frame(main);language.pack(fill='x')
@@ -39,10 +39,10 @@ class App:
         # Rebuild only the presentation, preserving all staged edits and the source bytes.
         source,save=self.src,self.s
         if save is not None:
-            state=dict(advanced=self.advanced.get(),values={j:{k:v.get() for k,v in vs.items()} for j,vs in self.vars.items()},heals={j:v.get() for j,v in self.heals.items()},coins={j:v.get() for j,v in self.coins.items()},quantities=dict(self.quantities),items=list(self.pending_items),removals=list(self.removals),queue=list(self.extra.queue),donors=list(self.extra.donors),tab=self.notebook.index(self.notebook.select()),hero=self.extra.hero.current(),kind=self.extra.kind.current(),internal=self.extra.show_internal.get(),auto=self.extra.auto_spell.get(),cat_hero=self.cat_hero.current(),cat_category=self.cat_category.current(),cat_query=self.cat_query.get(),cat_available=self.cat_available.get(),filter=self.filter.get(),advanced_query=self.extra.query.get())
+            state=dict(natural_cap=self.natural_cap.get(),advanced=self.advanced.get(),values={j:{k:v.get() for k,v in vs.items()} for j,vs in self.vars.items()},heals={j:v.get() for j,v in self.heals.items()},coins={j:v.get() for j,v in self.coins.items()},quantities=dict(self.quantities),items=list(self.pending_items),removals=list(self.removals),queue=list(self.extra.queue),donors=list(self.extra.donors),tab=self.notebook.index(self.notebook.select()),hero=self.extra.hero.current(),kind=self.extra.kind.current(),internal=self.extra.show_internal.get(),auto=self.extra.auto_spell.get(),cat_hero=self.cat_hero.current(),cat_category=self.cat_category.current(),cat_query=self.cat_query.get(),cat_available=self.cat_available.get(),filter=self.filter.get(),advanced_query=self.extra.query.get())
         self.main.destroy();set_language(lang);self.__init__(self.root)
         if save is not None:
-            self.src,self.s=source,save;self.reset();self.advanced.set(state['advanced']);self.update_ability_limits()
+            self.src,self.s=source,save;self.reset();self.advanced.set(state['advanced']);self.natural_cap.set(state['natural_cap']);self.update_ability_limits()
             for j,vs in state['values'].items():
                 for k,v in vs.items():self.vars[j][k].set(v)
             for j,v in state['heals'].items():self.heals[j].set(v)
@@ -59,7 +59,7 @@ class App:
         except Exception as e:messagebox.showerror(tr('Falha ao abrir'),tr(str(e)));return
         self.s=s;self.src=Path(p);self.reset();[b.config(state='normal') for b in self.buttons];self.status.set(tr('Save lido. Nenhum arquivo foi alterado.'))
     def reset(self):
-        self.advanced.set(False);self.quantities={};self.pending_items=[];self.removals=[];self.draw()
+        self.advanced.set(False);self.natural_cap.set(False);self.quantities={};self.pending_items=[];self.removals=[];self.draw()
     def draw(self):
         for w in self.body.winfo_children():w.destroy()
         s=self.s;self.vars={};self.heals={};self.coins={};self.ability_controls=[];self.info.set(tr(f'{self.src.name}  |  {len(s.heroes)} heróis  |  {s.location}'))
@@ -68,6 +68,7 @@ class App:
         ttk.Checkbutton(top,text=tr('Modo avançado: até 30'),variable=self.advanced,command=self.update_ability_limits).pack(side='left')
         self.all30=ttk.Button(top,text=tr('Todos os atributos em 30'),command=lambda:self.fill(30));self.all30.pack(side='right')
         ttk.Button(top,text=tr('Todos os atributos em 20'),command=lambda:self.fill(20)).pack(side='right',padx=5);ttk.Button(top,text=tr('Restaurar todos os PV'),command=lambda:[v.set(True) for v in self.heals.values()]).pack(side='right',padx=5)
+        ttk.Checkbutton(f,text=tr('Limite natural 40 (experimental; todos os heróis)'),variable=self.natural_cap,command=self.enable_natural_cap).pack(anchor='w')
         grid=ttk.Frame(f);grid.pack(fill='x',pady=14)
         ttk.Label(grid,text=tr('Campo')).grid(row=0,column=0,sticky='w')
         for idx,h in enumerate(s.heroes):
@@ -188,7 +189,13 @@ class App:
     def catalog_export(self):
         owned={it['definition'] for h in self.s.heroes for it in h['items']}
         self.save_report('\n'.join(f'{name} | {guid} | {"no grupo" if guid in owned else "referência externa"}' for guid,name in sorted(self.catalog_items.items(),key=lambda x:x[1].lower())))
+    def enable_natural_cap(self):
+        if self.natural_cap.get():self.advanced.set(True)
+        self.update_ability_limits()
+    def selected_natural_cap(self):
+        return 40 if self.advanced.get() and self.natural_cap.get() else None
     def update_ability_limits(self):
+        if not self.advanced.get():self.natural_cap.set(False)
         limit=30 if self.advanced.get() else 20
         for spin in self.ability_controls:spin.configure(to=limit)
         self.limit_text.set(tr(f'Limite de edição: {limit}. '+('Modo avançado: eleva os limites naturais quando necessário.' if limit==30 else 'Marque o modo avançado antes de digitar valores acima de 20.')))
@@ -200,13 +207,13 @@ class App:
                 a=hero['attrs'][k];label=f'{hero["name"]} — {tr(LABELS[k])}'
                 try:target=int(var.get())
                 except ValueError:raise ValueError(f'{label}: informe um número inteiro.') from None
-                if target==a['value'] and not (k in ABILITIES and self.advanced.get() and target>a['editable']):continue
+                if target==a['value'] and not (k in ABILITIES and self.advanced.get() and max(target,self.selected_natural_cap() or 0)>a['editable']):continue
                 if k in ABILITIES:
                     limit=30 if self.advanced.get() else 20
                     if not 1<=target<=limit:
                         hint=' Marque “Modo avançado”.' if 20<target<=30 and limit==20 else ''
                         raise ValueError(f'{label}: valor {target} fora do intervalo 1–{limit}.'+hint)
-                    try:self.s.ability_plan(a,target,self.advanced.get())
+                    try:self.s.ability_plan(a,target,self.advanced.get(),self.selected_natural_cap())
                     except ValueError as e:raise ValueError(f'{label}: {e}') from e
                 changes[idx][k]=target
         return changes
@@ -260,13 +267,13 @@ class App:
         except ValueError as e:
             self.notebook.select(self.character_tab);messagebox.showerror(tr('Valores inválidos'),tr(str(e)));return
         try:
-            coins={j:int(v.get()) for j,v in self.coins.items() if j!=2 and int(v.get())!=self.s.coin_values[j]};heal=[idx for idx,v in self.heals.items() if v.get()];opts=dict(coins=coins,quantities=self.quantities,heal=heal,advanced=self.advanced.get());self.build_export(changes,opts)
+            coins={j:int(v.get()) for j,v in self.coins.items() if j!=2 and int(v.get())!=self.s.coin_values[j]};heal=[idx for idx,v in self.heals.items() if v.get()];opts=dict(coins=coins,quantities=self.quantities,heal=heal,advanced=self.advanced.get(),natural_cap=self.selected_natural_cap());self.build_export(changes,opts)
         except Exception as e:messagebox.showerror(tr('Valores inválidos'),tr(str(e)));return
         details=[f'{self.s.heroes[j]["name"]}: {tr(LABELS[k])} {self.s.heroes[j]["attrs"][k]["value"]} -> {v}' for j,vs in changes.items() for k,v in vs.items()]+[f'{tr(COINS[j])}: {self.s.coin_values[j]} -> {v}' for j,v in coins.items()]+[f'{self.s.heroes[j]["name"]}: restaurar PV' for j in heal]+[f'{self.s.heroes[j]["name"]}: {next(it["name"] for it in self.s.heroes[j]["items"] if it["guid"]==g)} -> {v}' for (j,g),v in self.quantities.items()]
-        details += [f'{self.s.heroes[j]["name"]}: limite de {tr(LABELS[k])} {self.s.heroes[j]["attrs"][k]["editable"]} -> {v}' for j,vs in changes.items() for k,v in vs.items() if k in ABILITIES and self.advanced.get() and v>self.s.heroes[j]['attrs'][k]['editable']]
+        details += [f'{self.s.heroes[j]["name"]}: limite de {tr(LABELS[k])} {self.s.heroes[j]["attrs"][k]["editable"]} -> {max(v,self.selected_natural_cap() or 0)}' for j,vs in changes.items() for k,v in vs.items() if k in ABILITIES and self.advanced.get() and max(v,self.selected_natural_cap() or 0)>self.s.heroes[j]['attrs'][k]['editable']]
         details += [f"Excluir item {guid} de {self.s.heroes[idx]['name']}" for idx,guid in self.removals]+[desc for _,_,desc in self.extra.queue]
         details += [f'{self.s.heroes[idx]["name"]}: adicionar {friendly(self.catalog_items[g])}' for idx,g in self.pending_items]
-        if (self.extra.queue or self.removals or self.pending_items or any('Experience' in v for v in changes.values())) and not messagebox.askyesno(tr('Risco de campanha'),risk_warning(),parent=self.root):return
+        if (self.selected_natural_cap() or self.extra.queue or self.removals or self.pending_items or any('Experience' in v for v in changes.values())) and not messagebox.askyesno(tr('Risco de campanha'),risk_warning(),parent=self.root):return
         if not messagebox.askyesno(tr('Confirmar exportação'),tr('\n'.join(details[:25])+(f'\n... mais {len(details)-25} alterações' if len(details)>25 else '')+'\n\nNovo save e backup. Teste no jogo.')):return
         proposal=self.src.stem[:40]+tr(' - Editado')
         p=filedialog.asksaveasfilename(title=tr('Salvar cópia editada (escolha um novo nome)'),initialdir=str(self.src.parent),initialfile=proposal+'.sav',defaultextension='.sav',filetypes=tr_filetypes([('Save Solasta','*.sav')]));

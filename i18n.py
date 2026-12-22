@@ -23,6 +23,7 @@ Inventário|Inventory
 Catálogo / itens|Item catalog
 Avançado / campanha|Advanced / campaign
 Modo avançado: até 30|Advanced mode: up to 30
+Limite natural 40 (experimental; todos os heróis)|Natural cap 40 (experimental; all heroes)
 Todos os atributos em 30|All ability scores to 30
 Todos os atributos em 20|All ability scores to 20
 Restaurar todos os PV|Restore all HP

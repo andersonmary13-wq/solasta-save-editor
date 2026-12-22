@@ -58,6 +58,10 @@ The tool discovers definitions from the save and can import additional definitio
 
 See the [bilingual FAQ](FAQ.md) for download instructions, save file locations, editing without mods, and compatibility limitations.
 
+## Experimental level-up workaround
+
+If all six ability scores are 30 and level-up requires allocating points, try enabling **Natural cap 40 (experimental; all heroes)** in the Characters tab. It raises serialized natural limits without raising the selected scores above 30 or lowering existing limits. Export a new save before leveling up. Whether the game accepts scores above 30 during level-up is not yet verified. Keep an independent backup.
+
 ## Testing and limitations
 
 - Run `python test_i18n.py` for fixture-free language and policy tests.
