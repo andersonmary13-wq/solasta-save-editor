@@ -1,8 +1,8 @@
 # Solasta Save Editor
 
-**v0.5.3 — experimental public preview** · Python 3.10+ · English / Portuguese (Brazil)
+**v0.5.4 — experimental public preview** · Python 3.10+ · English / Portuguese (Brazil)
 
-An unofficial, local save editor for **Solasta: Crown of the Magister**. It reads and edits supported GZIP-compressed save files directly, without modifying the game's installation or requiring a mod. The editor is distributed as Python source; no executable or game files are included.
+An unofficial, local save editor for **Solasta: Crown of the Magister**. It reads and edits supported GZIP-compressed save files directly, without modifying the game's installation or requiring a mod. A standalone Windows x64 executable is available through the build workflow; see [Releases](https://github.com/andersonmary13-wq/solasta-save-editor/releases) for published packages. No game files are included.
 
 > [!WARNING]
 > **Use a separate save slot and keep independent backups.** This is an experimental tool developed through reverse engineering of a limited set of early-campaign saves. Passing a binary round-trip test or seeing a change in the game does **not** establish long-term compatibility. Even when no immediate error appeared in the successful tests, edits to quest logic, spells, skills, feats, proficiencies, attunement, and class-specific features may cause delayed bugs, broken level-up choices, incorrect calculations, unavailable dialogue, missed rewards, or blocked campaign progression. Do not use your only copy of a save.
@@ -24,9 +24,13 @@ See the validation table below before using experimental features.
 
 Editor de saves gratuito e de código aberto para **Solasta: Crown of the Magister**. Permite editar atributos, dinheiro, inventário, experiência e reputação de facções diretamente em arquivos `.sav`, sem instalar mods no jogo. Magias, talentos e missões possuem limitações experimentais.
 
-Para começar, baixe o código-fonte pelo link acima, instale Python 3.10 ou superior com Tkinter e execute `ABRIR_EDITOR.bat` no Windows. Selecione Português (Brasil) na interface. Exporte sempre para um novo arquivo e mantenha uma cópia independente do save original. Não há executável incluído nem garantia de compatibilidade com todos os saves, DLCs ou Solasta 2.
+Para começar, baixe o código-fonte pelo link acima, instale Python 3.10 ou superior com Tkinter e execute `ABRIR_EDITOR.bat` no Windows. Selecione Português (Brasil) na interface. Exporte sempre para um novo arquivo e mantenha uma cópia independente do save original. O ZIP do código-fonte não inclui executável; consulte Releases para a versão Windows. Não há garantia de compatibilidade com todos os saves, DLCs ou Solasta 2.
 
 ## Installation and usage
+
+**Windows executable:** download the Windows ZIP from Releases when published, extract it and run `SolastaSaveEditor.exe`. Python is not required for the executable. The executable is unsigned.
+
+**Source installation:**
 
 1. Download the source ZIP from Releases (when available), or download the repository source and extract it into a new directory.
 2. Install [Python 3.10 or newer](https://www.python.org/downloads/) with Tkinter. On Windows, run `START_EDITOR.bat` (or `ABRIR_EDITOR.bat`). Alternatively run `python editor.py` from the source directory.
@@ -39,12 +43,12 @@ Para começar, baixe o código-fonte pelo link acima, instale Python 3.10 ou sup
 
 | Feature | Current evidence / limitation |
 |---|---|
-| Ability scores, natural limits, all scores to 20/30 | Scores up to 30 observed in game; interactions with later class progression and magic items not exhaustively tested. Existing higher limits are preserved. |
+| Ability scores, natural limits, all scores to 20/30 | Scores of 32 and successful level-4 ability allocation observed in game with the optional natural cap of 40; interactions with later class progression and magic items not exhaustively tested. Existing higher limits are preserved. |
 | Gold, platinum, silver, copper; restore HP | Observed in game. An unidentified currency field remains read-only. |
 | Item stack quantities and deletion | Increasing, decreasing and deleting an item observed in game. Deleting equipped or quest items can leave external references. |
 | Item creation and catalog | Multiple ordinary/magical items and attribute manuals observed in game. **Partial**: the full discovered catalog includes inferred templates, not a verified database of every game item. Special charges, quest objects and effects may fail. |
 | Faction reputation | Visible factions observed at +100 (Living Legend). Other campaign states not exhaustively tested. |
-| XP and target level | **Partial**: sets XP, not class levels. Complete level-up through the game; later choices and progression are not fully verified. |
+| XP and target level | XP edits and level-up after resting observed in game. Sets XP, not class levels; later choices and progression are not fully verified. |
 | Skills and weapon/armor proficiency | Observed in game. **Partial**: only definitions found in the loaded save and imported donor saves; not all 18 skills or combinations are covered. |
 | Known/prepared spells | **Partial**: an off-class paladin spell appeared in a wizard repertoire. Casting, effects, later preparation and level-up interactions remain unverified. |
 | Feats | **Experimental / incomplete**: can import known definitions or enter real internal names and GUIDs; associated class features/effects are not guaranteed. |
@@ -60,7 +64,7 @@ See the [bilingual FAQ](FAQ.md) for download instructions, save file locations, 
 
 ## Experimental level-up workaround
 
-If all six ability scores are 30 and level-up requires allocating points, try enabling **Natural cap 40 (experimental; all heroes)** in the Characters tab. It raises serialized natural limits without raising the selected scores above 30 or lowering existing limits. Export a new save before leveling up. Whether the game accepts scores above 30 during level-up is not yet verified. Keep an independent backup.
+If all six ability scores are 30 and level-up requires allocating points, try enabling **Natural cap 40 (experimental; all heroes)** in the Characters tab. It raises serialized natural limits without raising the selected scores above 30 or lowering existing limits. Export a new save before leveling up. A player test on 2026-12-22 confirmed Strength 30 → 32, modifier +11, and completion of level 4. The full cap of 40 and later progression remain unverified. Keep an independent backup.
 
 ## Testing and limitations
 

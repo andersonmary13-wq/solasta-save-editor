@@ -59,3 +59,25 @@ jobs:
             dist/SHA256SUMS.txt
             dist/LICENSE
           if-no-files-found: error
+
+  publish-preview:
+    if: github.event_name == 'push' && github.event.head_commit.message == 'Publish v0.5.4 experimental preview'
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          name: SolastaSaveEditor-Windows-x64
+          path: package
+      - name: Publish versioned prerelease
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          cd package
+          sha256sum -c SHA256SUMS.txt
+          zip ../SolastaSaveEditor-v0.5.4-Windows-x64.zip SolastaSaveEditor.exe SHA256SUMS.txt LICENSE
+          cd ..
+          gh release create v0.5.4 SolastaSaveEditor-v0.5.4-Windows-x64.zip --target "$GITHUB_SHA" --title "Solasta Save Editor v0.5.4 (experimental preview)" --prerelease --notes "Optional natural cap 40: player confirmed Strength 30 to 32 and level 4 completion. XP edits followed by rest, item removal and selected item additions also observed. Full item catalog, cap 40 and later campaign progression remain unverified. Windows x64 executable is unsigned. Keep independent save backups."

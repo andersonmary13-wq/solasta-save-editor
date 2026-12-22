@@ -16,14 +16,14 @@ NAMES={'Javelin':'Azagaia','Arrow':'Flecha','Bolt':'Virote','PotionOfHealing':'P
 def display(name):return f'{friendly(name)} ({name})' if friendly(name)!=name else name
 class App:
     def __init__(self,root):
-        self.root=root;root.title(tr('Solasta Save Editor | v0.5.3 preview'));root.geometry('1120x770');root.minsize(920,660)
+        self.root=root;root.title(tr('Solasta Save Editor | v0.5.4 preview'));root.geometry('1120x770');root.minsize(920,660)
         self.s=None;self.src=None;self.advanced=tk.BooleanVar(value=False);self.natural_cap=tk.BooleanVar(value=False);self.quantities={};self.ability_controls=[]
         style=ttk.Style(root);style.theme_use('clam');style.configure('Head.TLabel',font=('Segoe UI',19,'bold'));style.configure('TButton',padding=6);style.configure('TNotebook.Tab',padding=(12,7))
         main=ttk.Frame(root,padding=16);main.pack(fill='both',expand=True);self.main=main
         language=ttk.Frame(main);language.pack(fill='x')
         ttk.Label(language,text='Language / Idioma:').pack(side='left')
         self.lang_choice=ttk.Combobox(language,values=('English','Português (Brasil)'),state='readonly',width=20);self.lang_choice.current(0 if i18n.LANG=='en' else 1);self.lang_choice.pack(side='left',padx=6);self.lang_choice.bind('<<ComboboxSelected>>',self.switch_language)
-        ttk.Label(main,text=tr('SOLASTA  /  SAVE EDITOR  0.5.3 PREVIEW'),style='Head.TLabel').pack(anchor='w');ttk.Label(main,text=tr('Crown of the Magister • local • sem mods • edição experimental')).pack(anchor='w')
+        ttk.Label(main,text=tr('SOLASTA  /  SAVE EDITOR  0.5.4 PREVIEW'),style='Head.TLabel').pack(anchor='w');ttk.Label(main,text=tr('Crown of the Magister • local • sem mods • edição experimental')).pack(anchor='w')
         bar=ttk.Frame(main);bar.pack(fill='x',pady=10)
         ttk.Button(bar,text=tr('Abrir save'),command=self.open).pack(side='left');self.buttons=[]
         for label,cmd in [('Restaurar tela',self.reset),('Comparar saves',self.compare),('Exportar novo save + backup',self.export)]:

@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.5.4 — experimental public preview (2026-12-22)
+- Optional natural cap 40, independent of selected ability scores (editor input remains capped at 30).
+- Player validation: Strength 30 to 32 at level 4, successful completion and +11 modifier; XP edits followed by resting and level-up; item removal and selected item additions. Full catalog and later campaign remain unverified.
+- Windows x64 standalone executable build with automated startup check and SHA-256 checksum.
+
 ## 0.5.3 — public preview
 - Added English and Brazilian Portuguese interface selection, English by default.
 - Preserve staged edits when switching language.
