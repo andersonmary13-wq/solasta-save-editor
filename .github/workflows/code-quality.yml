@@ -53,6 +53,7 @@ jobs:
         run: |
           python -m compileall -q .
           python test_i18n.py
+          python test_safety.py
       - uses: actions/upload-artifact@v4
         if: always()
         with:
