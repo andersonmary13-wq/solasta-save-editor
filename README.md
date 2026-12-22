@@ -7,6 +7,25 @@ An unofficial, local save editor for **Solasta: Crown of the Magister**. It read
 > [!WARNING]
 > **Use a separate save slot and keep independent backups.** This is an experimental tool developed through reverse engineering of a limited set of early-campaign saves. Passing a binary round-trip test or seeing a change in the game does **not** establish long-term compatibility. Even when no immediate error appeared in the successful tests, edits to quest logic, spells, skills, feats, proficiencies, attunement, and class-specific features may cause delayed bugs, broken level-up choices, incorrect calculations, unavailable dialogue, missed rewards, or blocked campaign progression. Do not use your only copy of a save.
 
+## What can you edit in Solasta?
+
+Solasta Save Editor is a free, open-source, standalone save game editor for Solasta: Crown of the Magister (Solasta 1). Edit supported `.sav` files offline, without installing a game mod or running a memory trainer.
+
+- **Character stats:** ability scores, HP, experience and supported proficiencies.
+- **Inventory:** gold and other recognized currencies, item quantities and supported item creation.
+- **Campaign:** faction reputation and experimental quest-state editing.
+- **Safety:** export to a new save file and retain a backup of the original.
+
+See the validation table below before using experimental features.
+
+**[Download source ZIP](https://github.com/andersonmary13-wq/solasta-save-editor/archive/refs/heads/main.zip)** · [Releases](https://github.com/andersonmary13-wq/solasta-save-editor/releases) · [Report a bug](https://github.com/andersonmary13-wq/solasta-save-editor/issues)
+
+## Português (Brasil)
+
+Editor de saves gratuito e de código aberto para **Solasta: Crown of the Magister**. Permite editar atributos, dinheiro, inventário, experiência e reputação de facções diretamente em arquivos `.sav`, sem instalar mods no jogo. Magias, talentos e missões possuem limitações experimentais.
+
+Para começar, baixe o código-fonte pelo link acima, instale Python 3.10 ou superior com Tkinter e execute `ABRIR_EDITOR.bat` no Windows. Selecione Português (Brasil) na interface. Exporte sempre para um novo arquivo e mantenha uma cópia independente do save original. Não há executável incluído nem garantia de compatibilidade com todos os saves, DLCs ou Solasta 2.
+
 ## Installation and usage
 
 1. Download the source ZIP from Releases (when available), or download the repository source and extract it into a new directory.
