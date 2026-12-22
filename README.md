@@ -54,6 +54,10 @@ Para começar, baixe o código-fonte pelo link acima, instale Python 3.10 ou sup
 
 The tool discovers definitions from the save and can import additional definitions from another save. A definition reference is not proof that a valid item instance can be created. No claim of support for every DLC, game update, modded save or Solasta sequel is made. The current parser targets save format version 12.
 
+## Frequently asked questions / Perguntas frequentes
+
+See the [bilingual FAQ](FAQ.md) for download instructions, save file locations, editing without mods, and compatibility limitations.
+
 ## Testing and limitations
 
 - Run `python test_i18n.py` for fixture-free language and policy tests.
