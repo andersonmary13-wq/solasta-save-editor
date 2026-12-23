@@ -4,7 +4,7 @@ Experimental synthesized records are NOT guaranteed to be usable in Unity.
 
 import re
 import struct
-from editor_core import tag, chunk, field, need, i, u
+from editor_core import tag, chunk, field, need, i
 from inventory import children, child, read_item, scalar_str
 from catalog_ui import WEAPONS, ARMOR, base_name
 

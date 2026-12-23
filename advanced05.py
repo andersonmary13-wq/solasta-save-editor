@@ -4,7 +4,7 @@ import gzip
 import struct
 import re
 from editor_core import Save, tag, chunk, field, need, i, u, string_field
-from inventory import children, child, scalar_str, read_item
+from inventory import children, child, scalar_str
 from expansion import block, scalar
 from advanced_rules052 import compatible, PREPARED_CLASSES, CLASS_ONLY
 

@@ -1,5 +1,4 @@
-from i18n import tr, tr_values, tr_filetypes
-from editor_core import ABILITIES
+from i18n import tr
 
 
 def compare(a, b):

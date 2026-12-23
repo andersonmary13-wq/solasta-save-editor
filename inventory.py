@@ -1,6 +1,6 @@
 """Conservative structural inventory reader, independent of Unity."""
 
-from editor_core import tag, u, i, chunk, field, string_field, need, eq, FormatError
+from editor_core import tag, i, chunk, field, string_field, need
 import struct
 import re
 

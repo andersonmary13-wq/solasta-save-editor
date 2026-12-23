@@ -2,7 +2,7 @@
 
 from editor_core import Save, tag, chunk, field, need, u, i
 from inventory import children, child, read_item, catalog
-from add_item import path_to_slot, BOOT, DEFINITION, allocate_guid
+from add_item import path_to_slot, BOOT, allocate_guid
 from catalog_ui import base_name, WEAPONS, ARMOR
 import struct
 import re
@@ -122,7 +122,7 @@ def options(s, expanded=False, full=False):
 
         expand_options(s, defs, templates, out)
     if full:
-        from expansion import safe_models, HEAL
+        from expansion import safe_models
 
         models = safe_models(s, all_names=True)
         plain = next(iter(templates.values()), None)

@@ -1,13 +1,11 @@
 """Extra tab for explicit, queued experimental operations."""
 
 from i18n import tr, tr_values, tr_filetypes, feature_warning
-import i18n
 import tkinter as tk
 from tkinter import ttk, messagebox, simpledialog, filedialog
 from pathlib import Path
 import advanced05 as a
 from editor_core import Save
-from inventory import child, scalar_str
 from catalog_ui import label, norm
 from advanced_rules052 import (
     spell_label,

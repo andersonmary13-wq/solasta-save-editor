@@ -6,7 +6,7 @@ import sys
 import tempfile
 from pathlib import Path
 from editor_core import Save, FormatError
-from add_item import add_boot, export_boot, BOOT, template
+from add_item import add_boot, export_boot, BOOT
 
 ROOT = Path(sys.argv.pop(1))
 

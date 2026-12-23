@@ -6,7 +6,7 @@ import sys
 import tempfile
 import gzip
 from pathlib import Path
-from editor_core import Save, FormatError, ABILITIES
+from editor_core import Save, FormatError
 from inventory import catalog
 from compare import compare
 

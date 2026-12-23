@@ -7,7 +7,7 @@ import tempfile
 import gzip
 import struct
 from pathlib import Path
-from editor_core import Save, FormatError, ABILITIES, FIELDS
+from editor_core import Save, FormatError, ABILITIES
 
 SAMPLE = Path(sys.argv.pop(1)) if len(sys.argv) > 1 else None
 

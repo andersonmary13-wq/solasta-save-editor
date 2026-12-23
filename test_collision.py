@@ -7,7 +7,7 @@ import sys
 import unittest
 import struct
 from pathlib import Path
-from create_item import add, options, catalog, Save
+from create_item import add, catalog, Save
 from add_item import allocate_guid, path_to_slot
 from inventory import child
 from editor_core import field, tag, FormatError

@@ -7,7 +7,6 @@ from pathlib import Path
 import advanced05 as a
 from editor_core import Save, FormatError
 from create_item import options, add, catalog
-from inventory import child
 
 ROOT = Path(sys.argv.pop(1))
 

@@ -6,7 +6,7 @@ import sys
 import tempfile
 from pathlib import Path
 from editor_core import Save, FormatError, rename_descriptor
-from create_item import add, options, catalog
+from create_item import add, catalog
 
 ROOT = Path(sys.argv.pop(1))
 
