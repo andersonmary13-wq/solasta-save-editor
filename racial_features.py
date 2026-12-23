@@ -64,9 +64,7 @@ def validate_movement(s, indices):
 
     for idx in sorted(set(indices)):
         definitions = racial(s, idx)
-        if not any(
-            re.fullmatch(r"MoveModeMove[1-9][0-9]*", name) for name in definitions
-        ):
+        if not any(re.fullmatch(r"MoveModeMove[1-9][0-9]*", name) for name in definitions):
             name = s.heroes[idx]["name"]
             message = (
                 "Sem movimento racial válido. Adicione um recurso de movimento "
