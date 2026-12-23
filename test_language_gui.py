@@ -1,6 +1,8 @@
 """Optional integration test, using a user-provided compatible save only."""
 
-import sys, tkinter as tk, tempfile
+import sys
+import tkinter as tk
+import tempfile
 from pathlib import Path
 from unittest.mock import patch
 import i18n

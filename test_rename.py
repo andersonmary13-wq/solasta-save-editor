@@ -1,7 +1,9 @@
 import os
 
 os.environ["SOLASTA_LANG"] = "pt"
-import unittest, sys, tempfile
+import unittest
+import sys
+import tempfile
 from pathlib import Path
 from editor_core import Save, FormatError, rename_descriptor
 from create_item import add, options, catalog

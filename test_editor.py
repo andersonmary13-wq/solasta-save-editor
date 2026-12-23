@@ -1,7 +1,12 @@
 import os
 
 os.environ["SOLASTA_LANG"] = "pt"
-import unittest, sys, tempfile, gzip, hashlib, struct
+import unittest
+import sys
+import tempfile
+import gzip
+import hashlib
+import struct
 from pathlib import Path
 from editor_core import Save, FormatError, ABILITIES, FIELDS
 

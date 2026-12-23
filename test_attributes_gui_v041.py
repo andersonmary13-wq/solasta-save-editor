@@ -1,7 +1,9 @@
 import os
 
 os.environ["SOLASTA_LANG"] = "pt"
-import sys, tkinter as tk, tempfile
+import sys
+import tkinter as tk
+import tempfile
 from pathlib import Path
 from unittest.mock import patch
 from editor import App, Save, ABILITIES

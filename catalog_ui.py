@@ -1,6 +1,7 @@
 """Presentation-only item naming; never modifies definitions or save structure."""
 
-import re, unicodedata
+import re
+import unicodedata
 import i18n
 
 NAMES = {

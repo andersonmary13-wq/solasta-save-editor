@@ -4,7 +4,9 @@ from editor_core import Save, tag, chunk, field, need, u, i
 from inventory import children, child, read_item, catalog
 from add_item import path_to_slot, BOOT, DEFINITION, allocate_guid
 from catalog_ui import base_name, WEAPONS, ARMOR
-import struct, re, gzip
+import struct
+import re
+import gzip
 
 # Exact known passive accessories and ordinary non-stackable weapon/armor families.
 ACCESSORIES = {

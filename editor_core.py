@@ -1,7 +1,12 @@
 """Experimental, conservative editor for Solasta COTM save format v12."""
 
 from pathlib import Path
-import gzip, io, struct, re, hashlib, os
+import gzip
+import io
+import struct
+import re
+import hashlib
+import os
 
 ABILITIES = (
     "Strength",

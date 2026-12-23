@@ -1,7 +1,8 @@
 import os
 
 os.environ["SOLASTA_LANG"] = "pt"
-import sys, tkinter as tk
+import sys
+import tkinter as tk
 from pathlib import Path
 from editor import App
 from editor_core import Save

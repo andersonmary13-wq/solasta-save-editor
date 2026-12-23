@@ -1,7 +1,9 @@
 import os
 
 os.environ["SOLASTA_LANG"] = "pt"
-import unittest, sys, struct
+import unittest
+import sys
+import struct
 from pathlib import Path
 from create_item import Save, options, add, catalog
 from expansion import BOOKS, BELTS, HEAL

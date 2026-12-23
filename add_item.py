@@ -3,7 +3,9 @@
 from editor_core import Save, tag, chunk, field, need, u, i
 from inventory import children, child, read_item
 from pathlib import Path
-import struct, re, gzip
+import struct
+import re
+import gzip
 
 BOOT = "Boots_SixLeagues"
 DEFINITION = "fa8622b18bf206e49893ba5445b36abc"

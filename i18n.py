@@ -1,6 +1,7 @@
 """Presentation translations; never translate serialized definition names or GUIDs."""
 
-import os, re
+import os
+import re
 
 LANG = os.environ.get("SOLASTA_LANG", "en")
 if LANG not in ("en", "pt"):

@@ -1,6 +1,8 @@
 """Experimental structural edits; never writes originals. v0.5."""
 
-import gzip, struct, re
+import gzip
+import struct
+import re
 from editor_core import Save, tag, chunk, field, need, i, u, string_field
 from inventory import children, child, scalar_str, read_item
 from expansion import block, scalar

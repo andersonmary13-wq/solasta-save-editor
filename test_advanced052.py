@@ -1,7 +1,8 @@
 import os
 
 os.environ["SOLASTA_LANG"] = "pt"
-import sys, unittest
+import sys
+import unittest
 from pathlib import Path
 from editor_core import Save, FormatError
 import advanced05 as a
