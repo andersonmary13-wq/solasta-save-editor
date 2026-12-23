@@ -454,12 +454,12 @@ class App:
         )
         sc = ttk.Scrollbar(listing, orient="vertical", command=self.ct.yview)
         self.ct.configure(yscrollcommand=sc.set)
-        for k, l, w in [
+        for k, label, w in [
             ("name", "Item (tradução quando disponível)", 400),
             ("category", "Categoria", 175),
             ("status", "Disponibilidade", 225),
         ]:
-            self.ct.heading(k, text=tr(l))
+            self.ct.heading(k, text=tr(label))
             self.ct.column(k, width=w, anchor="w", stretch=k == "name")
         sc.pack(side="right", fill="y")
         self.ct.pack(fill="both", expand=True)
@@ -601,7 +601,7 @@ class App:
                 name, self.cat_query.get(), CATEGORIES[self.cat_category.current()]
             ):
                 continue
-            owned = self.catalog_stacks(guid)
+            self.catalog_stacks(guid)
             room = self.catalog_room(guid)
             if self.cat_available.get() and not room and guid not in self.creation:
                 continue
