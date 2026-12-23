@@ -1,7 +1,7 @@
+"""Extra tab for explicit, queued experimental operations."""
+
 from i18n import tr, tr_values, tr_filetypes, feature_warning
 import i18n
-
-"""Extra tab for explicit, queued experimental operations."""
 import tkinter as tk
 from tkinter import ttk, messagebox, simpledialog, filedialog
 from pathlib import Path

@@ -3,7 +3,6 @@ import os
 os.environ["SOLASTA_LANG"] = "pt"
 import sys
 import unittest
-import tempfile
 from pathlib import Path
 from editor_core import Save, ABILITIES, FormatError
 

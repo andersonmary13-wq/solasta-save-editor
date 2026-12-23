@@ -42,7 +42,10 @@ def compare(a, b):
                         )
                     )
                 else:
-                    n = lambda t: t["stack"]["value"] if t["stack"] else 1
+
+                    def n(t):
+                        return t["stack"]["value"] if t["stack"] else 1
+
                     if (n(p), p["name"], p["area"], p["slot"]) != (
                         n(q),
                         q["name"],

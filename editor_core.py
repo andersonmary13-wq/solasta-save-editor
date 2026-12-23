@@ -5,8 +5,6 @@ import gzip
 import io
 import struct
 import re
-import hashlib
-import os
 
 ABILITIES = (
     "Strength",

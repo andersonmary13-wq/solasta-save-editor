@@ -3,7 +3,6 @@ import os
 os.environ["SOLASTA_LANG"] = "pt"
 import unittest
 import sys
-import hashlib
 import tempfile
 import gzip
 from pathlib import Path

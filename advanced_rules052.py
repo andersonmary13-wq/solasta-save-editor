@@ -158,7 +158,11 @@ def spell_label(n):
 
 def quest_kind(n):
     normalized_name = n.lower()
-    if "compatibility" in normalized_name or normalized_name.endswith("cs") or "fixbringsword" in normalized_name:
+    if (
+        "compatibility" in normalized_name
+        or normalized_name.endswith("cs")
+        or "fixbringsword" in normalized_name
+    ):
         return "Compatibilidade interna"
     if normalized_name.startswith("tutorial"):
         return "Tutorial"

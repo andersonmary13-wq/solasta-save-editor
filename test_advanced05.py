@@ -3,7 +3,6 @@ import os
 os.environ["SOLASTA_LANG"] = "pt"
 import unittest
 import sys
-import struct
 from pathlib import Path
 import advanced05 as a
 from editor_core import Save, FormatError

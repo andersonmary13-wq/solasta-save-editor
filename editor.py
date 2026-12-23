@@ -1,7 +1,7 @@
+"""Interface local, sem dependências externas."""
+
 from i18n import tr, tr_values, tr_filetypes, set_language, risk_warning
 import i18n
-
-"""Interface local, sem dependências externas."""
 import tkinter as tk
 from tkinter import ttk, filedialog, messagebox, simpledialog
 from pathlib import Path

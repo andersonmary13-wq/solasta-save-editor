@@ -6,7 +6,6 @@ os.environ["SOLASTA_LANG"] = "pt"
 import sys
 import unittest
 import struct
-import re
 from pathlib import Path
 from create_item import add, options, catalog, Save
 from add_item import allocate_guid, path_to_slot

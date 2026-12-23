@@ -5,7 +5,6 @@ import unittest
 import sys
 import tempfile
 import gzip
-import hashlib
 import struct
 from pathlib import Path
 from editor_core import Save, FormatError, ABILITIES, FIELDS
