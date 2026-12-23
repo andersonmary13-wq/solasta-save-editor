@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.5.5 (2026-12-22)
+- Format all 35 tracked Python files with Black and resolve all 77 Ruff (`E4,E7,E9,F`) lint findings without changing approved save-editing behavior.
+- Add fixture-free save input and export safety regression tests (`test_safety.py`), covering non-GZIP/truncated GZIP inputs, 128 MiB decompression safety limit, invalid save structures, exclusive export guards, and `.original.bak` preservation on write failure.
+- Consolidate GitHub Actions CI/CD into `code-quality.yml` (enforcing Black, Ruff, contextual Bandit checks with zero production findings, and all 14 public tests) and `build-windows.yml` (manual builds and tag-verified `main` release publishing), removing redundant `tests.yml` and temporary `format-python.yml`.
+- Add `SECURITY.md`, `docs/BUILD.md`, and `docs/VALIDATION.md`, and update bilingual `README.md`, `FAQ.md`, `TESTING.md`, and `RELEASE_NOTES.md` with clear Windows EXE download instructions, unsigned binary / SmartScreen notices, SHA-256 checksum guidance, and validation boundaries.
+
 ## 0.5.4 — experimental public preview (2026-12-22)
 - Optional natural cap 40, independent of selected ability scores (editor input remains capped at 30).
 - Player validation: Strength 30 to 32 at level 4, successful completion and +11 modifier; XP edits followed by resting and level-up; item removal and selected item additions. Full catalog and later campaign remain unverified.

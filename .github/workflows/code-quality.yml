@@ -4,6 +4,9 @@ on:
     branches: [main]
   pull_request:
   workflow_dispatch:
+concurrency:
+  group: code-quality-${{ github.workflow }}-${{ github.event.pull_request.number || github.ref }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
 permissions:
   contents: read
 jobs:
@@ -23,39 +26,83 @@ jobs:
         run: |
           mkdir -p "$RUNNER_TEMP/audit"
           python - <<'PY'
-          import pathlib, subprocess, os, json, tokenize, io
-          paths = [p for p in subprocess.check_output(['git','ls-files','-z','--','*.py']).decode().split('\0') if p]
+          import io, json, os, pathlib, subprocess, tokenize
+
+          paths = [p for p in subprocess.check_output(['git', 'ls-files', '-z', '--', '*.py']).decode().split('\0') if p]
           assert paths
           report = pathlib.Path(os.environ['RUNNER_TEMP']) / 'audit'
           checks = [
-              ('black', ['python','-m','black','--check','--target-version','py310',*paths]),
-              ('ruff', ['ruff','check','--select','E4,E7,E9,F','--output-format','json',*paths]),
-              ('bandit', ['bandit','-f','json',*paths]),
+              ('black', ['python', '-m', 'black', '--check', '--target-version', 'py310', *paths]),
+              ('ruff', ['ruff', 'check', '--select', 'E4,E7,E9,F', '--output-format', 'json', *paths]),
+              ('bandit', ['bandit', '-f', 'json', *paths]),
           ]
           statuses = {}
+          blocking_bandit = []
+          test_assert_count = 0
           for name, cmd in checks:
               result = subprocess.run(cmd, capture_output=True, text=True)
-              (report / (name + '.txt')).write_text(result.stdout + '\n' + result.stderr, encoding='utf-8')
+              (report / f'{name}.txt').write_text(result.stdout + '\n' + result.stderr, encoding='utf-8')
               statuses[name] = result.returncode
               print(name, 'exit status:', result.returncode)
+              if result.returncode not in (0, 1):
+                  if result.stderr:
+                      print(result.stderr)
+                  raise SystemExit(f'Analysis tool failed: {name} (exit {result.returncode})')
               if name == 'ruff':
                   for item in json.loads(result.stdout):
                       print('RUFF', item['code'], item['filename'], item['location']['row'], item['message'])
               if name == 'bandit':
-                  for item in json.loads(result.stdout)['results']:
-                      print('BANDIT', item['test_id'], item['issue_severity'], item['filename'], item['line_number'], item['issue_text'])
+                  bandit_data = json.loads(result.stdout)
+                  if bandit_data.get('errors'):
+                      print('BANDIT ERRORS:', bandit_data['errors'])
+                      raise SystemExit('Bandit reported file parsing errors')
+                  for item in bandit_data['results']:
+                      fname = pathlib.Path(item['filename']).name
+                      is_test_assert = (
+                          fname.startswith('test_')
+                          and item['test_id'] == 'B101'
+                          and item['issue_severity'] == 'LOW'
+                      )
+                      if is_test_assert:
+                          test_assert_count += 1
+                      else:
+                          blocking_bandit.append(item)
+                          print(
+                              'BANDIT',
+                              item['test_id'],
+                              item['issue_severity'],
+                              item['filename'],
+                              item['line_number'],
+                              item['issue_text'],
+                          )
+                  print('Bandit contextual test B101 assertions:', test_assert_count)
+                  print('Bandit actionable findings:', len(blocking_bandit))
           exceptions = []
           for p in paths:
               for token in tokenize.tokenize(io.BytesIO(pathlib.Path(p).read_bytes()).readline):
                   if token.type == tokenize.COMMENT and ('fmt:' in token.string or 'noqa' in token.string or 'nosec' in token.string):
-                      exceptions.append({'file':p,'line':token.start[0],'comment':token.string})
-          (report / 'summary.json').write_text(json.dumps({'files':paths,'exit_codes':statuses,'suppression_comments':exceptions},indent=2),encoding='utf-8')
-          print('Files audited:',len(paths))
-          print('Suppression comments:',exceptions)
-          # Findings remain visible for triage; tool execution errors fail the job.
-          if any(code not in (0,1) for code in statuses.values()): raise SystemExit('Analysis tool failed')
-          if statuses['black']: raise SystemExit('Formatting check failed')
-          if statuses['ruff']: raise SystemExit('Lint check failed')
+                      exceptions.append({'file': p, 'line': token.start[0], 'comment': token.string})
+          (report / 'summary.json').write_text(
+              json.dumps(
+                  {
+                      'files': paths,
+                      'exit_codes': statuses,
+                      'bandit_actionable_count': len(blocking_bandit),
+                      'bandit_test_b101_count': test_assert_count,
+                      'suppression_comments': exceptions,
+                  },
+                  indent=2,
+              ),
+              encoding='utf-8',
+          )
+          print('Files audited:', len(paths))
+          print('Suppression comments:', exceptions)
+          if statuses['black']:
+              raise SystemExit('Formatting check failed')
+          if statuses['ruff']:
+              raise SystemExit('Lint check failed')
+          if blocking_bandit:
+              raise SystemExit('Security check failed')
           PY
       - name: Public tests
         run: |

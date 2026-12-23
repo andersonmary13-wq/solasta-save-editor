@@ -55,7 +55,7 @@ def display(name):
 class App:
     def __init__(self, root):
         self.root = root
-        root.title(tr("Solasta Save Editor | v0.5.4 preview"))
+        root.title(tr("Solasta Save Editor | v0.5.5 preview"))
         root.geometry("1120x770")
         root.minsize(920, 660)
         self.s = None
@@ -85,7 +85,7 @@ class App:
         self.lang_choice.pack(side="left", padx=6)
         self.lang_choice.bind("<<ComboboxSelected>>", self.switch_language)
         ttk.Label(
-            main, text=tr("SOLASTA  /  SAVE EDITOR  0.5.4 PREVIEW"), style="Head.TLabel"
+            main, text=tr("SOLASTA  /  SAVE EDITOR  0.5.5 PREVIEW"), style="Head.TLabel"
         ).pack(anchor="w")
         ttk.Label(
             main,
