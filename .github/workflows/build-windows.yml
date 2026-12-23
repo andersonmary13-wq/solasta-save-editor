@@ -2,6 +2,7 @@ name: Build Windows executable
 on:
   workflow_dispatch:
   push:
+    branches: [main]
     paths:
       - '.github/workflows/build-windows.yml'
       - '**.py'
@@ -22,6 +23,8 @@ jobs:
       - name: Public regression tests
         run: |
           python test_i18n.py
+          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+          python test_safety.py
           if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
           python -m compileall -q .
       - name: Build executable
