@@ -6,7 +6,7 @@ import tkinter as tk
 from pathlib import Path
 from editor import App
 from editor_core import Save
-from catalog_ui import label, category, matches
+from catalog_ui import label, matches
 from unittest.mock import patch
 
 p = Path(sys.argv[1])
