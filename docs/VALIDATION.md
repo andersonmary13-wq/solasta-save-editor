@@ -30,3 +30,9 @@ An independent technical review audited the full diff between `main` (`13c1506`)
 - Confirmed 0 Ruff (`E4,E7,E9,F`) findings, Black compliance across all 35 Python files, 0 Bandit findings in production code, and 14/14 passing public tests (`test_i18n.py` and `test_safety.py`).
 - Consolidated GitHub Actions workflows into `code-quality.yml` (blocking on Black, Ruff, actionable Bandit findings, and public tests) and `build-windows.yml` (manual `workflow_dispatch` and verified `main`-ancestor `v*` release tag builds), removing redundant `tests.yml` and obsolete `format-python.yml`.
 - Post-approval Python source changes for `v0.5.5` were strictly limited to updating the two UI version display strings in `editor.py` (`0.5.4` → `0.5.5`), preserving the owner-approved functional logic.
+
+## v0.5.6 experimental racial editing — player validation
+
+Player testing confirmed addition, removal, donor import, appearance preservation, movement and Perception proficiency changes, persistence after saving/reloading and leveling up, and prevention and recovery of missing racial movement. Individual ability-score bonuses, resistances and spell effects have not all been fully tested. Keep a valid movement feature.
+
+Edição racial experimental: testes no jogo confirmaram adição, remoção, importação por doador, preservação da aparência, movimento, proficiência em Percepção, persistência após salvar/recarregar e subir de nível, além de prevenção e recuperação da perda de movimento. Alguns efeitos individuais, incluindo bônus de atributos, resistências e magias, ainda não foram integralmente testados.

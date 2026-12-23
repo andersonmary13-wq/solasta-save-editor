@@ -5,6 +5,7 @@ import tkinter as tk
 from tkinter import ttk, messagebox, simpledialog, filedialog
 from pathlib import Path
 import advanced05 as a
+import racial_features as rf
 from editor_core import Save
 from catalog_ui import label, norm
 from advanced_rules052 import (
@@ -79,6 +80,7 @@ class AdvancedPanel:
                     "Perícias",
                     "Sintonização direta",
                     "Missões / campanha",
+                    "Racial features / Características raciais",
                 ]
             ),
             width=40,
@@ -329,6 +331,24 @@ class AdvancedPanel:
                         )
                     )
                 hint = "Somente equipamentos com exigência de sintonização identificada. Não aumenta o limite global; mais de três vínculos continuam experimentais."
+            elif kind == 8:
+                have = rf.racial(s, j)
+                ds = self.defs(
+                    lambda x: {
+                        n: g
+                        for h in range(len(x.heroes))
+                        for n, g in rf.racial(x, h).items()
+                    }
+                )
+                rows = [
+                    (
+                        n,
+                        "Present / Presente" if n in have else "Available / Disponível",
+                        (n, g),
+                    )
+                    for n, g in ds.items()
+                ]
+                hint = "Experimental: edits 02Race definitions only; appearance and cached modifiers are unchanged. / Edita apenas definições 02Race; aparência e modificadores em cache não mudam."
             else:
                 rows = [
                     (
@@ -512,6 +532,30 @@ class AdvancedPanel:
                         a.attune,
                         (j, row[0], op == 0),
                         f'{name}: {"sintonizar" if op==0 else "dessintonizar"} {n}',
+                    )
+            elif k == 8:
+                op = self.choose(
+                    "Racial features / Características raciais",
+                    [
+                        "Add / Adicionar",
+                        "Remove / Remover",
+                        "Copy all from another hero / Copiar todas de outro herói",
+                    ],
+                )
+                if op == 2:
+                    donors = [h for h in range(len(s.heroes)) if h != j]
+                    pick = self.choose(
+                        "Donor / Doador", [s.heroes[h]["name"] for h in donors]
+                    )
+                    if pick is not None:
+                        self.enqueue(
+                            rf.replace_racial,
+                            (j, tuple(rf.racial(s, donors[pick]).items())),
+                            f"{name}: copy racial definitions",
+                        )
+                elif op is not None:
+                    self.enqueue(
+                        rf.change_racial, (j, *row, op == 0), f"{name}: {n} ({op == 0})"
                     )
             else:
                 if not messagebox.askyesno(

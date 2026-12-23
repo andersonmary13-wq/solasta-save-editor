@@ -55,7 +55,7 @@ def display(name):
 class App:
     def __init__(self, root):
         self.root = root
-        root.title(tr("Solasta Save Editor | v0.5.5 preview"))
+        root.title(tr("Solasta Save Editor | v0.5.6 preview"))
         root.geometry("1120x770")
         root.minsize(920, 660)
         self.s = None
@@ -85,7 +85,7 @@ class App:
         self.lang_choice.pack(side="left", padx=6)
         self.lang_choice.bind("<<ComboboxSelected>>", self.switch_language)
         ttk.Label(
-            main, text=tr("SOLASTA  /  SAVE EDITOR  0.5.5 PREVIEW"), style="Head.TLabel"
+            main, text=tr("SOLASTA  /  SAVE EDITOR  0.5.6 PREVIEW"), style="Head.TLabel"
         ).pack(anchor="w")
         ttk.Label(
             main,
@@ -559,6 +559,16 @@ class App:
                 result = fn(Save(result), *args).raw
             except Exception as e:
                 raise ValueError(f"{desc}: {e}") from e
+        # Validate the final racial state, allowing remove-then-add replacements.
+        import racial_features as rf
+
+        racial_edits = [
+            args[0]
+            for fn, args, _ in self.extra.queue
+            if fn in (rf.change_racial, rf.replace_racial)
+        ]
+        if racial_edits:
+            rf.validate_movement(Save(result), racial_edits)
         for pos, (idx, guid) in enumerate(self.pending_items, 1):
             try:
                 result, _, _ = create_equipment(

@@ -1,6 +1,12 @@
 # Solasta Save Editor
 
-**v0.5.5 — experimental public preview** · Python 3.10+ · English / Portuguese (Brazil) · MIT License
+**v0.5.6 — experimental public preview**
+
+Experimental racial features: add, remove or copy racial definitions while preserving appearance. Movement, Perception and persistence after leveling were tested in-game; individual effects remain partially tested. / Edição racial experimental: adicione, remova ou copie características preservando a aparência. Movimento, Percepção e persistência após subir de nível foram testados; alguns efeitos individuais ainda não foram integralmente testados.
+
+[Previous version / Versão anterior v0.5.5](https://github.com/andersonmary13-wq/solasta-save-editor/releases/tag/v0.5.5)
+
+ · Python 3.10+ · English / Portuguese (Brazil) · MIT License
 
 An unofficial, free, open-source local save editor for **Solasta: Crown of the Magister**. It reads and edits supported GZIP-compressed `.sav` files directly, without modifying the game's installation or requiring a mod. A standalone Windows x64 executable (`SolastaSaveEditor.exe`) is built automatically from this repository's public source code via GitHub Actions and published on [Releases](https://github.com/andersonmary13-wq/solasta-save-editor/releases) alongside its `SHA256SUMS.txt` checksum and MIT `LICENSE`. No game files or private saves are included.
 

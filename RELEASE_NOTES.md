@@ -1,3 +1,15 @@
+# Solasta Save Editor v0.5.6
+
+Experimental racial feature editing: add, remove and copy racial definitions without changing appearance. The final movement guard prevents accidental immobilization. In-game tests confirmed movement, Perception proficiency, donor import and persistence after reload and level-up. Individual racial effects remain partially tested; cached attribute modifiers and spell repertoires are not edited by this module. Keep independent backups. Windows executable is unsigned.
+
+## Português (Brasil)
+
+Edição racial experimental: adição, remoção e cópia de características raciais sem alterar aparência. A proteção de movimento impede imobilização acidental. Testes no jogo confirmaram movimento, Percepção, importação por doador e persistência após recarregar e subir de nível. Alguns efeitos individuais ainda não foram integralmente testados; o módulo não altera diretamente modificadores em cache nem repertórios de magia. Mantenha backups independentes. Executável Windows sem assinatura digital.
+
+Previous version / Versão anterior: https://github.com/andersonmary13-wq/solasta-save-editor/releases/tag/v0.5.5
+
+## Previous release notes
+
 # Solasta Save Editor v0.5.5
 
 Free, open-source (MIT) offline save editor for **Solasta: Crown of the Magister** (save format v12), with English and Brazilian Portuguese (`Português (Brasil)`) interface support.

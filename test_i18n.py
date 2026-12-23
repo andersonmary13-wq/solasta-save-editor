@@ -49,6 +49,11 @@ class LocalizationTests(unittest.TestCase):
             self.assertIn(word, i18n.risk_warning())
             self.assertEqual(len([i18n.feature_warning(i) for i in range(8)]), 8)
 
+    def test_racial_warning(self):
+        for lang, word in (("en", "movement"), ("pt", "movimento")):
+            i18n.set_language(lang)
+            self.assertIn(word, i18n.feature_warning(8))
+
     def test_attunement_policy_unchanged(self):
         for lang in ("en", "pt"):
             i18n.set_language(lang)

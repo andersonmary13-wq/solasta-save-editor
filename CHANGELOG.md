@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.5.6 — experimental racial editing
+- Add, remove and copy racial definitions while retaining appearance.
+- Block exports that remove the final recognized racial movement feature; allow recovery and replacement.
+- In-game validation: movement, Perception, donor import and persistence through reload and level-up. Individual racial effects remain partially tested.
+- Add four movement guard tests and one localization test.
+
 ## 0.5.5 (2026-12-22)
 - Format all 35 tracked Python files with Black and resolve all 77 Ruff (`E4,E7,E9,F`) lint findings without changing approved save-editing behavior.
 - Add fixture-free save input and export safety regression tests (`test_safety.py`), covering non-GZIP/truncated GZIP inputs, 128 MiB decompression safety limit, invalid save structures, exclusive export guards, and `.original.bak` preservation on write failure.

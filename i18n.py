@@ -486,6 +486,7 @@ def feature_warning(kind):
         "Partial: trained skills observed; not all skill definitions are available or tested.",
         "Experimental: more than three effective attunements are not proven.",
         "High risk: delayed quest locks, missed rewards or broken events are possible.",
+        "Experimental: tested in-game for movement, proficiencies and persistence after leveling up. Retain a valid movement feature. Some individual racial effects remain partially tested or untested.",
     )
     pt = (
         "Observado no jogo; não testado em toda a campanha.",
@@ -496,5 +497,6 @@ def feature_warning(kind):
         "Parcial: perícias treinadas observadas; nem todas as definições estão disponíveis ou testadas.",
         "Experimental: mais de três sintonizações efetivas não comprovadas.",
         "Alto risco: possíveis bloqueios posteriores, recompensas perdidas ou eventos quebrados.",
+        "Experimental: edição racial validada no jogo quanto a movimento, proficiências e persistência após subir de nível. Mantenha uma característica válida de movimento. Alguns efeitos raciais individuais ainda não foram integralmente testados.",
     )
     return (en if LANG == "en" else pt)[kind]
