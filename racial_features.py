@@ -13,9 +13,7 @@ def race_group(s, idx):
     bounds = hp[-1][2:4]
     n = i(b, child(b, *bounds, "TagsCount")[1])
     groups = [
-        j
-        for j in range(n)
-        if scalar_str(b, *child(b, *bounds, f"Tag{j}")) == "02Race"
+        j for j in range(n) if scalar_str(b, *child(b, *bounds, f"Tag{j}")) == "02Race"
     ]
     need(len(groups) == 1, "Expected exactly one 02Race group")
     j = groups[0]
@@ -33,7 +31,9 @@ def racial(s, idx):
 def replace_racial(s, idx, definitions):
     hp, j, old, _, end = race_group(s, idx)
     new = dict(definitions)
-    need(len(new) == len(definitions) and len(new) <= 1000, "Invalid racial definitions")
+    need(
+        len(new) == len(definitions) and len(new) <= 1000, "Invalid racial definitions"
+    )
     if new == old:
         return s
     p = child(s.data, *hp[-1][2:4], f"FeaturesCount{j}")[0]
