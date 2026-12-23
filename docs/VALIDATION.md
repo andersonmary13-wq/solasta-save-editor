@@ -7,3 +7,7 @@
 - Windows startup checks confirm a window opens, not gameplay correctness.
 
 See the README and TESTING.md for feature-specific limitations. Never upload personal saves in public reports.
+
+## Diagnostic baseline (2026-12-22)
+
+Run 51203480918: 35 Python files, Black passed, 8 localization/policy tests and 6 safety tests passed. Ruff reported 77 findings. Bandit reported 107 findings, all B101 LOW assertions in test files; no other Bandit findings in this run. This is static analysis, not a malware certification. Windows build run 51203480903 passed. Historical fixture-dependent tests and independent review remain outstanding.
