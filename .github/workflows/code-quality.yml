@@ -1,6 +1,7 @@
 name: Code quality and security
 on:
   push:
+    branches: [main]
   pull_request:
   workflow_dispatch:
 permissions:
@@ -54,6 +55,7 @@ jobs:
           # Findings remain visible for triage; tool execution errors fail the job.
           if any(code not in (0,1) for code in statuses.values()): raise SystemExit('Analysis tool failed')
           if statuses['black']: raise SystemExit('Formatting check failed')
+          if statuses['ruff']: raise SystemExit('Lint check failed')
           PY
       - name: Public tests
         run: |
