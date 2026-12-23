@@ -188,7 +188,7 @@ def add_feat(s, idx, name, guid):
 def features(s, idx):
     b = s.data
     hp = hero_path(s, idx)
-    rows = list(children(b, *hp[-1][2:4]))
+    list(children(b, *hp[-1][2:4]))
     out = {}
     n = i(b, child(b, *hp[-1][2:4], "TagsCount")[1])
     for j in range(n):
