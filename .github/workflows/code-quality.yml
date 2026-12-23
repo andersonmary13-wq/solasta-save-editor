@@ -37,6 +37,12 @@ jobs:
               (report / (name + '.txt')).write_text(result.stdout + '\n' + result.stderr, encoding='utf-8')
               statuses[name] = result.returncode
               print(name, 'exit status:', result.returncode)
+              if name == 'ruff':
+                  for item in json.loads(result.stdout):
+                      print('RUFF', item['code'], item['filename'], item['location']['row'], item['message'])
+              if name == 'bandit':
+                  for item in json.loads(result.stdout)['results']:
+                      print('BANDIT', item['test_id'], item['issue_severity'], item['filename'], item['line_number'], item['issue_text'])
           exceptions = []
           for p in paths:
               for token in tokenize.tokenize(io.BytesIO(pathlib.Path(p).read_bytes()).readline):
