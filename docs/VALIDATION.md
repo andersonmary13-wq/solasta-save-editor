@@ -11,3 +11,7 @@ See the README and TESTING.md for feature-specific limitations. Never upload per
 ## Diagnostic baseline (2026-12-22)
 
 Run 51203480918: 35 Python files, Black passed, 8 localization/policy tests and 6 safety tests passed. Ruff reported 77 findings. Bandit reported 107 findings, all B101 LOW assertions in test files; no other Bandit findings in this run. This is static analysis, not a malware certification. Windows build run 51203480903 passed. Historical fixture-dependent tests and independent review remain outstanding.
+
+## Player regression check (2026-12-22)
+
+Player confirmed the Windows preview from build 51203480903 worked. Screenshots show save loading, platinum changed to 123, equipment removal, Battleaxe +2 and diamond creation, and successful loading in game. Full backpack rejection preserved the pending queue and prevented export; redirecting additions to another hero succeeded. XP and faction reputation edits were staged; their final values were not shown in this regression check. Strength was requested as 20 and displayed as 22 in game; modifier recalculation is a hypothesis, not a confirmed cause. Full catalog and long-term campaign compatibility remain unverified.
