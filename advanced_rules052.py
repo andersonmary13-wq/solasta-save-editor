@@ -157,14 +157,14 @@ def spell_label(n):
 
 
 def quest_kind(n):
-    l = n.lower()
-    if "compatibility" in l or l.endswith("cs") or "fixbringsword" in l:
+    normalized_name = n.lower()
+    if "compatibility" in normalized_name or normalized_name.endswith("cs") or "fixbringsword" in normalized_name:
         return "Compatibilidade interna"
-    if l.startswith("tutorial"):
+    if normalized_name.startswith("tutorial"):
         return "Tutorial"
-    if "scenario" in l:
+    if "scenario" in normalized_name:
         return "Cenário / evento interno"
-    if "quest" in l or n in QUEST_NAMES:
+    if "quest" in normalized_name or n in QUEST_NAMES:
         return "Possível missão do diário"
     return "Registro não classificado"
 
