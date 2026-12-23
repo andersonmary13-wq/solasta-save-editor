@@ -27,6 +27,28 @@ class SafetyTests(unittest.TestCase):
         with self.assertRaises(FormatError):
             Save(gzip.compress(b"invalid structure" * 10))
 
+    def test_export_failure_preserves_source_and_backup(self):
+        save = Save.__new__(Save)
+        save.raw = b"original"
+        with tempfile.TemporaryDirectory() as directory:
+            src = Path(directory) / "source.sav"
+            dst = Path(directory) / "edited.sav"
+            src.write_bytes(save.raw)
+            original_open = Path.open
+
+            def fail_destination(path, *args, **kwargs):
+                if path == dst and args and args[0] == "xb":
+                    raise OSError("simulated destination failure")
+                return original_open(path, *args, **kwargs)
+
+            with patch.object(Save, "edit", return_value=b"edited"):
+                with patch.object(Path, "open", fail_destination):
+                    with self.assertRaises(OSError):
+                        save.export(src, dst)
+            self.assertEqual(src.read_bytes(), b"original")
+            self.assertEqual(dst.with_suffix(".original.bak").read_bytes(), b"original")
+            self.assertFalse(dst.exists())
+
     def test_export_guards_and_backup(self):
         save = Save.__new__(Save)
         save.raw = b"original"
