@@ -1,4 +1,4 @@
-"""In-memory Solasta session for a browser worker. Only export returns save bytes."""
+"""In-memory Solasta session with separate downloads and recovery checkpoints."""
 
 from functools import wraps
 
@@ -37,6 +37,52 @@ _DEFINITIONS = {
         for name, guid in rf.available_racial(()).items()
         if rf.racial_grant_status(name)[0]
     },
+}
+_WEB_ERRORS_PT = {
+    "Invalid save bytes.": "Não foi possível ler o save.",
+    "Choose a valid catalog entry.": "Escolha uma opção da lista.",
+    "Item not found.": "O item não está mais no inventário.",
+    "Attunement verification failed.": "Não foi possível confirmar a sintonização.",
+    "Invalid action.": "Ação inválida.",
+    "Invalid hero.": "Personagem inválido.",
+    "Unknown action.": "Ação desconhecida.",
+    "Enter a save name without .sav.": "Digite o nome sem a extensão .sav.",
+    "Export verification failed.": "Não foi possível validar a cópia do save.",
+    "Unknown item.": "Item desconhecido.",
+    "Item verification failed.": "Não foi possível confirmar a inclusão do item.",
+    "Choose at least one ability.": "Escolha pelo menos um atributo.",
+    "Invalid currency.": "Moeda inválida.",
+    "Duplicate currency.": "A mesma moeda aparece duas vezes.",
+    "Invalid faction or reputation.": "Facção ou reputação inválida.",
+    "Invalid journal quest or status.": "Confira a missão e o estado no diário.",
+    "Quest verification failed.": "Não foi possível confirmar a alteração da missão.",
+    "Conflicting racial definition.": "Há um conflito entre os traços raciais.",
+    "Choose XP or a target level.": "Escolha o valor de XP ou o nível desejado.",
+    "Invalid hero": "Personagem inválido.",
+    "Invalid repertoire owner": "O repertório não pertence a este personagem.",
+    "Select a repertoire": "Escolha um repertório.",
+    "Unknown spellcasting profile": "Repertório de conjuração desconhecido.",
+    "No character class available for spell progression": "Nenhuma classe do personagem permite configurar a evolução das magias.",
+    "Invalid class for spell progression": "Classe inválida para a evolução das magias.",
+    "Select at least one spell": "Escolha pelo menos uma magia.",
+    "Repertoire not found": "Repertório não encontrado.",
+    "Invalid spellbook option": "Opção de grimório inválida.",
+    "Spell absent from this list or protected by a spellbook": "A magia está fora da lista ou está protegida pelo grimório.",
+    "No next-level forecast available": "Não há previsão de magias para o próximo nível.",
+    "Select exactly the forecast cantrips and spells": "Selecione a quantidade indicada de truques e magias para o próximo nível.",
+    "Spell forecast changed": "As opções do próximo nível mudaram. Confira a seleção.",
+    "Invalid magic action": "Ação de magia inválida.",
+    "This repertoire does not use a supported profile": "O editor ainda não oferece suporte a este repertório.",
+    "Unknown magic operation": "Ação de magia desconhecida.",
+    "Invalid repertoire index": "Repertório inválido.",
+    "Repertoire selection changed": "A seleção de repertório mudou.",
+    "Ambiguous spell repertoire": "Há mais de um repertório correspondente.",
+    "Repertoire owner changed": "O repertório agora pertence a outra classe.",
+    "Invalid spell": "Magia inválida.",
+    "Select spells for this racial repertoire": "Escolha as magias para este repertório racial.",
+    "Select a spell list": "Escolha uma lista de magias.",
+    "This profile uses known spells": "Este repertório usa magias conhecidas.",
+    "Cantrips are always ready": "Truques estão sempre disponíveis.",
 }
 _SKILLS_PT = {
     "Religion": "Religião",
@@ -240,6 +286,10 @@ def _localized(operation):
             return operation(*args, **kwargs)
         except FormatError as error:
             translated = i18n.tr(str(error))
+            if _language == "pt":
+                translated = _WEB_ERRORS_PT.get(translated, translated)
+                if translated.startswith("Invalid flag:"):
+                    translated = "Opção inválida."
             if translated == str(error):
                 raise
             raise FormatError(translated) from None

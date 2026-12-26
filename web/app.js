@@ -76,7 +76,8 @@ let focusId = 0,
   worker,
   pending,
   busy = false,
-  timer;
+  timer,
+  nextFocus;
 const active = () => sessions.get(focusId);
 const hero = () => active().state.heroes[active().index];
 const catalog = () => active().catalogs;
@@ -245,6 +246,8 @@ async function task(
     document.body.classList.remove("busy");
     content.removeAttribute("aria-busy");
     content.inert = false;
+    if (nextFocus && !sheet.open) nextFocus.focus({ preventScroll: true });
+    nextFocus = null;
   }
 }
 async function openFiles(files) {
@@ -861,7 +864,7 @@ function listEntries() {
           else if (rep?.scribed.includes(id))
             status = t("In spellbook", "No grimório");
           else if (rep?.extras.MysticArcanum?.includes(id))
-            status = "Mystic Arcanum";
+            status = t("Mystic Arcanum", "Arcanum Místico");
         }
         if (key === "proficiencies" && owned.has(id))
           status = h.editor_proficiencies.includes(id)
@@ -919,11 +922,15 @@ function editor(s) {
     ${s.state.warnings.map(tip).join("")}
     ${views[s.tab] ? views[s.tab]() : traits(s.tab, h)}`;
 }
-function render() {
+function render(focusSelector) {
   rail();
   selected.clear();
   content.innerHTML = active() ? editor(active()) : home();
   listEntries();
+  if (!focusSelector) return;
+  const target = $(focusSelector);
+  if (busy) nextFocus = target;
+  else target?.focus({ preventScroll: true });
 }
 function magicCommand(op, extras = {}) {
   const { r, feature } = spellContext();
@@ -1109,7 +1116,7 @@ function handleButton(b) {
   if (action === "home" && !s) return fileInput.click();
   if (action === "home" || action === "session") {
     focusId = id || 0;
-    render();
+    render("#workspace [aria-current]");
     return;
   }
   if (action === "close") return closeSession(id);
@@ -1122,19 +1129,19 @@ function handleButton(b) {
       } catch {}
       for (const session of sessions.values())
         Object.assign(session, await call(session.id, "language"));
-      render();
+      render('.languages [aria-pressed="true"]');
     });
   }
   if (!s) return;
   if (action === "tab") {
     s.tab = b.dataset.tab;
-    render();
+    render(".tabs [aria-current]");
     return;
   }
   if (action === "hero") {
     s.index = id;
     s.feature = null;
-    render();
+    render('.hero[aria-pressed="true"]');
     return;
   }
   if (action === "download") return download();
@@ -1217,7 +1224,7 @@ content.addEventListener("change", (event) => {
     e.value = spellContext().feature;
     guardDraft(() => {
       active().feature = next;
-      render();
+      render("#profile");
     });
   }
   if (e.id === "scope" || e.id === "circle" || e.id === "filter") listEntries();

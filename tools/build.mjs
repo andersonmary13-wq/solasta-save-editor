@@ -1,8 +1,9 @@
 // Only the listed public assets enter the Pages artifact. No saves or screenshots.
-import { mkdir, copyFile, writeFile } from "node:fs/promises";
+import { mkdir, copyFile, writeFile, readdir } from "node:fs/promises";
 import path from "node:path";
 
 const output = "dist/site";
+const expected = new Set(["core/files.json", "core", "runtime"]);
 const modules = [
   "add_item",
   "advanced_rules052",
@@ -34,6 +35,7 @@ const data = [
   "spellcasting_catalog",
 ];
 async function copy(source, name = path.basename(source)) {
+  expected.add(name);
   const dest = path.join(output, name);
   await mkdir(path.dirname(dest), { recursive: true });
   await copyFile(source, dest);
@@ -84,6 +86,14 @@ for (const source of paths) {
   manifest.push(name);
 }
 await writeFile(output + "/core/files.json", JSON.stringify(manifest, null, 2));
+// Never include stale assets or user files in a deployment. Leave them intact.
+for (const name of await readdir(output, { recursive: true })) {
+  if (!expected.has(name.split(path.sep).join("/"))) {
+    throw new Error(
+      "Unexpected file in dist/site. Move that folder aside and build again.",
+    );
+  }
+}
 console.log(
   "Built",
   output,

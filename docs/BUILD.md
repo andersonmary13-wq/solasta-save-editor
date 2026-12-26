@@ -61,3 +61,5 @@ python -m http.server --directory dist/site 8000 --bind 127.0.0.1
 Open [the local editor](http://127.0.0.1:8000/). Loading the page over HTTP lets the browser start the worker and fetch the WebAssembly runtime. Press Ctrl+C in the server terminal when you finish.
 
 [The site builder](../tools/build.mjs) copies the editor, its Python modules and catalogs, fonts, licenses and Pyodide into `dist/site`. Only files in that directory need to be served. Keep saves and test output elsewhere. For browser checks, see [Testing](../TESTING.md).
+
+If the build finds unexpected files in `dist/site`, it stops before publication. Move that folder aside and run `npm run build` again. The builder leaves those files intact.

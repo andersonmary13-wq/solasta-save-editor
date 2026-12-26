@@ -64,6 +64,7 @@ def language(page, code):
     page.locator(f"button[data-action={code}]").click()
     idle(page)
     expect(page.locator("html")).to_have_attribute("lang", re.compile(f"^{code}(-|$)"))
+    expect(page.locator(f"button[data-action={code}]")).to_be_focused()
 
 
 def open_file(page, name, data):
@@ -76,6 +77,7 @@ def tab(page, name):
     control = page.locator(f'[data-tab="{name}"]')
     control.click()
     expect(control).to_have_attribute("aria-current", "page")
+    expect(control).to_be_focused()
     idle(page)
     layout(page, name)
 
@@ -145,6 +147,11 @@ def exercise(page, base):
     language(page, "pt")
     tab(page, "stats")
     expect(page.locator("#Strength")).to_have_value("18")
+    page.locator("[data-action=download]").click()
+    sheet.locator("input[name=filename]").fill("Teste.sav")
+    sheet.locator("button[type=submit]").click()
+    expect(sheet).to_contain_text("sem a extensão .sav")
+    sheet.locator("[data-action=cancel]").click()
     tab(page, "campaign")
     expect(page.locator("#coin1")).to_have_value("2")
     submit(page, "coins", "coin1", 99)
@@ -185,6 +192,8 @@ def exercise(page, base):
     tab(page, "campaign")
     expect(page.locator("#coin1")).to_have_value("1357")
     tab(page, "magic")
+    page.locator("select#profile").select_option("CastSpellWarlock")
+    expect(page.locator("select#profile")).to_be_focused()
     page.locator("select#profile").select_option("CastSpellWizard")
     page.locator("[data-action=grant]").click()
     idle(page)

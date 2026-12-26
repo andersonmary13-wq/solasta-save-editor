@@ -85,6 +85,18 @@ class BridgeTests(unittest.TestCase):
         self.assertEqual(bridge.reset(), self.before)
         self.assertEqual(bridge.undo(), self.before)
 
+    def test_browser_errors_follow_the_session_language(self):
+        for lang, filename, spell in (
+            ("pt", "sem a extensão", "Escolha uma lista"),
+            ("en", "without .sav", "Select a spell list"),
+        ):
+            bridge.labels(lang)
+            with self.assertRaisesRegex(FormatError, filename):
+                bridge.export("Copy.sav")
+            with self.assertRaisesRegex(FormatError, spell):
+                self.change("magic", feature="CastSpellWizard", op="batch", scope=2)
+            self.assertEqual(bridge.state(), self.before)
+
     def test_export_is_independent_and_invalid_load_is_atomic(self):
         changed = self.change("heal")
         for name in ("", "../file", "CON", "test.sav", "é" * 64):

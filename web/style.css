@@ -554,6 +554,9 @@ dialog {
   gap: 12px;
   border-radius: 5px;
   cursor: pointer;
+}
+/* Only defer off-screen content when the catalog is long. */
+.choices:has(> .choice:nth-child(25)) > .choice {
   content-visibility: auto;
   contain-intrinsic-size: auto 62px;
 }
