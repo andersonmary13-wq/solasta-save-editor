@@ -327,6 +327,8 @@ function change(value, method = "apply", submitted) {
       if (field.type === "checkbox") next.checked = field.checked;
       else next.value = field.value;
     }
+    if (remaining.some((f) => f.id === "xpValue"))
+      $("#level").value = xpTarget(hero(), $("#xpValue").valueAsNumber);
     if (remaining.some((f) => f.form?.id === "abilities")) {
       $("#advanced").checked = remaining.some(
         (f) =>
@@ -475,12 +477,19 @@ const classes = {
 };
 const classLabel = (key) => t(readable(key), classes[key] || readable(key));
 const level = (n) => t("Level ", "Nível ") + n;
+function xpTarget(h, value) {
+  const n = catalog().xp.findIndex(
+    (xp, index) => index >= h.level && index <= h.level_cap && xp === value,
+  );
+  return n < 0 ? "" : String(n);
+}
 function stats(h) {
   const expanded = Object.values(h.abilities).some((n) => n > 20);
+  const target = xpTarget(h, h.xp);
   const levels = catalog()
     .xp.map((xp, n) =>
       n >= h.level && n <= h.level_cap
-        ? opt(n, level(n) + " · " + number(xp) + " XP", h.level)
+        ? opt(n, level(n) + " · " + number(xp) + " XP", target)
         : "",
     )
     .join("");
@@ -509,13 +518,14 @@ function stats(h) {
     ) +
     panel(
       t("Experience", "Experiência"),
-      `<form id="xp" class="controls">
+      `<p id="xp-limit"><strong>${t("Save limits", "Limites deste save")}</strong> · ${level(h.level_cap)} · ${number(h.xp_max)} XP</p>
+      <form id="xp" class="controls">
       ${numeric("xpValue", "XP", h.xp, h.xp_min, h.xp_max)}
-      ${dropdown("level", t("XP for level", "XP para o nível"), opt("", t("Choose level…", "Escolha o nível…"), "") + levels)}
+      ${dropdown("level", t("XP for level", "XP para o nível"), opt("", t("Choose level…", "Escolha o nível…"), target) + levels)}
       ${applyButton()}</form>
       <p>${t(
-        "Level up in the game. Palace of Ice supports level 16. The base campaign and Lost Valley stop at 12. Custom campaigns can reach 16 without the expansion.",
-        "Evolua no jogo. Palace of Ice vai até o nível 16. A campanha base e Lost Valley vão até o 12. Campanhas personalizadas podem chegar ao 16 sem a expansão.",
+        "Level up in the game. The base campaign and Lost Valley stop at 12. Palace of Ice and some custom campaigns go up to 16.",
+        "Evolua no jogo. A campanha base e Lost Valley vão até o nível 12. Palace of Ice e algumas campanhas personalizadas vão até o 16.",
       )}</p>`,
     )
   );
@@ -1240,7 +1250,8 @@ content.addEventListener("change", (event) => {
 });
 content.addEventListener("input", (event) => {
   if (event.target.id === "search") listEntries();
-  if (event.target.id === "xpValue") $("#level").value = "";
+  if (event.target.id === "xpValue")
+    $("#level").value = xpTarget(hero(), event.target.valueAsNumber);
 });
 content.addEventListener("submit", (event) => {
   event.preventDefault();
