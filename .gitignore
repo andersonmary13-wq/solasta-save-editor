@@ -8,6 +8,7 @@ venv/
 *.original.bak
 *.zip
 *.png
+!docs/images/long-rest-actions.png
 *.jpg
 *.jpeg
 *.webp

@@ -24,6 +24,22 @@ This check covered loading and character screens. It did not repeat the combat t
 
 The game tests used a local automation session and copies of the input saves. The game controlled the enemies. In battle, other party members passed their turns. A few tests started at the game's hit or damage resolution step. For example, Blessing of the Elements offered a reaction, spent a use and reduced fire damage from 2 to 1. That test bypassed the enemy's choice of attack.
 
+### Long Rest Complete
+
+**Known limitation.** Solasta uses the longest recovery list in the party to position the buttons for everyone. In this 1360 × 768 screenshot, Lianore recovered five breath weapons and three sets of spell slots. The bottom edge cuts through **Level Up** and **Prepare Spells**. Changing the resolution didn’t solve it in this case.
+
+**What worked in the game.** With eight recovery entries, Celia’s and Lianore’s **Level Up** buttons were completely off screen below **Prepare Spells**. We removed one breath weapon in the web editor, leaving four breath weapons and three spell slot entries. After another long rest, both buttons were still slightly clipped but clickable. Clicking Lianore’s button opened the level 2 wizard screen. The cutoff depends on the layout and the actions available to each character.
+
+**How to get the buttons back.** Keep the original save. Select the character with the longest list and remove one extra power at a time. For this test we opened **Racial traits**, set **Show** to **On character** and used **Remove selected** on both the extra blue dragon breath weapon and the added blue dragon ancestry that also granted it. Keep the character’s native traits. Download a copy under a new name, load it in Solasta and check the buttons after a long rest.
+
+**Limitação conhecida.** O Solasta usa a maior lista de recuperação do grupo para posicionar os botões de todos. Na captura em 1360 × 768, a Lianore recuperou cinco sopros e três reservas de espaços de magia. A parte de baixo dos botões **Level Up** e **Prepare Spells** ficou fora da tela. Mudar a resolução não resolveu neste caso.
+
+**O que funcionou no jogo.** Com oito linhas de recuperação, os botões **Level Up** da Celia e da Lianore ficaram totalmente fora da tela, abaixo de **Prepare Spells**. Retiramos um sopro no editor web, deixando quatro sopros e três linhas de espaços de magia. Após o descanso, os dois botões ainda ficaram com a borda cortada, mas já aceitavam cliques. Clicar no da Lianore abriu a evolução para maga de nível 2. O limite depende da disposição da tela e das ações de cada personagem.
+
+**Como recuperar o acesso aos botões.** Guarde o save original. Escolha o personagem com a lista mais longa e retire uma habilidade extra por vez. Neste teste, abrimos **Traços raciais** no editor web e escolhemos **No personagem** em **Mostrar**. Usamos **Remover seleção** para retirar o sopro do dragão azul e a ancestralidade extra de dragão azul que também concedia esse poder. Preserve os traços nativos do personagem. Baixe uma cópia com outro nome, abra a cópia no Solasta e confira os botões após um descanso longo.
+
+![Long Rest Complete at 1360 × 768. Lianore’s eight recovery entries push the party’s action buttons below the bottom edge.](images/long-rest-actions.png)
+
 ### Spells and leveling up
 
 Eight class profiles ran from level 1 to 12. Three subclass profiles started on a level 3 rogue and reached 12. The game completed 115 level-ups, 126 inventory checks, 47 preparation changes and 114 recharge checks. The tests supplied XP one level at a time and used the game's own rest and level-up commands.

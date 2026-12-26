@@ -38,6 +38,10 @@ Advanced edits let you enter ability scores up to 30. The optional natural cap o
 
 The editor reads the limits stored in your save. Crown of the Magister and Lost Valley stop at 12. Palace of Ice supports level 16. Custom adventures can also reach 16 without that expansion, while Dungeon Maker playtests stop at 12. Setting XP leaves level-up choices to the game. Rest and complete the level-up there.
 
+### Why can’t I reach Level Up after a long rest?
+
+One character’s recovery list can push the whole party’s buttons off screen. Use the editor to remove some of the extra powers that recharge on rest. [See the screenshot and instructions](docs/VALIDATION.md#long-rest-complete).
+
 ### Why is a spell on my character sheet missing from Cast Spell?
 
 Several repertoires can share the same tab title. The game gives the upper row of **Cast Spell** to the last repertoire. With four repertoires on a level 16 rogue, the menu showed 15 of 36 choices. All 36 appeared in exploration when added to a single Bard repertoire. That option uses Charisma and one shared pool of slots. Combat also separates actions and bonus actions.
@@ -83,6 +87,10 @@ A edição avançada aceita atributos até 30. O limite natural opcional de 40 p
 ### Por que o seletor de XP para no nível 12?
 
 O editor lê os limites do save. Crown of the Magister e Lost Valley vão até o nível 12. Palace of Ice vai até o 16. Aventuras personalizadas também podem chegar ao 16 sem essa expansão. O modo de teste do Dungeon Maker vai até o 12. Depois de ajustar o XP, descanse e conclua a evolução no jogo.
+
+### Por que não consigo clicar em Level Up após um descanso longo?
+
+A lista de recuperação de um personagem pode empurrar os botões de todo o grupo para fora da tela. Use o editor para retirar algumas das habilidades extras que recarregam ao descansar. [Veja a captura e as instruções](docs/VALIDATION.md#long-rest-complete).
 
 ### Por que a magia aparece na ficha e some em Cast Spell?
 

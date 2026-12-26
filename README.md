@@ -8,6 +8,9 @@ Open a campaign save from **Solasta: Crown of the Magister**, choose a party mem
 
 **Keep the original save.** Load the edited copy in a separate slot and check your next level-up before you continue a long campaign. Some changes can affect later quests or leave you with no spells to choose.
 
+> [!WARNING]
+> **Known issue after a long rest.** Avoid giving one character too many different powers that recharge on rest. The recovery list can push **Level Up** and **Prepare Spells** off the bottom of the screen for the whole party. If that happens, reopen the save in the editor, remove some of the powers you added and test a new copy. [Screenshot and steps](docs/VALIDATION.md#long-rest-complete)
+
 ## Edit a save in your browser
 
 1. Open [Solasta Save Editor](https://andersonmary13-wq.github.io/solasta-save-editor/). The first file takes a little longer to open while the browser loads the Python runtime.
@@ -51,6 +54,9 @@ The editor targets **save format 12**. The local game checks used Solasta 1.5.46
 Selecione **PT-BR** e abra o save da campanha. Escolha o personagem e aplique as mudanças. Dá para escolher um talento, marcar várias perícias ou adicionar uma lista de magias. O navegador processa o arquivo no seu computador. Clique em **Baixar cópia**, escolha outro nome e mova o arquivo para a pasta de saves indicada na página.
 
 **Guarde o original.** No Windows, a versão para computador também gera um backup ao exportar. Para rodar pelo código-fonte, use o Python 3.10 ou mais recente com Tk e abra `ABRIR_EDITOR.bat`.
+
+> [!WARNING]
+> **Limitação conhecida após o descanso longo.** Evite dar a um só personagem muitas habilidades diferentes que recarregam ao descansar. A lista de recuperação pode empurrar os botões **Level Up** e **Prepare Spells** de todo o grupo para fora da tela. Se isso acontecer, reabra o save no editor, remova algumas das habilidades que você adicionou e teste uma nova cópia. [Ver captura e instruções](docs/VALIDATION.md#long-rest-complete)
 
 Ao misturar repertórios, algumas magias podem aparecer na ficha e ficar sem botão no menu de conjuração. Aprender todas as opções de uma vez pode dificultar a evolução. Alterar missões pode afetar diálogos e recompensas. Confira a cópia no jogo antes de continuar a campanha.
 
