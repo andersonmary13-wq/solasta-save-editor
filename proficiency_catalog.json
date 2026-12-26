@@ -1,0 +1,1371 @@
+{
+  "schema_version": 1,
+  "kind": "FeatureDefinitionProficiency",
+  "source": {
+    "repository": "EnderWiggin/SolastaUnfinishedBusiness",
+    "commit": "dad98f5b107c66760e8cb6d58ac3d0916a80c6b0",
+    "path": "Diagnostics/OfficialBlueprints",
+    "game_version": "Solasta 1.5.46.4",
+    "note": "Identifier/mechanics metadata only; no localized descriptions or artwork."
+  },
+  "count": 132,
+  "definitions": [
+    {
+      "name": "ProficiencyBarbarianArmor",
+      "guid": "ffc46b42c46e27740983aa0f9342dcf8",
+      "type": "Armor",
+      "proficiencies": [
+        "LightArmorCategory",
+        "MediumArmorCategory",
+        "ShieldCategory"
+      ],
+      "forbiddenItemTags": [],
+      "content_pack": "BaseGame"
+    },
+    {
+      "name": "ProficiencyBardArmor",
+      "guid": "e0f5013ce6685dd41a597955b0fae00e",
+      "type": "Armor",
+      "proficiencies": [
+        "LightArmorCategory"
+      ],
+      "forbiddenItemTags": [],
+      "content_pack": "InnerStrength"
+    },
+    {
+      "name": "ProficiencyClericArmor",
+      "guid": "aaad0b8f6c298014ab5597ba052e3de6",
+      "type": "Armor",
+      "proficiencies": [
+        "LightArmorCategory",
+        "MediumArmorCategory",
+        "ShieldCategory"
+      ],
+      "forbiddenItemTags": [],
+      "content_pack": "BaseGame"
+    },
+    {
+      "name": "ProficiencyDiscretionOfTheCoedymwarthArmor",
+      "guid": "ce94c2d957d588b47ae6fec817151d02",
+      "type": "Armor",
+      "proficiencies": [
+        "LightArmorCategory"
+      ],
+      "forbiddenItemTags": [],
+      "content_pack": "BaseGame"
+    },
+    {
+      "name": "ProficiencyDomainLifeArmor",
+      "guid": "215dcdafae0e7a84381bd2951728ab4f",
+      "type": "Armor",
+      "proficiencies": [
+        "HeavyArmorCategory"
+      ],
+      "forbiddenItemTags": [],
+      "content_pack": "BaseGame"
+    },
+    {
+      "name": "ProficiencyDruidArmor",
+      "guid": "a42d9252dcdb2aa4b91f39e839f90240",
+      "type": "Armor",
+      "proficiencies": [
+        "LightArmorCategory",
+        "MediumArmorCategory",
+        "ShieldCategory"
+      ],
+      "forbiddenItemTags": [
+        "Metal"
+      ],
+      "content_pack": "PrimalCalling"
+    },
+    {
+      "name": "ProficiencyFighterArmor",
+      "guid": "2509cbf7264d7094eb22ed9a2dd225fc",
+      "type": "Armor",
+      "proficiencies": [
+        "LightArmorCategory",
+        "MediumArmorCategory",
+        "HeavyArmorCategory",
+        "ShieldCategory"
+      ],
+      "forbiddenItemTags": [],
+      "content_pack": "BaseGame"
+    },
+    {
+      "name": "ProficiencyGreenmageWardenOfTheForestArmor",
+      "guid": "961479ea10022d24fa3754985fcbe8b3",
+      "type": "Armor",
+      "proficiencies": [
+        "LightArmorCategory"
+      ],
+      "forbiddenItemTags": [],
+      "content_pack": "BaseGame"
+    },
+    {
+      "name": "ProficiencyMightOfTheIronLegionArmor",
+      "guid": "9117a4cd230576442a39d519a8298c8f",
+      "type": "Armor",
+      "proficiencies": [
+        "HeavyArmorCategory"
+      ],
+      "forbiddenItemTags": [],
+      "content_pack": "BaseGame"
+    },
+    {
+      "name": "ProficiencyMonkArmor",
+      "guid": "bd94beca92444ef4f94a5fec6437cfc4",
+      "type": "Armor",
+      "proficiencies": [],
+      "forbiddenItemTags": [],
+      "content_pack": "InnerStrength"
+    },
+    {
+      "name": "ProficiencyPaladinArmor",
+      "guid": "fcb8875cea1a0de43859febd16c09bc0",
+      "type": "Armor",
+      "proficiencies": [
+        "LightArmorCategory",
+        "MediumArmorCategory",
+        "HeavyArmorCategory",
+        "ShieldCategory"
+      ],
+      "forbiddenItemTags": [],
+      "content_pack": "BaseGame"
+    },
+    {
+      "name": "ProficiencyRaiseShield",
+      "guid": "21cdb60bebfe2034499c42f33c16205e",
+      "type": "Armor",
+      "proficiencies": [
+        "ShieldCategory"
+      ],
+      "forbiddenItemTags": [],
+      "content_pack": "BaseGame"
+    },
+    {
+      "name": "ProficiencyRangerArmor",
+      "guid": "fd2cfc00594abf643b90e5c6f9b6238c",
+      "type": "Armor",
+      "proficiencies": [
+        "LightArmorCategory",
+        "MediumArmorCategory",
+        "ShieldCategory"
+      ],
+      "forbiddenItemTags": [],
+      "content_pack": "BaseGame"
+    },
+    {
+      "name": "ProficiencyRogueArmor",
+      "guid": "792199a5ecd1888498c7fc09b3dc7ec2",
+      "type": "Armor",
+      "proficiencies": [
+        "LightArmorCategory"
+      ],
+      "forbiddenItemTags": [],
+      "content_pack": "BaseGame"
+    },
+    {
+      "name": "ProficiencyRoguishHoodlumTheRightToolsWeapon",
+      "guid": "c29eca79dc5e75343945a456ee2558f3",
+      "type": "Armor",
+      "proficiencies": [
+        "MediumArmorCategory",
+        "ShieldType"
+      ],
+      "forbiddenItemTags": [],
+      "content_pack": "LostValley"
+    },
+    {
+      "name": "ProficiencySellSwordSkillsArmor",
+      "guid": "d9a04fa0b455acd4aaf3cbd7a988e068",
+      "type": "Armor",
+      "proficiencies": [
+        "MediumArmorCategory"
+      ],
+      "forbiddenItemTags": [],
+      "content_pack": "BaseGame"
+    },
+    {
+      "name": "ProficiencySturdinessOfTheTundraArmor",
+      "guid": "7eae0ddceda5ba846a362664a11bd11b",
+      "type": "Armor",
+      "proficiencies": [
+        "MediumArmorCategory"
+      ],
+      "forbiddenItemTags": [],
+      "content_pack": "BaseGame"
+    },
+    {
+      "name": "ProficiencyTraditionCourtMageAlwaysPreparedShield",
+      "guid": "a3bf6d29d6b471145b7e129c89933b3f",
+      "type": "Armor",
+      "proficiencies": [
+        "ShieldCategory"
+      ],
+      "forbiddenItemTags": [],
+      "content_pack": "LostValley"
+    },
+    {
+      "name": "ProficiencyWarlockArmor",
+      "guid": "af89dc9ccfb2adc409e68b8982b36233",
+      "type": "Armor",
+      "proficiencies": [
+        "LightArmorCategory"
+      ],
+      "forbiddenItemTags": [],
+      "content_pack": "BaseGame"
+    },
+    {
+      "name": "ProficiencyGnomeRockArtificersLore",
+      "guid": "7d282cbbaf257504089ab87cbb301c3d",
+      "type": "Expertise",
+      "proficiencies": [
+        "History"
+      ],
+      "content_pack": "BaseGame"
+    },
+    {
+      "name": "ProficiencyGreenmageWardenOfTheForestStyle",
+      "guid": "635932027d220304287ee23d5561f9df",
+      "type": "FightingStyle",
+      "proficiencies": [
+        "Archery"
+      ],
+      "content_pack": "BaseGame"
+    },
+    {
+      "name": "ProficiencyTraditionCourtMageAlwaysPreparedProtection",
+      "guid": "2151377f6a56c5f49a26aad131827fd8",
+      "type": "FightingStyle",
+      "proficiencies": [
+        "Protection"
+      ],
+      "content_pack": "LostValley"
+    },
+    {
+      "name": "ProficiencyAllLanguages",
+      "guid": "49588ac1b01f26148ac73aea7dcfddab",
+      "type": "Language",
+      "proficiencies": [
+        "Language_Abyssal",
+        "Language_Common",
+        "Language_Draconic",
+        "Language_Druidic",
+        "Language_Dwarvish",
+        "Language_Elvish",
+        "Language_Giant",
+        "Language_Gnomish",
+        "Language_Goblin",
+        "Language_Halfling",
+        "Language_Infernal",
+        "Language_Orc",
+        "Language_SpyCode",
+        "Language_Terran",
+        "Language_Tirmarian"
+      ],
+      "content_pack": "BaseGame"
+    },
+    {
+      "name": "ProficiencyAllLanguagesButCode",
+      "guid": "272c4ee91a47c5a40a19a20d173e8e0b",
+      "type": "Language",
+      "proficiencies": [
+        "Language_Abyssal",
+        "Language_Common",
+        "Language_Draconic",
+        "Language_Druidic",
+        "Language_Dwarvish",
+        "Language_Elvish",
+        "Language_Giant",
+        "Language_Gnomish",
+        "Language_Goblin",
+        "Language_Halfling",
+        "Language_Infernal",
+        "Language_Orc",
+        "Language_Terran",
+        "Language_Tirmarian"
+      ],
+      "content_pack": "BaseGame"
+    },
+    {
+      "name": "ProficiencyAmbassador",
+      "guid": "46947fe8508cb1b44bb45b3fe440a687",
+      "type": "Language",
+      "proficiencies": [
+        "Language_Goblin",
+        "Language_Terran",
+        "Language_Giant",
+        "Language_Orc"
+      ],
+      "content_pack": "BaseGame"
+    },
+    {
+      "name": "ProficiencyArmor_Of_The_Forest2",
+      "guid": "f25ee5efbb976f14ea386a601e3b70f4",
+      "type": "Language",
+      "proficiencies": [
+        "Language_Draconic",
+        "Language_Druidic",
+        "Language_Terran",
+        "Language_Elvish"
+      ],
+      "content_pack": "BaseGame"
+    },
+    {
+      "name": "ProficiencyBeltOfDwarvenKind",
+      "guid": "abad00ce6976c7744bed26af06077390",
+      "type": "Language",
+      "proficiencies": [
+        "Language_Dwarvish"
+      ],
+      "content_pack": "BaseGame"
+    },
+    {
+      "name": "ProficiencyDomainInsightDivineLore",
+      "guid": "bd6592734d9e8a2438291ecd6777250d",
+      "type": "Language",
+      "proficiencies": [
+        "Language_Common",
+        "Language_Goblin",
+        "Language_Dwarvish",
+        "Language_SpyCode",
+        "Language_Terran",
+        "Language_Tirmarian",
+        "Language_Elvish",
+        "Language_Halfling",
+        "Language_Giant",
+        "Language_Orc"
+      ],
+      "content_pack": "BaseGame"
+    },
+    {
+      "name": "ProficiencyDragonbornLanguages",
+      "guid": "1bca31a64e676814ba7566001c132d1c",
+      "type": "Language",
+      "proficiencies": [
+        "Language_Common",
+        "Language_Draconic"
+      ],
+      "content_pack": "InnerStrength"
+    },
+    {
+      "name": "ProficiencyDruidLanguage",
+      "guid": "b11e2d649629dba48afc166b30601be7",
+      "type": "Language",
+      "proficiencies": [
+        "Language_Druidic"
+      ],
+      "content_pack": "PrimalCalling"
+    },
+    {
+      "name": "ProficiencyDwarfLanguages",
+      "guid": "bc18fab78e7b7414590755243ca5b6d3",
+      "type": "Language",
+      "proficiencies": [
+        "Language_Common",
+        "Language_Dwarvish"
+      ],
+      "content_pack": "BaseGame"
+    },
+    {
+      "name": "ProficiencyElfStaticLanguages",
+      "guid": "29e56f27ba2f91848b052476f1b12901",
+      "type": "Language",
+      "proficiencies": [
+        "Language_Elvish",
+        "Language_Common"
+      ],
+      "content_pack": "BaseGame"
+    },
+    {
+      "name": "ProficiencyElfSylvanStaticLanguages",
+      "guid": "ede392a046aa25a42a4e35e9d6fcf993",
+      "type": "Language",
+      "proficiencies": [
+        "Language_Common",
+        "Language_Elvish",
+        "Language_Dwarvish",
+        "Language_Halfling"
+      ],
+      "content_pack": "BaseGame"
+    },
+    {
+      "name": "ProficiencyGnomeStaticLanguages",
+      "guid": "ea3e00dfdf6a13342aa514a212a0ed14",
+      "type": "Language",
+      "proficiencies": [
+        "Language_Common",
+        "Language_Gnomish"
+      ],
+      "content_pack": "BaseGame"
+    },
+    {
+      "name": "ProficiencyHalfElfStaticLanguages",
+      "guid": "8a3ac0c3c1a77f8469667b482fea2ee8",
+      "type": "Language",
+      "proficiencies": [
+        "Language_Common",
+        "Language_Elvish"
+      ],
+      "content_pack": "BaseGame"
+    },
+    {
+      "name": "ProficiencyHalfOrcStaticLanguages",
+      "guid": "7d93ec92bf7dabc419d2bfbccaa47543",
+      "type": "Language",
+      "proficiencies": [
+        "Language_Orc",
+        "Language_Common"
+      ],
+      "content_pack": "BaseGame"
+    },
+    {
+      "name": "ProficiencyHalflingStaticLanguages",
+      "guid": "537bb3cfb33dc8d4f8a618bc4f7d85cc",
+      "type": "Language",
+      "proficiencies": [
+        "Language_Common",
+        "Language_Halfling"
+      ],
+      "content_pack": "BaseGame"
+    },
+    {
+      "name": "ProficiencyHumanStaticLanguages",
+      "guid": "02222a9bf6de8bf41ad758bea29829f8",
+      "type": "Language",
+      "proficiencies": [
+        "Language_Common"
+      ],
+      "content_pack": "BaseGame"
+    },
+    {
+      "name": "ProficiencyOathOfTirmarBonusLanguage",
+      "guid": "7bacacf0acb0e5d4ca52cb76639610af",
+      "type": "Language",
+      "proficiencies": [
+        "Language_Tirmarian"
+      ],
+      "content_pack": "BaseGame"
+    },
+    {
+      "name": "ProficiencySorcererDraconicKnowledge",
+      "guid": "832aac71bbcb30546b71bdea1d24a442",
+      "type": "Language",
+      "proficiencies": [
+        "Language_Draconic"
+      ],
+      "content_pack": "BaseGame"
+    },
+    {
+      "name": "ProficiencySpyLanguage",
+      "guid": "787c6607f2f8f3e4290b8d0158acee4b",
+      "type": "Language",
+      "proficiencies": [
+        "Language_SpyCode"
+      ],
+      "content_pack": "BaseGame"
+    },
+    {
+      "name": "ProficiencyTieflingStaticLanguages",
+      "guid": "8bd5b5d595078304981b5d982dbebdfd",
+      "type": "Language",
+      "proficiencies": [
+        "Language_Common",
+        "Language_Infernal"
+      ],
+      "content_pack": "BaseGame"
+    },
+    {
+      "name": "ProficiencyBarbarianSavingThrow",
+      "guid": "a17f7b9828363e247ba81a856ca06ff8",
+      "type": "SavingThrow",
+      "proficiencies": [
+        "Strength",
+        "Constitution"
+      ],
+      "content_pack": "BaseGame"
+    },
+    {
+      "name": "ProficiencyBardSavingThrow",
+      "guid": "cfc942ca41203a84a86c56e20bf0223c",
+      "type": "SavingThrow",
+      "proficiencies": [
+        "Dexterity",
+        "Charisma"
+      ],
+      "content_pack": "InnerStrength"
+    },
+    {
+      "name": "ProficiencyClericSavingThrow",
+      "guid": "8b24cb1d41e043a4d9fb90180191f946",
+      "type": "SavingThrow",
+      "proficiencies": [
+        "Wisdom",
+        "Charisma"
+      ],
+      "content_pack": "BaseGame"
+    },
+    {
+      "name": "ProficiencyDruidSavingThrow",
+      "guid": "767234f7d5f79054bb941960f304108d",
+      "type": "SavingThrow",
+      "proficiencies": [
+        "Intelligence",
+        "Wisdom"
+      ],
+      "content_pack": "PrimalCalling"
+    },
+    {
+      "name": "ProficiencyFighterSavingThrow",
+      "guid": "3f18e79fbcbc90c4ca632191a6ba7ca0",
+      "type": "SavingThrow",
+      "proficiencies": [
+        "Strength",
+        "Constitution"
+      ],
+      "content_pack": "BaseGame"
+    },
+    {
+      "name": "ProficiencyKindredSpiritApe",
+      "guid": "1182dd8402b9e5a429512e4eb180947e",
+      "type": "SavingThrow",
+      "proficiencies": [
+        "Dexterity"
+      ],
+      "content_pack": "BaseGame"
+    },
+    {
+      "name": "ProficiencyMonkDiamondSoulSavingThrow",
+      "guid": "ae3a6121ff6d06e46a36f71b68fc2415",
+      "type": "SavingThrow",
+      "proficiencies": [
+        "Strength",
+        "Dexterity",
+        "Constitution",
+        "Intelligence",
+        "Wisdom",
+        "Charisma"
+      ],
+      "content_pack": "InnerStrength"
+    },
+    {
+      "name": "ProficiencyMonkSavingThrow",
+      "guid": "457fd2ba26db16c4289d4fa629006e00",
+      "type": "SavingThrow",
+      "proficiencies": [
+        "Strength",
+        "Dexterity"
+      ],
+      "content_pack": "InnerStrength"
+    },
+    {
+      "name": "ProficiencyPaladinSavingThrow",
+      "guid": "f798d66e2501fd94dab4e2863d3f4b95",
+      "type": "SavingThrow",
+      "proficiencies": [
+        "Wisdom",
+        "Charisma"
+      ],
+      "content_pack": "BaseGame"
+    },
+    {
+      "name": "ProficiencyRangerSavingThrow",
+      "guid": "ef3518fa077dd744a961d1f866851715",
+      "type": "SavingThrow",
+      "proficiencies": [
+        "Strength",
+        "Dexterity"
+      ],
+      "content_pack": "BaseGame"
+    },
+    {
+      "name": "ProficiencyRogueSavingThrow",
+      "guid": "6c9b10892633840428b2df5ce99005bf",
+      "type": "SavingThrow",
+      "proficiencies": [
+        "Dexterity",
+        "Intelligence"
+      ],
+      "content_pack": "BaseGame"
+    },
+    {
+      "name": "ProficiencyRogueSlipperyMind",
+      "guid": "6f3028b39983672448e68a1c068db2c2",
+      "type": "SavingThrow",
+      "proficiencies": [
+        "Wisdom"
+      ],
+      "content_pack": "BaseGame"
+    },
+    {
+      "name": "ProficiencyShockArcanistWarcasting",
+      "guid": "5ec7a963a6f51864688421e6d741116e",
+      "type": "SavingThrow",
+      "proficiencies": [
+        "Constitution"
+      ],
+      "content_pack": "BaseGame"
+    },
+    {
+      "name": "ProficiencySorcererSavingThrow",
+      "guid": "7b088eda8c859a0409791dbd3ebf314f",
+      "type": "SavingThrow",
+      "proficiencies": [
+        "Constitution",
+        "Charisma"
+      ],
+      "content_pack": "BaseGame"
+    },
+    {
+      "name": "ProficiencyWarlockSavingThrow",
+      "guid": "6cc3744c274cfc2498706b1b188f5b05",
+      "type": "SavingThrow",
+      "proficiencies": [
+        "Wisdom",
+        "Charisma"
+      ],
+      "content_pack": "BaseGame"
+    },
+    {
+      "name": "ProficiencyWizardSavingThrow",
+      "guid": "25753a6dc3e608d43bbf4648c7855bea",
+      "type": "SavingThrow",
+      "proficiencies": [
+        "Intelligence",
+        "Wisdom"
+      ],
+      "content_pack": "BaseGame"
+    },
+    {
+      "name": "ProficiencyAcademicSkills",
+      "guid": "e18acf0ef457a7647bd8d3f00c40977b",
+      "type": "Skill",
+      "proficiencies": [
+        "Arcana",
+        "Nature",
+        "Insight"
+      ],
+      "content_pack": "BaseGame"
+    },
+    {
+      "name": "ProficiencyAcolyteSkills",
+      "guid": "46835e8f62771d94ba3a6aea9e40fa6d",
+      "type": "Skill",
+      "proficiencies": [
+        "Insight",
+        "Religion",
+        "Nature"
+      ],
+      "content_pack": "BaseGame"
+    },
+    {
+      "name": "ProficiencyAesceticSkills",
+      "guid": "31eadd81f21455e46acb1e3f684f894e",
+      "type": "Skill",
+      "proficiencies": [
+        "Survival",
+        "Insight"
+      ],
+      "content_pack": "BaseGame"
+    },
+    {
+      "name": "ProficiencyAristocratSkills",
+      "guid": "fe89e35f3e0ff624a8c8bdbfbd9b8e06",
+      "type": "Skill",
+      "proficiencies": [
+        "History",
+        "Persuasion",
+        "Intimidation"
+      ],
+      "content_pack": "BaseGame"
+    },
+    {
+      "name": "ProficiencyArmor_OfTheBlackMarsh",
+      "guid": "9d49675b7687c6d4497c081357d57459",
+      "type": "Skill",
+      "proficiencies": [
+        "Nature",
+        "Perception",
+        "Survival"
+      ],
+      "content_pack": "BaseGame"
+    },
+    {
+      "name": "ProficiencyArmor_Of_The_Forest",
+      "guid": "415492f6134857c4a8f04ceb66ebe25f",
+      "type": "Skill",
+      "proficiencies": [
+        "History"
+      ],
+      "content_pack": "BaseGame"
+    },
+    {
+      "name": "ProficiencyArmor_Of_The_Oak",
+      "guid": "982f1f98f76c9fb42939d4854c4dc22f",
+      "type": "Skill",
+      "proficiencies": [
+        "Nature"
+      ],
+      "content_pack": "BaseGame"
+    },
+    {
+      "name": "ProficiencyArmor_PraetorChainshirt",
+      "guid": "8ebefd0d523ea784bbe7ebd42462e017",
+      "type": "Skill",
+      "proficiencies": [
+        "Intimidation"
+      ],
+      "content_pack": "PalaceOfIce"
+    },
+    {
+      "name": "ProficiencyArtistSkills",
+      "guid": "36fe43f1ea8dcf94d99f66a7ce52c741",
+      "type": "Skill",
+      "proficiencies": [
+        "Deception",
+        "Persuasion",
+        "Performance"
+      ],
+      "content_pack": "BaseGame"
+    },
+    {
+      "name": "ProficiencyCommanderSkills",
+      "guid": "2e72779ce57b9cc4488dc6d45b323fc3",
+      "type": "Skill",
+      "proficiencies": [
+        "Insight",
+        "Intimidation"
+      ],
+      "content_pack": "BaseGame"
+    },
+    {
+      "name": "ProficiencyDomainLawCommandingPresenceIntimidation",
+      "guid": "3bc36e36aae76ee4ca2140705d451f4a",
+      "type": "Skill",
+      "proficiencies": [
+        "Intimidation"
+      ],
+      "content_pack": "BaseGame"
+    },
+    {
+      "name": "ProficiencyDomainMischiefTrickster",
+      "guid": "b52e06fd31a96c548a9ad308f23ea0b5",
+      "type": "Skill",
+      "proficiencies": [
+        "Stealth",
+        "Deception"
+      ],
+      "content_pack": "LostValley"
+    },
+    {
+      "name": "ProficiencyElfKeenSenses",
+      "guid": "531f0b2fe59517a45a4c0cd65cd7acda",
+      "type": "Skill",
+      "proficiencies": [
+        "Perception"
+      ],
+      "content_pack": "BaseGame"
+    },
+    {
+      "name": "ProficiencyElfSylvanSurvival",
+      "guid": "520175d245459b34080378dbcf19564e",
+      "type": "Skill",
+      "proficiencies": [
+        "Survival",
+        "Athletics"
+      ],
+      "content_pack": "BaseGame"
+    },
+    {
+      "name": "ProficiencyGarbOfThePrudentShield",
+      "guid": "76618c783ab79994ab3afd8c7e5fda68",
+      "type": "Skill",
+      "proficiencies": [
+        "Arcana"
+      ],
+      "content_pack": "BaseGame"
+    },
+    {
+      "name": "ProficiencyGnomeShadowStealthy",
+      "guid": "58bf04232c701ce45b14a99183cd4d88",
+      "type": "Skill",
+      "proficiencies": [
+        "Stealth"
+      ],
+      "content_pack": "BaseGame"
+    },
+    {
+      "name": "ProficiencyHalfOrcMenacing",
+      "guid": "3173eb62c1711bc4ba72f1ddae7a0c8a",
+      "type": "Skill",
+      "proficiencies": [
+        "Intimidation"
+      ],
+      "content_pack": "BaseGame"
+    },
+    {
+      "name": "ProficiencyLawkeeperSkills",
+      "guid": "1913ada4a892ad64198949fa0beecbff",
+      "type": "Skill",
+      "proficiencies": [
+        "Perception",
+        "Intimidation"
+      ],
+      "content_pack": "BaseGame"
+    },
+    {
+      "name": "ProficiencyLowlifeSkills",
+      "guid": "3f9e0c8f9ca51d846876fe469c4f740d",
+      "type": "Skill",
+      "proficiencies": [
+        "SleightOfHand",
+        "Stealth",
+        "Deception"
+      ],
+      "content_pack": "BaseGame"
+    },
+    {
+      "name": "ProficiencyOccultistSkills",
+      "guid": "316d9cf44dd985e4b9d0c9c1f08eb77a",
+      "type": "Skill",
+      "proficiencies": [
+        "Arcana",
+        "Deception"
+      ],
+      "content_pack": "BaseGame"
+    },
+    {
+      "name": "ProficiencyPhilosopherSkills",
+      "guid": "54a8fe487696b1349ba13b64451a1620",
+      "type": "Skill",
+      "proficiencies": [
+        "Medecine",
+        "Persuasion"
+      ],
+      "content_pack": "BaseGame"
+    },
+    {
+      "name": "ProficiencySellSwordSkills",
+      "guid": "b1416afa69c73264f8d23948d6f65c3b",
+      "type": "Skill",
+      "proficiencies": [
+        "Athletics",
+        "Intimidation"
+      ],
+      "content_pack": "BaseGame"
+    },
+    {
+      "name": "ProficiencySpySkills",
+      "guid": "aabce064785be4d49b3f9cce39f7d64f",
+      "type": "Skill",
+      "proficiencies": [
+        "Stealth",
+        "Deception",
+        "Nature"
+      ],
+      "content_pack": "BaseGame"
+    },
+    {
+      "name": "ProficiencyWandererSkills",
+      "guid": "84f2dfd0683b383478d1f936193c5c68",
+      "type": "Skill",
+      "proficiencies": [
+        "Survival",
+        "Nature"
+      ],
+      "content_pack": "BaseGame"
+    },
+    {
+      "name": "ProficiencyBeguilingInfluence",
+      "guid": "7321bd879a398d049a09c060a6ccceb3",
+      "type": "SkillOrExpertise",
+      "proficiencies": [
+        "Deception",
+        "Persuasion"
+      ],
+      "content_pack": "BaseGame"
+    },
+    {
+      "name": "ProficiencyFeatInitiateAlchemistSkill",
+      "guid": "2cfca5a3fa2f5c3418590b8b385bccb2",
+      "type": "SkillOrExpertise",
+      "proficiencies": [
+        "Nature"
+      ],
+      "content_pack": "BaseGame"
+    },
+    {
+      "name": "ProficiencyFeatInitiateEnchanterSkill",
+      "guid": "18b5c7c61d41c2f409848c83ddf6d9fc",
+      "type": "SkillOrExpertise",
+      "proficiencies": [
+        "Arcana"
+      ],
+      "content_pack": "BaseGame"
+    },
+    {
+      "name": "ProficiencyFeatManipulatorSkillOrExpertise",
+      "guid": "d0e0c050dbe9c4a4e9128966a168fe53",
+      "type": "SkillOrExpertise",
+      "proficiencies": [
+        "Deception",
+        "Intimidation",
+        "Persuasion"
+      ],
+      "content_pack": "BaseGame"
+    },
+    {
+      "name": "ProficiencyRoguishHoodlumMeanMug",
+      "guid": "a5cfe2ceb4d88d145b415552a04fb6ba",
+      "type": "SkillOrExpertise",
+      "proficiencies": [
+        "Intimidation"
+      ],
+      "content_pack": "LostValley"
+    },
+    {
+      "name": "ProficienctSpySkillsTool",
+      "guid": "adb95e0f30275324b83953cc29920bb6",
+      "type": "Tool",
+      "proficiencies": [
+        "PoisonersKitType"
+      ],
+      "content_pack": "BaseGame"
+    },
+    {
+      "name": "ProficiencyAcademicSkillsTool",
+      "guid": "020888bac2a715840a1fa1fb4ac6975c",
+      "type": "Tool",
+      "proficiencies": [
+        "EnchantingToolType"
+      ],
+      "content_pack": "BaseGame"
+    },
+    {
+      "name": "ProficiencyAcolyteToolsSkills",
+      "guid": "497c13410a0ea564a9bcae0d7d445f37",
+      "type": "Tool",
+      "proficiencies": [
+        "HerbalismKitType"
+      ],
+      "content_pack": "BaseGame"
+    },
+    {
+      "name": "ProficiencyAesceticToolsSkills",
+      "guid": "490965b5c91b60f42936298914525896",
+      "type": "Tool",
+      "proficiencies": [
+        "HerbalismKitType"
+      ],
+      "content_pack": "BaseGame"
+    },
+    {
+      "name": "ProficiencyBardTools",
+      "guid": "9759007f1aff10b4c84c6e30ba68a5dc",
+      "type": "Tool",
+      "proficiencies": [
+        "ArtisanToolsCategory"
+      ],
+      "content_pack": "InnerStrength"
+    },
+    {
+      "name": "ProficiencyClericTools",
+      "guid": "2931f00f52c8c2a4e8ee239dd8ff7f0b",
+      "type": "Tool",
+      "proficiencies": [
+        "ScrollKitType"
+      ],
+      "content_pack": "BaseGame"
+    },
+    {
+      "name": "ProficiencyFeatInitiateAlchemistTool1",
+      "guid": "783096458c4d9ea4cbf3097368c91f91",
+      "type": "Tool",
+      "proficiencies": [
+        "HerbalismKitType"
+      ],
+      "content_pack": "BaseGame"
+    },
+    {
+      "name": "ProficiencyFeatInitiateAlchemistTool2",
+      "guid": "1ef980b89fa4ca5488877e2419c19496",
+      "type": "Tool",
+      "proficiencies": [
+        "PoisonersKitType"
+      ],
+      "content_pack": "BaseGame"
+    },
+    {
+      "name": "ProficiencyFeatInitiateEnchanterTool",
+      "guid": "69edc46afa2dfb142bd241c08665b7cb",
+      "type": "Tool",
+      "proficiencies": [
+        "EnchantingToolType"
+      ],
+      "content_pack": "BaseGame"
+    },
+    {
+      "name": "ProficiencyLowLifeSkillsTools",
+      "guid": "0203469e084a8574c873a7d0cc0e3791",
+      "type": "Tool",
+      "proficiencies": [
+        "ThievesToolsType"
+      ],
+      "content_pack": "BaseGame"
+    },
+    {
+      "name": "ProficiencyMonkTools",
+      "guid": "9239aa8abbb8462c965fd472067eef91",
+      "type": "Tool",
+      "proficiencies": [
+        "ArtisanToolSmithToolsType"
+      ],
+      "content_pack": "InnerStrength"
+    },
+    {
+      "name": "ProficiencyOccultistToolsSkills",
+      "guid": "cd52d25bb161ec7438f3098e226e8059",
+      "type": "Tool",
+      "proficiencies": [
+        "ScrollKitType"
+      ],
+      "content_pack": "BaseGame"
+    },
+    {
+      "name": "ProficiencyPeriaptOfTheMasterEnchanterSkillsTool",
+      "guid": "720693fa4eb2ce04f8ba9dbe755b5939",
+      "type": "Tool",
+      "proficiencies": [
+        "EnchantingToolType"
+      ],
+      "content_pack": "BaseGame"
+    },
+    {
+      "name": "ProficiencyPhilosopherTools",
+      "guid": "f13375cbf47cb7e409c1c6daa3613af0",
+      "type": "Tool",
+      "proficiencies": [
+        "HerbalismKitType"
+      ],
+      "content_pack": "BaseGame"
+    },
+    {
+      "name": "ProficiencyRogueTools",
+      "guid": "c885e9692adb8dc42b91f78051f9408b",
+      "type": "Tool",
+      "proficiencies": [
+        "ThievesToolsType"
+      ],
+      "content_pack": "BaseGame"
+    },
+    {
+      "name": "ProficiencyRoguishDarkweaver",
+      "guid": "a0db1027558e45e4391e04fda7b1bb93",
+      "type": "Tool",
+      "proficiencies": [
+        "PoisonersKitType"
+      ],
+      "content_pack": "BaseGame"
+    },
+    {
+      "name": "ProficiencySmithTools",
+      "guid": "3c6eaf7ff81d3d34fa5cbf659e22dbef",
+      "type": "Tool",
+      "proficiencies": [
+        "ArtisanToolSmithToolsType"
+      ],
+      "content_pack": "BaseGame"
+    },
+    {
+      "name": "ProficiencySorcererTools",
+      "guid": "4fee07bb54769b042925d427fc340448",
+      "type": "Tool",
+      "proficiencies": [
+        "HerbalismKitType",
+        "EnchantingToolType"
+      ],
+      "content_pack": "BaseGame"
+    },
+    {
+      "name": "ProficiencyWandererTools",
+      "guid": "b33e36032f2146749902f10464ced6ba",
+      "type": "Tool",
+      "proficiencies": [
+        "HerbalismKitType",
+        "ArtisanToolSmithToolsType"
+      ],
+      "content_pack": "BaseGame"
+    },
+    {
+      "name": "ProficiencyWizardTools",
+      "guid": "2c345e90dd967ec4fa692fae757a75cf",
+      "type": "Tool",
+      "proficiencies": [
+        "ScrollKitType",
+        "EnchantingToolType"
+      ],
+      "content_pack": "BaseGame"
+    },
+    {
+      "name": "ProficiencyFeatLockbreaker",
+      "guid": "c589ca6fc8670d74fb4a27b2ebe8fd1b",
+      "type": "ToolOrExpertise",
+      "proficiencies": [
+        "ThievesToolsType"
+      ],
+      "content_pack": "BaseGame"
+    },
+    {
+      "name": "ProficiencyBarbarianWeapon",
+      "guid": "c8d029b8327ee6749ad36fab8ad3de44",
+      "type": "Weapon",
+      "proficiencies": [
+        "SimpleWeaponCategory",
+        "MartialWeaponCategory"
+      ],
+      "content_pack": "BaseGame"
+    },
+    {
+      "name": "ProficiencyBardWeapon",
+      "guid": "7a40cff719b5f204bad64cb9452914b2",
+      "type": "Weapon",
+      "proficiencies": [
+        "SimpleWeaponCategory",
+        "ShortswordType",
+        "LongswordType",
+        "RapierType"
+      ],
+      "content_pack": "InnerStrength"
+    },
+    {
+      "name": "ProficiencyBracersOfArchery",
+      "guid": "2965347dabcf0824fb44b49d7f797470",
+      "type": "Weapon",
+      "proficiencies": [
+        "LongbowType",
+        "ShortbowType"
+      ],
+      "content_pack": "BaseGame"
+    },
+    {
+      "name": "ProficiencyClericWeapon",
+      "guid": "68162c73a478b304893a294b965b2764",
+      "type": "Weapon",
+      "proficiencies": [
+        "SimpleWeaponCategory"
+      ],
+      "content_pack": "BaseGame"
+    },
+    {
+      "name": "ProficiencyDiscretionOfTheCoedymwarth",
+      "guid": "873420c03b0e4af4bbf7c2f040384703",
+      "type": "Weapon",
+      "proficiencies": [
+        "ShortswordType",
+        "ShortbowType",
+        "LongbowType"
+      ],
+      "content_pack": "BaseGame"
+    },
+    {
+      "name": "ProficiencyDomainBattleWepaon",
+      "guid": "bca0a31618c211b448dc1094ce9565f8",
+      "type": "Weapon",
+      "proficiencies": [
+        "MartialWeaponCategory"
+      ],
+      "content_pack": "BaseGame"
+    },
+    {
+      "name": "ProficiencyDruidWeapon",
+      "guid": "feaeb6e5b71abce44a8b106116356e32",
+      "type": "Weapon",
+      "proficiencies": [
+        "ClubType",
+        "DaggerType",
+        "DartType",
+        "JavelinType",
+        "MaceType",
+        "QuarterstaffType",
+        "ScimitarType",
+        "SpearType"
+      ],
+      "content_pack": "PrimalCalling"
+    },
+    {
+      "name": "ProficiencyDwarfSnowWeaponTraining",
+      "guid": "5863c46d2b53b994d926862cf805e307",
+      "type": "Weapon",
+      "proficiencies": [
+        "HeavyCrossbowType"
+      ],
+      "content_pack": "BaseGame"
+    },
+    {
+      "name": "ProficiencyDwarfWeaponTraining",
+      "guid": "a1e827cb544cb494daebb6c9084c4bb4",
+      "type": "Weapon",
+      "proficiencies": [
+        "BattleaxeType",
+        "HandaxeType",
+        "WarhammerType"
+      ],
+      "content_pack": "BaseGame"
+    },
+    {
+      "name": "ProficiencyElfWeaponTraining",
+      "guid": "d834d84ae89d67846af1a9262e0f62ff",
+      "type": "Weapon",
+      "proficiencies": [
+        "LongswordType",
+        "ShortswordType",
+        "ShortbowType",
+        "LongbowType"
+      ],
+      "content_pack": "BaseGame"
+    },
+    {
+      "name": "ProficiencyFighterWeapon",
+      "guid": "b042ddec31ba7f04bbc4e0676716c76f",
+      "type": "Weapon",
+      "proficiencies": [
+        "SimpleWeaponCategory",
+        "MartialWeaponCategory"
+      ],
+      "content_pack": "BaseGame"
+    },
+    {
+      "name": "ProficiencyGreenmageWardenOfTheForestBow",
+      "guid": "fa78caed9b59d3342b64e59e6771bed3",
+      "type": "Weapon",
+      "proficiencies": [
+        "ShortbowType"
+      ],
+      "content_pack": "BaseGame"
+    },
+    {
+      "name": "ProficiencyLawkeeperSkillsWeapons",
+      "guid": "6b19951c96150934fbcd996394aef774",
+      "type": "Weapon",
+      "proficiencies": [
+        "MartialWeaponCategory"
+      ],
+      "content_pack": "BaseGame"
+    },
+    {
+      "name": "ProficiencyMightOfTheIronLegion",
+      "guid": "9e31cba61f8d27d4c8e909a6b330f68b",
+      "type": "Weapon",
+      "proficiencies": [
+        "LongswordType",
+        "GreatswordType",
+        "BattleaxeType"
+      ],
+      "content_pack": "BaseGame"
+    },
+    {
+      "name": "ProficiencyMonkWeapon",
+      "guid": "34b45490614f9e54fa5babf4a5db2740",
+      "type": "Weapon",
+      "proficiencies": [
+        "SimpleWeaponCategory",
+        "ShortswordType"
+      ],
+      "content_pack": "InnerStrength"
+    },
+    {
+      "name": "ProficiencyPactBladeMartialWeapon",
+      "guid": "30a3f0cd7c8168f4da44fb99b1ed0bd5",
+      "type": "Weapon",
+      "proficiencies": [
+        "MartialWeaponCategory"
+      ],
+      "content_pack": "BaseGame"
+    },
+    {
+      "name": "ProficiencyPaladinWeapon",
+      "guid": "3bc43e0283c86d344a080ad772627755",
+      "type": "Weapon",
+      "proficiencies": [
+        "SimpleWeaponCategory",
+        "MartialWeaponCategory"
+      ],
+      "content_pack": "BaseGame"
+    },
+    {
+      "name": "ProficiencyRangerWeapon",
+      "guid": "3aedbf96ba9eeb14e94293b2c2b40975",
+      "type": "Weapon",
+      "proficiencies": [
+        "SimpleWeaponCategory",
+        "MartialWeaponCategory"
+      ],
+      "content_pack": "BaseGame"
+    },
+    {
+      "name": "ProficiencyRogueWeapon",
+      "guid": "b883d4b0ebad9e344893789611d57b00",
+      "type": "Weapon",
+      "proficiencies": [
+        "SimpleWeaponCategory",
+        "LongswordType",
+        "RapierType",
+        "ShortswordType"
+      ],
+      "content_pack": "BaseGame"
+    },
+    {
+      "name": "ProficiencyRoguishHoodlumTheRightToolsArmor",
+      "guid": "15468fb13cc7fde4ca7202d044655874",
+      "type": "Weapon",
+      "proficiencies": [
+        "MartialWeaponCategory"
+      ],
+      "content_pack": "LostValley"
+    },
+    {
+      "name": "ProficiencySorcererWeapon",
+      "guid": "d6e4d7455028117418f54cbda213a3e9",
+      "type": "Weapon",
+      "proficiencies": [
+        "DaggerType",
+        "DartType",
+        "QuarterstaffType",
+        "LightCrossbowType"
+      ],
+      "content_pack": "BaseGame"
+    },
+    {
+      "name": "ProficiencySturdinessOfTheTundra",
+      "guid": "70680c8d1344fae4d91605a12f7d52b2",
+      "type": "Weapon",
+      "proficiencies": [
+        "WarhammerType",
+        "HeavyCrossbowType",
+        "LightCrossbowType"
+      ],
+      "content_pack": "BaseGame"
+    },
+    {
+      "name": "ProficiencyWarlockWeapon",
+      "guid": "c13cf034567d0f24f90ae0e93bd0b120",
+      "type": "Weapon",
+      "proficiencies": [
+        "SimpleWeaponCategory"
+      ],
+      "content_pack": "BaseGame"
+    },
+    {
+      "name": "ProficiencyWizardWeapon",
+      "guid": "3daf77db56dbc494aab0dc4c80f66c02",
+      "type": "Weapon",
+      "proficiencies": [
+        "DaggerType",
+        "DartType",
+        "QuarterstaffType",
+        "LightCrossbowType"
+      ],
+      "content_pack": "BaseGame"
+    }
+  ]
+}

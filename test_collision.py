@@ -3,16 +3,15 @@
 import os
 
 os.environ["SOLASTA_LANG"] = "pt"
-import sys
 import unittest
 import struct
-from pathlib import Path
 from create_item import add, catalog, Save
 from add_item import allocate_guid, path_to_slot
 from inventory import child
 from editor_core import field, tag, FormatError
+from test_support import path_argument
 
-ROOT = Path(sys.argv.pop(1))
+ROOT = path_argument(required=True)
 
 
 def counter(s):

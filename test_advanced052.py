@@ -1,14 +1,13 @@
 import os
 
 os.environ["SOLASTA_LANG"] = "pt"
-import sys
 import unittest
-from pathlib import Path
 from editor_core import Save, FormatError
 import advanced05 as a
 from advanced_rules052 import compatible, spell_label, quest_kind
+from test_support import path_argument
 
-P = Path(sys.argv.pop(1))
+P = path_argument(required=True)
 
 
 class Advanced052(unittest.TestCase):

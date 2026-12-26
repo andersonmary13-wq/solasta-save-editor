@@ -1,95 +1,65 @@
 # Solasta Save Editor
 
-**v0.5.5 — experimental public preview** · Python 3.10+ · English / Portuguese (Brazil) · MIT License
+[Open the web editor](https://andersonmary13-wq.github.io/solasta-save-editor/) · [Windows x64](https://github.com/andersonmary13-wq/solasta-save-editor/releases/latest) · [Download source](https://github.com/andersonmary13-wq/solasta-save-editor/archive/refs/heads/main.zip) · [Português](#português-do-brasil)
 
-An unofficial, free, open-source local save editor for **Solasta: Crown of the Magister**. It reads and edits supported GZIP-compressed `.sav` files directly, without modifying the game's installation or requiring a mod. A standalone Windows x64 executable (`SolastaSaveEditor.exe`) is built automatically from this repository's public source code via GitHub Actions and published on [Releases](https://github.com/andersonmary13-wq/solasta-save-editor/releases) alongside its `SHA256SUMS.txt` checksum and MIT `LICENSE`. No game files or private saves are included.
+![An enchanted crown above a ruined observatory](web/crown.webp)
 
-> [!WARNING]
-> **Use a separate save slot and keep independent backups.** This is an experimental tool developed through reverse engineering of a limited set of early-campaign saves. Passing automated static analysis, binary round-trip checks, or seeing an immediate change in the game does **not** establish long-term campaign compatibility or guarantee the absence of bugs or vulnerabilities. Not all catalog items, DLCs, or campaigns have been individually validated. Edits to quest logic, spells, skills, feats, proficiencies, attunement, and class-specific features may cause delayed bugs, broken level-up choices, incorrect calculations, unavailable dialogue, missed rewards, or blocked campaign progression. Never edit your only copy of a save.
+Open a campaign save from **Solasta: Crown of the Magister**, choose a party member and edit a copy. You can give a rogue a wizard’s spellbook, add a single feat, adjust an item stack or change your party’s gold. Both versions support English and Brazilian Portuguese.
 
-## What can you edit in Solasta?
+**Keep the original save.** Load the edited copy in a separate slot and check your next level-up before you continue a long campaign. Some changes can affect later quests or leave you with no spells to choose.
 
-Solasta Save Editor is a free, open-source, standalone save game editor for Solasta: Crown of the Magister (Solasta 1). Edit supported `.sav` files offline, without installing a game mod or running a memory trainer.
+## Edit a save in your browser
 
-- **Character stats:** ability scores, optional experimental natural cap 40, HP restoration, experience, and supported proficiencies.
-- **Inventory:** gold and other recognized currencies, item stack quantities, item deletion, and supported item creation.
-- **Campaign:** faction reputation and experimental quest-state editing.
-- **Safety:** exclusive export to a new `.sav` file (never overwriting existing files), bounded GZIP decompression, and automatic `.original.bak` copy of the source save.
+1. Open [Solasta Save Editor](https://andersonmary13-wq.github.io/solasta-save-editor/). The first file takes a little longer to open while the browser loads the Python runtime.
+2. Click **Choose files** or drop a campaign `.sav` onto the page. On Windows, paste this path into File Explorer.
 
-See the validation table below and [docs/VALIDATION.md](docs/VALIDATION.md) before using experimental features.
+   ```text
+   %USERPROFILE%\AppData\LocalLow\Tactical Adventures\Solasta\Saves
+   ```
 
-**[Releases (Windows x64 EXE & checksums)](https://github.com/andersonmary13-wq/solasta-save-editor/releases)** · [Download source ZIP](https://github.com/andersonmary13-wq/solasta-save-editor/archive/refs/heads/main.zip) · [FAQ](FAQ.md) · [Security](SECURITY.md) · [Report a bug](https://github.com/andersonmary13-wq/solasta-save-editor/issues)
+3. Pick a character and apply your changes. Each open file has its own undo history. **Reset** returns to the original.
+4. Click **Download copy**, give it a new name and move the downloaded file to the Saves folder. Closing the tab clears the working copies.
 
-## Português (Brasil)
+The [browser interface](web/app.js) runs the [Python save engine](editor_core.py) in a [Web Worker](web/worker.js) through Pyodide. GitHub Pages serves the site, fonts and runtime. The editor keeps your saves in browser memory. It sends no save data to the server and includes no analytics. The language preference is stored locally.
 
-Editor de saves **gratuito e de código aberto** (licença MIT) para **Solasta: Crown of the Magister**. Permite editar atributos, moedas, inventário, experiência e reputação de facções diretamente em arquivos `.sav` locais, sem instalar mods nem alterar os arquivos do jogo. Magias, talentos, sintonização, itens inferidos do catálogo e missões possuem limitações experimentais — nem todos os itens do catálogo, DLCs ou campanhas foram validados individualmente.
+## Use the Windows version
 
-- **Executável Windows x64 (sem precisar instalar Python):** baixe o pacote `SolastaSaveEditor-v0.5.5-Windows-x64.zip` (ou diretamente `SolastaSaveEditor.exe`, `SHA256SUMS.txt` e `LICENSE`) na página oficial de [Releases](https://github.com/andersonmary13-wq/solasta-save-editor/releases). O executável é gerado automaticamente pelo GitHub Actions a partir do código-fonte público deste repositório. Como o binário **não possui assinatura digital** (Authenticode), o **Windows SmartScreen** pode exibir um aviso de editor desconhecido na primeira execução — baixe exclusivamente das Releases oficiais deste repositório e confira o hash SHA-256 (`Get-FileHash SolastaSaveEditor.exe -Algorithm SHA256`) antes de executar.
-- **Execução pelo código-fonte:** baixe o código-fonte, instale Python 3.10 ou superior com Tkinter e execute `ABRIR_EDITOR.bat` (ou `python editor.py`). O ZIP do código-fonte não inclui o `.exe`.
-- **Segurança e backups:** selecione **Português (Brasil)** no topo da interface, exporte sempre para um novo arquivo `.sav` em outro slot e **mantenha backups independentes** dos saves originais fora da pasta do jogo. Verificações automatizadas de código e segurança não constituem garantia absoluta de ausência de vulnerabilidades ou de falhas futuras na campanha. Não há garantia de compatibilidade com todos os saves, DLCs, mods ou Solasta 2.
+Download [the latest release](https://github.com/andersonmary13-wq/solasta-save-editor/releases/latest). The ZIP contains `SolastaSaveEditor.exe`, `SHA256SUMS.txt` and the license. Extract it and run the executable. You don’t need Python. The app is unsigned, so Windows may show a SmartScreen warning. See [Build and checksums](docs/BUILD.md) for verification steps.
 
-## Installation and usage
+Choose **Export new save + backup** to create a separate save and an untouched `.original.bak` copy. The desktop editor also offers save comparison. If you prefer to run the source, install Python 3.10 or later with Tk and launch `START_EDITOR.bat` or `python editor.py`.
 
-**Option 1 — Windows x64 executable (recommended on Windows):**
+## What you can change
 
-1. Open [Releases](https://github.com/andersonmary13-wq/solasta-save-editor/releases) and download `SolastaSaveEditor-v0.5.5-Windows-x64.zip` (or download `SolastaSaveEditor.exe`, `SHA256SUMS.txt`, and `LICENSE` directly).
-2. Verify the SHA-256 checksum in PowerShell (`Get-FileHash SolastaSaveEditor.exe -Algorithm SHA256`) against `SHA256SUMS.txt`.
-3. Run `SolastaSaveEditor.exe` (Python is not required).
-   - **Unsigned binary / SmartScreen notice:** The executable is built directly from the public source code via `.github/workflows/build-windows.yml` (see [docs/BUILD.md](docs/BUILD.md)), using only Python's standard library at runtime, and remains **digitally unsigned**. Because it has no paid code-signing certificate, **Windows Defender SmartScreen** may show a warning dialog. Only run binaries obtained from this repository's official Releases after verifying the SHA-256 checksum, or run from source instead.
+| Area | Options |
+| --- | --- |
+| Character | Ability scores up to 30, optional natural limit of 40, healing and XP targets through level 16 where supported |
+| Training | Individual or multiple feats, skills, languages, racial traits and weapon or armor proficiencies |
+| Spells | 11 casting profiles, 32 subclass lists, individual spells, cantrips, spellbooks, preparation, pact slots and Mystic Arcanum |
+| Inventory | Add or remove supported items, edit stack sizes and manage attunement |
+| Campaign | Party funds, faction reputation and selected quest states |
 
-**Option 2 — Running from Python source:**
+The editor targets **save format 12**. The local game checks used Solasta 1.5.46 for Windows. The base campaign and Lost Valley stop at level 12. Palace of Ice supports level 16. Custom adventures can also reach 16. Solasta handles the actual level-up.
 
-1. Download the source archive from Releases (or clone the repository) and extract it into a new dedicated directory.
-2. Install [Python 3.10 or newer](https://www.python.org/downloads/) with Tkinter. On Windows, run `START_EDITOR.bat` (or `ABRIR_EDITOR.bat`). Alternatively run `python editor.py` from the source directory.
+**Multiple repertoires.** In one test, the character sheet listed 36 spells and cantrips across four repertoires. Cast Spell showed only 15 of them. Putting all 36 on a single bard list made them visible, but they shared Charisma and the bard’s slots. The editor warns you when you mix lists.
 
-**Editing a save:**
+**Campaign changes.** Switching a quest status can skip dialogue or rewards. Some items need a DLC or a specific owner. Modded saves, every catalog entry and full campaign playthroughs remain unverified. See [game checks and limits](docs/VALIDATION.md).
 
-1. Select **English** or **Português (Brasil)** at the top of the editor. Language switching preserves staged changes. Internal names appear where a friendly translation is unavailable.
-2. Open a `.sav` file. The usual Windows location is `%USERPROFILE%\AppData\LocalLow\Tactical Adventures\Solasta\Saves`.
-3. Make changes and select **Export new save + backup**. Choose a new `.sav` filename; existing files and backups are never overwritten. The accompanying `.original.bak` file is an untouched copy of the source save, not the edited output.
-4. Load the new save in Solasta and test it. Keep your own **independent backups** outside the game's save directory so you can revert to an earlier unmodified save if any delayed issue appears.
+## Português do Brasil
 
-## Features and validation status
+[Editar no navegador](https://andersonmary13-wq.github.io/solasta-save-editor/) · [Baixar para Windows](https://github.com/andersonmary13-wq/solasta-save-editor/releases/latest) · [Código-fonte](https://github.com/andersonmary13-wq/solasta-save-editor/archive/refs/heads/main.zip)
 
-| Feature | Current evidence / limitation |
-|---|---|
-| Ability scores, natural limits, all scores to 20/30 | Scores of 32 and successful level-4 ability allocation observed in game with the optional natural cap of 40; interactions with later class progression and magic items not exhaustively tested. Existing higher limits are preserved. |
-| Gold, platinum, silver, copper; restore HP | Observed in game. An unidentified currency field remains read-only. |
-| Item stack quantities and deletion | Increasing, decreasing and deleting an item observed in game. Deleting equipped or quest items can leave external references. |
-| Item creation and catalog | Multiple ordinary/magical items and attribute manuals observed in game. **Partial**: the full discovered catalog includes inferred templates, not an individually validated database of every game item. Special charges, quest objects and effects may fail. |
-| Faction reputation | Visible factions observed at +100 (Living Legend) and selective reputation edits verified in game. Other campaign states not exhaustively tested. |
-| XP and target level | XP edits and level-up after resting observed in game. Sets XP, not class levels; later choices and progression are not fully verified. |
-| Skills and weapon/armor proficiency | Observed in game. **Partial**: only definitions found in the loaded save and imported donor saves; not all 18 skills or combinations are covered. |
-| Known/prepared spells | **Partial**: an off-class paladin spell appeared in a wizard repertoire. Casting, effects, later preparation and level-up interactions remain unverified. |
-| Feats | **Experimental / incomplete**: can import known definitions or enter real internal names and GUIDs; associated class features/effects are not guaranteed. |
-| Attunement | **Experimental**: direct links on recognized eligible equipment; the actual global limit is not changed. More than three effective attunements are not verified. Mundane objects such as food and backpacks are excluded. |
-| Quest / campaign state | **High risk**: changes serialized states/outcomes, not the game's scripts, rewards or event execution. Internal-name filtering is heuristic. Real campaign completion is not established. |
-| Save comparison | Partial semantic comparison, not a complete binary or quest analysis. |
+Selecione **PT-BR** e abra o save da campanha. Escolha o personagem e aplique as mudanças. Dá para escolher um talento, marcar várias perícias ou adicionar uma lista de magias. O navegador processa o arquivo no seu computador. Clique em **Baixar cópia**, escolha outro nome e mova o arquivo para a pasta de saves indicada na página.
 
-The tool discovers definitions from the save and can import additional definitions from another save. A definition reference is not proof that a valid item instance can be created. No claim of support for every DLC, game update, modded save or Solasta sequel is made. The current parser targets save format version 12.
+**Guarde o original.** No Windows, a versão para computador também gera um backup ao exportar. Para rodar pelo código-fonte, use o Python 3.10 ou mais recente com Tk e abra `ABRIR_EDITOR.bat`.
 
-## Frequently asked questions / Perguntas frequentes
+Ao misturar repertórios, algumas magias podem aparecer na ficha e ficar sem botão no menu de conjuração. Aprender todas as opções de uma vez pode dificultar a evolução. Alterar missões pode afetar diálogos e recompensas. Confira a cópia no jogo antes de continuar a campanha.
 
-See the [bilingual FAQ](FAQ.md) for Windows executable vs. source download instructions, SmartScreen and checksum details, save file locations, editing without mods, and compatibility limitations.
+## Source and tests
 
-## Experimental level-up workaround
+- [Run the public tests](TESTING.md) or inspect the [GitHub Actions logs](https://github.com/andersonmary13-wq/solasta-save-editor/actions). Automated checks use synthetic inputs. Personal campaign saves stay out of the repository.
+- [Build the site or the Windows executable](docs/BUILD.md). The site publishes readable JavaScript, Python and JSON. The [build script](tools/build.mjs) copies the pinned third-party runtime and fonts from npm. See [third-party notices](web/NOTICE.md).
+- [Past releases](https://github.com/andersonmary13-wq/solasta-save-editor/releases) · [Changelog](CHANGELOG.md) · [FAQ](FAQ.md) · [Report a bug](CONTRIBUTING.md) · [Security](SECURITY.md).
 
-If all six ability scores are 30 and level-up requires allocating points, try enabling **Natural cap 40 (experimental; all heroes)** in the Characters tab. It raises serialized natural limits without raising the selected scores above 30 or lowering existing limits. Export a new save before leveling up. A player test on 2026-12-22 confirmed Strength 30 → 32, modifier +11, and completion of level 4. The full cap of 40 and later progression remain unverified. Keep an independent backup.
+## Credits and license
 
-## Testing, security and build documentation
-
-- Run `python test_i18n.py` and `python test_safety.py` for fixture-free localization, policy, GZIP input, decompression-limit, and exclusive-export safety tests (14 public tests).
-- `python test_language_gui.py PATH_TO_SAVE` exercises language switching and export using a compatible user-supplied save with expected early-campaign definitions. It writes temporary copies only.
-- The other `test_*.py` files are retained historical regression scripts that require private campaign reference fixtures intentionally **not distributed** for privacy. See [TESTING.md](TESTING.md).
-- Automated static analysis (Black, Ruff, Bandit) and unit/startup tests verify code hygiene and structural invariants only; they do **not** run the Solasta engine or constitute an absolute guarantee of absence of vulnerabilities or gameplay defects.
-- See [SECURITY.md](SECURITY.md) for vulnerability reporting and security boundaries, [docs/BUILD.md](docs/BUILD.md) for reproducible build steps, [docs/VALIDATION.md](docs/VALIDATION.md) for validation evidence and limitations, [CHANGELOG.md](CHANGELOG.md) for version history, and [CONTRIBUTING.md](CONTRIBUTING.md) for bug reports.
-
-## Privacy and affiliation
-
-The editor operates offline and locally. The Python application uses only the Python standard library, requires no account, and sends no network requests or telemetry. Do not upload private saves, screenshots containing personal information, or game assets in public issues.
-
-This is an independent fan utility, not an official Tactical Adventures product. Solasta and related trademarks belong to their respective owners.
-
-## License
-
-The editor source code is free software licensed under the [MIT License](LICENSE). This license does not apply to Solasta, its trademarks, or any game assets.
+An independent fan project. Solasta and its trademarks belong to Tactical Adventures. The [MIT license](LICENSE) covers the editor code. The catalogs record game identifiers and mechanics, with references to [Solasta Unfinished Business diagnostics](https://github.com/EnderWiggin/SolastaUnfinishedBusiness/tree/dad98f5b107c66760e8cb6d58ac3d0916a80c6b0/Diagnostics/OfficialBlueprints). The browser workflow was inspired by the [Graveyard Keeper 2 Save Editor](https://github.com/NetroScript/graveyard-keeper-2-savegame-editor). The crown illustration was generated for this project.

@@ -1,0 +1,2000 @@
+{
+  "source": {
+    "repository": "EnderWiggin/SolastaUnfinishedBusiness",
+    "commit": "dad98f5b107c66760e8cb6d58ac3d0916a80c6b0",
+    "game_version_tag": "1.5.46.4",
+    "path": "Diagnostics/OfficialBlueprints/FeatDefinition",
+    "content_pack": "BaseGame"
+  },
+  "feat_count": 48,
+  "feature_node_count": 77,
+  "feats": {
+    "Ambidextrous": {
+      "guid": "122519c3efdb45e46ac656b86f4e5c33",
+      "content_pack": "BaseGame",
+      "features": [
+        {
+          "name": "AttributeModifierFeatAmbidextrous",
+          "guid": "4018f46d0a72a8a48b96aad8282647d1"
+        },
+        {
+          "name": "AttackModifierFeatAmbidextrous",
+          "guid": "ff514c746c85d964ab3e030b5b8c207f"
+        }
+      ],
+      "feature_types": [
+        "FeatureDefinitionAttackModifier",
+        "FeatureDefinitionAttributeModifier"
+      ],
+      "powers": [],
+      "dependencies": [],
+      "prerequisites": {
+        "compatible_classes": [],
+        "must_cast_spells": false,
+        "compatible_races": [],
+        "minimal_ability_score": null,
+        "armor_proficiency": null,
+        "known_feats": [],
+        "family_tag": null
+      }
+    },
+    "ArcaneAppraiser": {
+      "guid": "714bab6cbb3aecc4a8a2bc8701e33634",
+      "content_pack": "BaseGame",
+      "features": [
+        {
+          "name": "MagicAffinityArcaneAppraiser",
+          "guid": "55202c453bea5bf44b5c359092b33b01"
+        }
+      ],
+      "feature_types": [
+        "FeatureDefinitionMagicAffinity"
+      ],
+      "powers": [],
+      "dependencies": [],
+      "prerequisites": {
+        "compatible_classes": [],
+        "must_cast_spells": false,
+        "compatible_races": [],
+        "minimal_ability_score": null,
+        "armor_proficiency": null,
+        "known_feats": [],
+        "family_tag": null
+      }
+    },
+    "ArmorMaster": {
+      "guid": "33ee6f5e58414924884053ceba3f616c",
+      "content_pack": "BaseGame",
+      "features": [
+        {
+          "name": "AttributeModifierFeatArmorMaster",
+          "guid": "c86e177937299f34e8796281f1b77d40"
+        }
+      ],
+      "feature_types": [
+        "FeatureDefinitionAttributeModifier"
+      ],
+      "powers": [],
+      "dependencies": [],
+      "prerequisites": {
+        "compatible_classes": [],
+        "must_cast_spells": false,
+        "compatible_races": [],
+        "minimal_ability_score": null,
+        "armor_proficiency": null,
+        "known_feats": [],
+        "family_tag": null
+      }
+    },
+    "BadlandsMarauder": {
+      "guid": "d9fd5500748c7f74c8d77b4e8f5c4b21",
+      "content_pack": "BaseGame",
+      "features": [
+        {
+          "name": "DamageAffinityPoisonResistance",
+          "guid": "acd13ccc3c05d474a8a4472b0cc01a75"
+        },
+        {
+          "name": "DamageAffinityPoisonAdvantage",
+          "guid": "d4ad216037d3ca44fbbff0ea5e610bbb"
+        },
+        {
+          "name": "AttributeModifierFeatBadlandsMarauder",
+          "guid": "2cc86961c46d64c40ace424bdc0d9270"
+        }
+      ],
+      "feature_types": [
+        "FeatureDefinitionAttributeModifier",
+        "FeatureDefinitionDamageAffinity"
+      ],
+      "powers": [],
+      "dependencies": [],
+      "prerequisites": {
+        "compatible_classes": [],
+        "must_cast_spells": false,
+        "compatible_races": [],
+        "minimal_ability_score": {
+          "name": "Constitution",
+          "value": 13
+        },
+        "armor_proficiency": null,
+        "known_feats": [],
+        "family_tag": null
+      }
+    },
+    "BlessingOfTheElements": {
+      "guid": "893347a7345b33346bf3831c99e70c14",
+      "content_pack": "BaseGame",
+      "features": [
+        {
+          "name": "PowerFeatBlessingOfTheElements",
+          "guid": "3a581696a8442aa468d9a9735a656073"
+        }
+      ],
+      "feature_types": [
+        "FeatureDefinitionPower"
+      ],
+      "powers": [
+        {
+          "name": "PowerFeatBlessingOfTheElements",
+          "guid": "3a581696a8442aa468d9a9735a656073",
+          "recharge_rate": "ShortRest",
+          "uses_determination": "Fixed",
+          "fixed_uses_per_recharge": 1,
+          "uses_ability_score_name": "Charisma",
+          "cost_per_use": 1
+        }
+      ],
+      "dependencies": [
+        {
+          "name": "ConditionFeatBlessingOfTheElements",
+          "guid": "af98cdb0b5b57954ab778677f520700a",
+          "type": "ConditionDefinition"
+        }
+      ],
+      "prerequisites": {
+        "compatible_classes": [],
+        "must_cast_spells": false,
+        "compatible_races": [],
+        "minimal_ability_score": null,
+        "armor_proficiency": null,
+        "known_feats": [],
+        "family_tag": null
+      }
+    },
+    "BurningTouch": {
+      "guid": "137865edfafb80b45a37af5f4da837a1",
+      "content_pack": "BaseGame",
+      "features": [
+        {
+          "name": "AdditionalDamageFeatBurningTouch",
+          "guid": "3494a645c9df48e448994d22d148b6c1"
+        }
+      ],
+      "feature_types": [
+        "FeatureDefinitionAdditionalDamage"
+      ],
+      "powers": [],
+      "dependencies": [],
+      "prerequisites": {
+        "compatible_classes": [],
+        "must_cast_spells": false,
+        "compatible_races": [],
+        "minimal_ability_score": null,
+        "armor_proficiency": null,
+        "known_feats": [],
+        "family_tag": "Touch"
+      }
+    },
+    "CloakAndDagger": {
+      "guid": "febf420e3ece2f445aca63d280822307",
+      "content_pack": "BaseGame",
+      "features": [
+        {
+          "name": "PowerFeatCloakAndDagger",
+          "guid": "2c856e705d2d7014ba8e8882695c7d1c"
+        }
+      ],
+      "feature_types": [
+        "FeatureDefinitionPower"
+      ],
+      "powers": [
+        {
+          "name": "PowerFeatCloakAndDagger",
+          "guid": "2c856e705d2d7014ba8e8882695c7d1c",
+          "recharge_rate": "AtWill",
+          "uses_determination": "Fixed",
+          "fixed_uses_per_recharge": 1,
+          "uses_ability_score_name": "Charisma",
+          "cost_per_use": 1
+        }
+      ],
+      "dependencies": [
+        {
+          "name": "ConditionCloakAndDagger",
+          "guid": "0ce41a6e05cf3e44da347fbecf41123c",
+          "type": "ConditionDefinition"
+        }
+      ],
+      "prerequisites": {
+        "compatible_classes": [],
+        "must_cast_spells": false,
+        "compatible_races": [],
+        "minimal_ability_score": {
+          "name": "Dexterity",
+          "value": 13
+        },
+        "armor_proficiency": null,
+        "known_feats": [],
+        "family_tag": null
+      }
+    },
+    "Creed_Of_Arun": {
+      "guid": "d2bedff851762bc4c8fd5dd1fdaafe92",
+      "content_pack": "BaseGame",
+      "features": [
+        {
+          "name": "AttributeModifierCreed_Of_Arun",
+          "guid": "448b8ab9ee9cd784b81e82a65d5810f0"
+        },
+        {
+          "name": "SavingThrowAffinityCreedOfArun",
+          "guid": "b5186e087583fe74e821ba6cb61f89d1"
+        }
+      ],
+      "feature_types": [
+        "FeatureDefinitionAttributeModifier",
+        "FeatureDefinitionSavingThrowAffinity"
+      ],
+      "powers": [],
+      "dependencies": [],
+      "prerequisites": {
+        "compatible_classes": [],
+        "must_cast_spells": false,
+        "compatible_races": [],
+        "minimal_ability_score": null,
+        "armor_proficiency": null,
+        "known_feats": [],
+        "family_tag": null
+      }
+    },
+    "Creed_Of_Einar": {
+      "guid": "d97cf91cda29adb45a4117ac741b420a",
+      "content_pack": "BaseGame",
+      "features": [
+        {
+          "name": "AttributeModifierCreed_Of_Einar",
+          "guid": "38c2a545af534bb45ad92ffe7f30d62e"
+        },
+        {
+          "name": "SavingThrowAffinityCreedOfEinar",
+          "guid": "76c3b09b766a1c34086d9f01e0aee813"
+        }
+      ],
+      "feature_types": [
+        "FeatureDefinitionAttributeModifier",
+        "FeatureDefinitionSavingThrowAffinity"
+      ],
+      "powers": [],
+      "dependencies": [],
+      "prerequisites": {
+        "compatible_classes": [],
+        "must_cast_spells": false,
+        "compatible_races": [],
+        "minimal_ability_score": null,
+        "armor_proficiency": null,
+        "known_feats": [],
+        "family_tag": null
+      }
+    },
+    "Creed_Of_Maraike": {
+      "guid": "d347a212949d2384f8c53f5cdc3a232c",
+      "content_pack": "BaseGame",
+      "features": [
+        {
+          "name": "AttributeModifierCreed_Of_Maraike",
+          "guid": "7fd526d5e743c6f48bad92aac9b1738d"
+        },
+        {
+          "name": "SavingThrowAffinityCreedOfMaraike",
+          "guid": "39c4d52229518ce4db6805304fd5fba0"
+        }
+      ],
+      "feature_types": [
+        "FeatureDefinitionAttributeModifier",
+        "FeatureDefinitionSavingThrowAffinity"
+      ],
+      "powers": [],
+      "dependencies": [],
+      "prerequisites": {
+        "compatible_classes": [],
+        "must_cast_spells": false,
+        "compatible_races": [],
+        "minimal_ability_score": null,
+        "armor_proficiency": null,
+        "known_feats": [],
+        "family_tag": null
+      }
+    },
+    "Creed_Of_Misaye": {
+      "guid": "1ab524c8dddba644185668dfc3bfe52f",
+      "content_pack": "BaseGame",
+      "features": [
+        {
+          "name": "AttributeModifierCreed_Of_Misaye",
+          "guid": "74d55f601f8ad8246b18a19766524280"
+        },
+        {
+          "name": "SavingThrowAffinityCreedOfMisaye",
+          "guid": "92bcddf8216f8054ba01e701ce82b268"
+        }
+      ],
+      "feature_types": [
+        "FeatureDefinitionAttributeModifier",
+        "FeatureDefinitionSavingThrowAffinity"
+      ],
+      "powers": [],
+      "dependencies": [],
+      "prerequisites": {
+        "compatible_classes": [],
+        "must_cast_spells": false,
+        "compatible_races": [],
+        "minimal_ability_score": null,
+        "armor_proficiency": null,
+        "known_feats": [],
+        "family_tag": null
+      }
+    },
+    "Creed_Of_Pakri": {
+      "guid": "9b52787301626334ca8704f0197c8790",
+      "content_pack": "BaseGame",
+      "features": [
+        {
+          "name": "AttributeModifierCreed_Of_Pakri",
+          "guid": "de9467691aafac34c890c3e25d2f306c"
+        },
+        {
+          "name": "SavingThrowAffinityCreedOfPakri",
+          "guid": "9d43e6a909c8f7d49814bf89494ecceb"
+        }
+      ],
+      "feature_types": [
+        "FeatureDefinitionAttributeModifier",
+        "FeatureDefinitionSavingThrowAffinity"
+      ],
+      "powers": [],
+      "dependencies": [],
+      "prerequisites": {
+        "compatible_classes": [],
+        "must_cast_spells": false,
+        "compatible_races": [],
+        "minimal_ability_score": null,
+        "armor_proficiency": null,
+        "known_feats": [],
+        "family_tag": null
+      }
+    },
+    "Creed_Of_Solasta": {
+      "guid": "c6448d436213e144584ff0cea7d94bee",
+      "content_pack": "BaseGame",
+      "features": [
+        {
+          "name": "AttributeModifierCreed_Of_Solasta",
+          "guid": "330246532ae609848887c37e44b7f7e4"
+        },
+        {
+          "name": "SavingThrowAffinityCreedOfSolasta",
+          "guid": "684c3cc4950cbc4448e2f9534c17adf3"
+        }
+      ],
+      "feature_types": [
+        "FeatureDefinitionAttributeModifier",
+        "FeatureDefinitionSavingThrowAffinity"
+      ],
+      "powers": [],
+      "dependencies": [],
+      "prerequisites": {
+        "compatible_classes": [],
+        "must_cast_spells": false,
+        "compatible_races": [],
+        "minimal_ability_score": null,
+        "armor_proficiency": null,
+        "known_feats": [],
+        "family_tag": null
+      }
+    },
+    "DauntingPush": {
+      "guid": "30a065677d0c41c469d257ea988ac744",
+      "content_pack": "BaseGame",
+      "features": [
+        {
+          "name": "PowerFeatDauntingPush",
+          "guid": "79aa19589b5753049825c96c61e28ae6"
+        }
+      ],
+      "feature_types": [
+        "FeatureDefinitionPower"
+      ],
+      "powers": [
+        {
+          "name": "PowerFeatDauntingPush",
+          "guid": "79aa19589b5753049825c96c61e28ae6",
+          "recharge_rate": "AtWill",
+          "uses_determination": "Fixed",
+          "fixed_uses_per_recharge": 1,
+          "uses_ability_score_name": "Charisma",
+          "cost_per_use": 1
+        }
+      ],
+      "dependencies": [
+        {
+          "name": "ConditionFeatDauntingPush",
+          "guid": "42ed6e20face7634cb4941f1f957d68f",
+          "type": "ConditionDefinition"
+        }
+      ],
+      "prerequisites": {
+        "compatible_classes": [],
+        "must_cast_spells": false,
+        "compatible_races": [],
+        "minimal_ability_score": null,
+        "armor_proficiency": null,
+        "known_feats": [],
+        "family_tag": null
+      }
+    },
+    "DiscretionOfTheCoedymwarth": {
+      "guid": "a9ade687a0f3d314cb606e9e59c30a29",
+      "content_pack": "BaseGame",
+      "features": [
+        {
+          "name": "AttributeModifierDiscretionOfTheCoedymwarth",
+          "guid": "0bf3f4a58ac30784a96ab3f7a4f3de28"
+        },
+        {
+          "name": "ProficiencyDiscretionOfTheCoedymwarthArmor",
+          "guid": "ce94c2d957d588b47ae6fec817151d02"
+        },
+        {
+          "name": "ProficiencyDiscretionOfTheCoedymwarth",
+          "guid": "873420c03b0e4af4bbf7c2f040384703"
+        }
+      ],
+      "feature_types": [
+        "FeatureDefinitionAttributeModifier",
+        "FeatureDefinitionProficiency"
+      ],
+      "powers": [],
+      "dependencies": [],
+      "prerequisites": {
+        "compatible_classes": [],
+        "must_cast_spells": false,
+        "compatible_races": [],
+        "minimal_ability_score": null,
+        "armor_proficiency": null,
+        "known_feats": [],
+        "family_tag": null
+      }
+    },
+    "DistractingGambit": {
+      "guid": "40761a5be51f58b469cd4dab9e90ffe2",
+      "content_pack": "BaseGame",
+      "features": [
+        {
+          "name": "PowerFeatDistractingGambit",
+          "guid": "eb0fc71a586598d4d9d9de9db3c8c44f"
+        }
+      ],
+      "feature_types": [
+        "FeatureDefinitionPower"
+      ],
+      "powers": [
+        {
+          "name": "PowerFeatDistractingGambit",
+          "guid": "eb0fc71a586598d4d9d9de9db3c8c44f",
+          "recharge_rate": "AtWill",
+          "uses_determination": "Fixed",
+          "fixed_uses_per_recharge": 1,
+          "uses_ability_score_name": "Charisma",
+          "cost_per_use": 1
+        }
+      ],
+      "dependencies": [
+        {
+          "name": "CondiitonFeatDistractingGambit",
+          "guid": "945e4f634a1ad5c4e8ca644def36787b",
+          "type": "ConditionDefinition"
+        }
+      ],
+      "prerequisites": {
+        "compatible_classes": [],
+        "must_cast_spells": false,
+        "compatible_races": [],
+        "minimal_ability_score": null,
+        "armor_proficiency": null,
+        "known_feats": [],
+        "family_tag": null
+      }
+    },
+    "EagerForBattle": {
+      "guid": "880202487b623e745aed936143d09169",
+      "content_pack": "BaseGame",
+      "features": [
+        {
+          "name": "AttributeModifierFeatEagerForBattle",
+          "guid": "a7af57bf10586c342a9614a92e0a0d2c"
+        },
+        {
+          "name": "CombatAffinityEagerForBattle",
+          "guid": "0e1d36f6967e55444a8c7dabb91a8aee"
+        }
+      ],
+      "feature_types": [
+        "FeatureDefinitionAttributeModifier",
+        "FeatureDefinitionCombatAffinity"
+      ],
+      "powers": [],
+      "dependencies": [],
+      "prerequisites": {
+        "compatible_classes": [],
+        "must_cast_spells": false,
+        "compatible_races": [],
+        "minimal_ability_score": null,
+        "armor_proficiency": null,
+        "known_feats": [],
+        "family_tag": null
+      }
+    },
+    "ElectrifyingTouch": {
+      "guid": "c28d1850e11daf64faa8ec8dcdcac8dc",
+      "content_pack": "BaseGame",
+      "features": [
+        {
+          "name": "AdditionalDamageFeatElectrifyingTouch",
+          "guid": "468955b0243baf343ad16e0d2b1d121a"
+        }
+      ],
+      "feature_types": [
+        "FeatureDefinitionAdditionalDamage"
+      ],
+      "powers": [],
+      "dependencies": [],
+      "prerequisites": {
+        "compatible_classes": [],
+        "must_cast_spells": false,
+        "compatible_races": [],
+        "minimal_ability_score": null,
+        "armor_proficiency": null,
+        "known_feats": [],
+        "family_tag": "Touch"
+      }
+    },
+    "Enduring_Body": {
+      "guid": "34dd72a0472be3f4fa7a0c21fecebb33",
+      "content_pack": "BaseGame",
+      "features": [
+        {
+          "name": "AttributeModifierEnduringBody_HitPoints",
+          "guid": "61fbf4794805edb4d9b07f872b426d67"
+        },
+        {
+          "name": "AttributeModifierEnduringBodyConstitution",
+          "guid": "31118b218a1620940b15c591985193b4"
+        }
+      ],
+      "feature_types": [
+        "FeatureDefinitionAttributeModifier"
+      ],
+      "powers": [],
+      "dependencies": [],
+      "prerequisites": {
+        "compatible_classes": [],
+        "must_cast_spells": false,
+        "compatible_races": [],
+        "minimal_ability_score": null,
+        "armor_proficiency": null,
+        "known_feats": [],
+        "family_tag": null
+      }
+    },
+    "FlawlessConcentration": {
+      "guid": "cddda37251734b744a8141ff490f98c0",
+      "content_pack": "BaseGame",
+      "features": [
+        {
+          "name": "MagicAffinityFeatFlawlessConcentration",
+          "guid": "75bf6b2ab20de7640986f271f39b52c5"
+        }
+      ],
+      "feature_types": [
+        "FeatureDefinitionMagicAffinity"
+      ],
+      "powers": [],
+      "dependencies": [],
+      "prerequisites": {
+        "compatible_classes": [],
+        "must_cast_spells": true,
+        "compatible_races": [],
+        "minimal_ability_score": null,
+        "armor_proficiency": null,
+        "known_feats": [],
+        "family_tag": null
+      }
+    },
+    "FocusedSleeper": {
+      "guid": "c080a391eb820a54e97bf7c6136d1fc5",
+      "content_pack": "BaseGame",
+      "features": [
+        {
+          "name": "AttributeModifierFeatFocusedSleeper",
+          "guid": "a769052495523a0438dca5964d1062c8"
+        },
+        {
+          "name": "CampAffinityFeatFocusedSleeper",
+          "guid": "700dbddba37dbe64e820acd53ce9d77f"
+        }
+      ],
+      "feature_types": [
+        "FeatureDefinitionAttributeModifier",
+        "FeatureDefinitionCampAffinity"
+      ],
+      "powers": [],
+      "dependencies": [],
+      "prerequisites": {
+        "compatible_classes": [],
+        "must_cast_spells": false,
+        "compatible_races": [
+          "Dwarf",
+          "HalfElf",
+          "Halfling",
+          "Human"
+        ],
+        "minimal_ability_score": null,
+        "armor_proficiency": null,
+        "known_feats": [],
+        "family_tag": null
+      }
+    },
+    "FollowUpStrike": {
+      "guid": "f3755eece62108b42a71b35e98413a27",
+      "content_pack": "BaseGame",
+      "features": [
+        {
+          "name": "AttackModifierFollowUpStrike",
+          "guid": "58072672de90e0e46818551a34264e4e"
+        }
+      ],
+      "feature_types": [
+        "FeatureDefinitionAttackModifier"
+      ],
+      "powers": [],
+      "dependencies": [],
+      "prerequisites": {
+        "compatible_classes": [],
+        "must_cast_spells": false,
+        "compatible_races": [],
+        "minimal_ability_score": null,
+        "armor_proficiency": null,
+        "known_feats": [],
+        "family_tag": null
+      }
+    },
+    "ForestRunner": {
+      "guid": "4fb963a0015a9e748b41c52842b29eb0",
+      "content_pack": "BaseGame",
+      "features": [
+        {
+          "name": "MovementAffinityFeatForestRunner",
+          "guid": "e50949705fa293b4f9c8c7a9d0300a0e"
+        },
+        {
+          "name": "AttributeModifierFeatForestRunner",
+          "guid": "8319e939353e6494c9122280d1725648"
+        }
+      ],
+      "feature_types": [
+        "FeatureDefinitionAttributeModifier",
+        "FeatureDefinitionMovementAffinity"
+      ],
+      "powers": [],
+      "dependencies": [],
+      "prerequisites": {
+        "compatible_classes": [],
+        "must_cast_spells": false,
+        "compatible_races": [],
+        "minimal_ability_score": null,
+        "armor_proficiency": null,
+        "known_feats": [],
+        "family_tag": null
+      }
+    },
+    "ForestallingStrength": {
+      "guid": "7e98767c55c82a44fadec7be06027be4",
+      "content_pack": "BaseGame",
+      "features": [
+        {
+          "name": "AttributeModiierFeatForestallingStrength",
+          "guid": "3513ffc4958661d4eaba4157ec0ad257"
+        }
+      ],
+      "feature_types": [
+        "FeatureDefinitionAttributeModifier"
+      ],
+      "powers": [],
+      "dependencies": [],
+      "prerequisites": {
+        "compatible_classes": [],
+        "must_cast_spells": false,
+        "compatible_races": [],
+        "minimal_ability_score": {
+          "name": "Strength",
+          "value": 13
+        },
+        "armor_proficiency": null,
+        "known_feats": [],
+        "family_tag": null
+      }
+    },
+    "HardToKill": {
+      "guid": "d960507f7a923f14595bc2fd08912e7e",
+      "content_pack": "BaseGame",
+      "features": [
+        {
+          "name": "AttributeModifierFeatHardToKill",
+          "guid": "3c7fee7599049e54988265edb9a13b6a"
+        },
+        {
+          "name": "DeathSavingThrowAffinityFeatHardToKill",
+          "guid": "0640a21e593d1bc4c920290304ab2279"
+        }
+      ],
+      "feature_types": [
+        "FeatureDefinitionAttributeModifier",
+        "FeatureDefinitionDeathSavingThrowAffinity"
+      ],
+      "powers": [],
+      "dependencies": [],
+      "prerequisites": {
+        "compatible_classes": [],
+        "must_cast_spells": false,
+        "compatible_races": [],
+        "minimal_ability_score": null,
+        "armor_proficiency": null,
+        "known_feats": [],
+        "family_tag": null
+      }
+    },
+    "Hauler": {
+      "guid": "51ce78450110fba40871d92a65f49bf0",
+      "content_pack": "BaseGame",
+      "features": [
+        {
+          "name": "AttributeModifierFeatHauler",
+          "guid": "ff8441d25f424f8419d899da8cf4285d"
+        },
+        {
+          "name": "EquipmentAffinityFeatHauler",
+          "guid": "402bfd137c189124e8a6fe41af316308"
+        }
+      ],
+      "feature_types": [
+        "FeatureDefinitionAttributeModifier",
+        "FeatureDefinitionEquipmentAffinity"
+      ],
+      "powers": [],
+      "dependencies": [],
+      "prerequisites": {
+        "compatible_classes": [],
+        "must_cast_spells": false,
+        "compatible_races": [],
+        "minimal_ability_score": {
+          "name": "Strength",
+          "value": 13
+        },
+        "armor_proficiency": null,
+        "known_feats": [],
+        "family_tag": null
+      }
+    },
+    "IcyTouch": {
+      "guid": "19e2cc12139fb794fb161b301c5d0c0d",
+      "content_pack": "BaseGame",
+      "features": [
+        {
+          "name": "AdditionalDamageFeatIcyTouch",
+          "guid": "4e0a9dbb743085f4c87275d19035393c"
+        }
+      ],
+      "feature_types": [
+        "FeatureDefinitionAdditionalDamage"
+      ],
+      "powers": [],
+      "dependencies": [],
+      "prerequisites": {
+        "compatible_classes": [],
+        "must_cast_spells": false,
+        "compatible_races": [],
+        "minimal_ability_score": null,
+        "armor_proficiency": null,
+        "known_feats": [],
+        "family_tag": "Touch"
+      }
+    },
+    "InitiateAlchemist": {
+      "guid": "2143790770b5d0643ab8ef46e81d8b78",
+      "content_pack": "BaseGame",
+      "features": [
+        {
+          "name": "ProficiencyFeatInitiateAlchemistTool1",
+          "guid": "783096458c4d9ea4cbf3097368c91f91"
+        },
+        {
+          "name": "ProficiencyFeatInitiateAlchemistTool2",
+          "guid": "1ef980b89fa4ca5488877e2419c19496"
+        },
+        {
+          "name": "ProficiencyFeatInitiateAlchemistSkill",
+          "guid": "2cfca5a3fa2f5c3418590b8b385bccb2"
+        }
+      ],
+      "feature_types": [
+        "FeatureDefinitionProficiency"
+      ],
+      "powers": [],
+      "dependencies": [],
+      "prerequisites": {
+        "compatible_classes": [],
+        "must_cast_spells": false,
+        "compatible_races": [],
+        "minimal_ability_score": null,
+        "armor_proficiency": null,
+        "known_feats": [],
+        "family_tag": null
+      }
+    },
+    "InitiateEnchanter": {
+      "guid": "e3198f9feddcc664eb3df236b3291536",
+      "content_pack": "BaseGame",
+      "features": [
+        {
+          "name": "ProficiencyFeatInitiateEnchanterTool",
+          "guid": "69edc46afa2dfb142bd241c08665b7cb"
+        },
+        {
+          "name": "ProficiencyFeatInitiateEnchanterSkill",
+          "guid": "18b5c7c61d41c2f409848c83ddf6d9fc"
+        }
+      ],
+      "feature_types": [
+        "FeatureDefinitionProficiency"
+      ],
+      "powers": [],
+      "dependencies": [],
+      "prerequisites": {
+        "compatible_classes": [],
+        "must_cast_spells": false,
+        "compatible_races": [],
+        "minimal_ability_score": null,
+        "armor_proficiency": null,
+        "known_feats": [],
+        "family_tag": null
+      }
+    },
+    "Lockbreaker": {
+      "guid": "34496751ca499af429aefe4dbed80673",
+      "content_pack": "BaseGame",
+      "features": [
+        {
+          "name": "AbilityCheckAffinityFeatLockbreaker",
+          "guid": "0123c6fd322235e41a1d7c09a1d88ad4"
+        },
+        {
+          "name": "ProficiencyFeatLockbreaker",
+          "guid": "c589ca6fc8670d74fb4a27b2ebe8fd1b"
+        }
+      ],
+      "feature_types": [
+        "FeatureDefinitionAbilityCheckAffinity",
+        "FeatureDefinitionProficiency"
+      ],
+      "powers": [],
+      "dependencies": [],
+      "prerequisites": {
+        "compatible_classes": [],
+        "must_cast_spells": false,
+        "compatible_races": [],
+        "minimal_ability_score": {
+          "name": "Dexterity",
+          "value": 13
+        },
+        "armor_proficiency": null,
+        "known_feats": [],
+        "family_tag": null
+      }
+    },
+    "Manipulator": {
+      "guid": "eb3f76e2ff4002c4f83460e0d5cef5f6",
+      "content_pack": "BaseGame",
+      "features": [
+        {
+          "name": "ProficiencyFeatManipulatorSkillOrExpertise",
+          "guid": "d0e0c050dbe9c4a4e9128966a168fe53"
+        }
+      ],
+      "feature_types": [
+        "FeatureDefinitionProficiency"
+      ],
+      "powers": [],
+      "dependencies": [],
+      "prerequisites": {
+        "compatible_classes": [],
+        "must_cast_spells": false,
+        "compatible_races": [],
+        "minimal_ability_score": {
+          "name": "Charisma",
+          "value": 13
+        },
+        "armor_proficiency": null,
+        "known_feats": [],
+        "family_tag": null
+      }
+    },
+    "MasterAlchemist": {
+      "guid": "1b6359d8987a1e44b8e6c868cafe3fbd",
+      "content_pack": "BaseGame",
+      "features": [
+        {
+          "name": "CraftingAffinityFeatMasterAlchemist",
+          "guid": "cf54d8ef8f1436948884038c6480f789"
+        },
+        {
+          "name": "MagicAffinityFeatMasterAlchemist",
+          "guid": "09cb1dc75f1ee3c48bd4f57f61d42cc1"
+        }
+      ],
+      "feature_types": [
+        "FeatureDefinitionCraftingAffinity",
+        "FeatureDefinitionMagicAffinity"
+      ],
+      "powers": [],
+      "dependencies": [
+        {
+          "name": "HerbalismKitType",
+          "guid": "f470a833c25f4ca4e810ff7c7ea51369",
+          "type": "ToolTypeDefinition"
+        }
+      ],
+      "prerequisites": {
+        "compatible_classes": [],
+        "must_cast_spells": false,
+        "compatible_races": [],
+        "minimal_ability_score": {
+          "name": "Intelligence",
+          "value": 13
+        },
+        "armor_proficiency": null,
+        "known_feats": [],
+        "family_tag": null
+      }
+    },
+    "MasterEnchanter": {
+      "guid": "0cbca3ecf7f347f46b16fde862aad78e",
+      "content_pack": "BaseGame",
+      "features": [
+        {
+          "name": "CraftingAffinityFeatMasterEnchanter",
+          "guid": "d45e878763c9c7f4a8d4c8158ec8d47c"
+        }
+      ],
+      "feature_types": [
+        "FeatureDefinitionCraftingAffinity"
+      ],
+      "powers": [],
+      "dependencies": [
+        {
+          "name": "EnchantingToolType",
+          "guid": "9565acf734ebd0d4e90a6ba75091887d",
+          "type": "ToolTypeDefinition"
+        }
+      ],
+      "prerequisites": {
+        "compatible_classes": [],
+        "must_cast_spells": true,
+        "compatible_races": [],
+        "minimal_ability_score": null,
+        "armor_proficiency": null,
+        "known_feats": [],
+        "family_tag": null
+      }
+    },
+    "MeltingTouch": {
+      "guid": "c62c458bb06bf9348ac59caea94a82e5",
+      "content_pack": "BaseGame",
+      "features": [
+        {
+          "name": "AdditionalDamageFeatMeltingTouch",
+          "guid": "f6815e10f2a08204cac089c2a4a623a6"
+        }
+      ],
+      "feature_types": [
+        "FeatureDefinitionAdditionalDamage"
+      ],
+      "powers": [],
+      "dependencies": [],
+      "prerequisites": {
+        "compatible_classes": [],
+        "must_cast_spells": false,
+        "compatible_races": [],
+        "minimal_ability_score": null,
+        "armor_proficiency": null,
+        "known_feats": [],
+        "family_tag": "Touch"
+      }
+    },
+    "Mender": {
+      "guid": "8029d2965a5d33140a70a97f98d8cc1d",
+      "content_pack": "BaseGame",
+      "features": [
+        {
+          "name": "HealingModifierFeatMender",
+          "guid": "bd6f482007142e84b81ccce5a2dfbe42"
+        }
+      ],
+      "feature_types": [
+        "FeatureDefinitionHealingModifier"
+      ],
+      "powers": [],
+      "dependencies": [],
+      "prerequisites": {
+        "compatible_classes": [],
+        "must_cast_spells": false,
+        "compatible_races": [],
+        "minimal_ability_score": null,
+        "armor_proficiency": null,
+        "known_feats": [],
+        "family_tag": null
+      }
+    },
+    "MightOfTheIronLegion": {
+      "guid": "7c645a5768100354f8c3384511cef368",
+      "content_pack": "BaseGame",
+      "features": [
+        {
+          "name": "AttributeModifierMightOfTheIronLegion",
+          "guid": "1dcfd0bdcf4ac594a9ecc969e1e0845e"
+        },
+        {
+          "name": "ProficiencyMightOfTheIronLegionArmor",
+          "guid": "9117a4cd230576442a39d519a8298c8f"
+        },
+        {
+          "name": "ProficiencyMightOfTheIronLegion",
+          "guid": "9e31cba61f8d27d4c8e909a6b330f68b"
+        }
+      ],
+      "feature_types": [
+        "FeatureDefinitionAttributeModifier",
+        "FeatureDefinitionProficiency"
+      ],
+      "powers": [],
+      "dependencies": [],
+      "prerequisites": {
+        "compatible_classes": [],
+        "must_cast_spells": false,
+        "compatible_races": [],
+        "minimal_ability_score": null,
+        "armor_proficiency": {
+          "category": "MediumArmorCategory"
+        },
+        "known_feats": [],
+        "family_tag": null
+      }
+    },
+    "MightyBlow": {
+      "guid": "966a948eaffedca4996733cbd15d1f8b",
+      "content_pack": "BaseGame",
+      "features": [
+        {
+          "name": "AdditionalDamageMightyBlow",
+          "guid": "5437fd8c397351042908970fb379a2dd"
+        }
+      ],
+      "feature_types": [
+        "FeatureDefinitionAdditionalDamage"
+      ],
+      "powers": [],
+      "dependencies": [],
+      "prerequisites": {
+        "compatible_classes": [],
+        "must_cast_spells": false,
+        "compatible_races": [],
+        "minimal_ability_score": {
+          "name": "Strength",
+          "value": 13
+        },
+        "armor_proficiency": null,
+        "known_feats": [],
+        "family_tag": null
+      }
+    },
+    "PowerfulCantrip": {
+      "guid": "152714ccf291c6546b872308973420b4",
+      "content_pack": "BaseGame",
+      "features": [
+        {
+          "name": "MagicAffinityFeatPowerfulCantrip",
+          "guid": "a7ca2ca0b42382f46974ada7469d78f8"
+        }
+      ],
+      "feature_types": [
+        "FeatureDefinitionMagicAffinity"
+      ],
+      "powers": [],
+      "dependencies": [],
+      "prerequisites": {
+        "compatible_classes": [],
+        "must_cast_spells": true,
+        "compatible_races": [],
+        "minimal_ability_score": null,
+        "armor_proficiency": null,
+        "known_feats": [],
+        "family_tag": null
+      }
+    },
+    "RaiseShield": {
+      "guid": "edc520c65fd669d4b9ccdcfae142118d",
+      "content_pack": "BaseGame",
+      "features": [
+        {
+          "name": "PowerFeatRaiseShield",
+          "guid": "cac99af2e8c3c5845a677213cc965c15"
+        },
+        {
+          "name": "ProficiencyRaiseShield",
+          "guid": "21cdb60bebfe2034499c42f33c16205e"
+        }
+      ],
+      "feature_types": [
+        "FeatureDefinitionPower",
+        "FeatureDefinitionProficiency"
+      ],
+      "powers": [
+        {
+          "name": "PowerFeatRaiseShield",
+          "guid": "cac99af2e8c3c5845a677213cc965c15",
+          "recharge_rate": "AtWill",
+          "uses_determination": "Fixed",
+          "fixed_uses_per_recharge": 1,
+          "uses_ability_score_name": "Charisma",
+          "cost_per_use": 1
+        }
+      ],
+      "dependencies": [
+        {
+          "name": "ConditionFeatRaiseShield",
+          "guid": "54282c3c3f73d8545add2b125ab6efe7",
+          "type": "ConditionDefinition"
+        }
+      ],
+      "prerequisites": {
+        "compatible_classes": [],
+        "must_cast_spells": false,
+        "compatible_races": [],
+        "minimal_ability_score": null,
+        "armor_proficiency": null,
+        "known_feats": [],
+        "family_tag": null
+      }
+    },
+    "ReadyOrNot": {
+      "guid": "53672048fa5a6874e8b8bdffa6a61db4",
+      "content_pack": "BaseGame",
+      "features": [
+        {
+          "name": "CombatAffinityFeatReadyOrNot",
+          "guid": "4d36f87530b16b54db31451b7fc3783d"
+        }
+      ],
+      "feature_types": [
+        "FeatureDefinitionCombatAffinity"
+      ],
+      "powers": [],
+      "dependencies": [],
+      "prerequisites": {
+        "compatible_classes": [],
+        "must_cast_spells": false,
+        "compatible_races": [],
+        "minimal_ability_score": null,
+        "armor_proficiency": null,
+        "known_feats": [],
+        "family_tag": null
+      }
+    },
+    "Robust": {
+      "guid": "a99eb54f255f7e64386e15da1a401d9c",
+      "content_pack": "BaseGame",
+      "features": [
+        {
+          "name": "AttributeModifierFeatRobust",
+          "guid": "41f073d623177ec4aaf94f800e50b1ff"
+        },
+        {
+          "name": "HealingModifierFeatRobust",
+          "guid": "646397db89a168f45b824195a3e5c1fe"
+        }
+      ],
+      "feature_types": [
+        "FeatureDefinitionAttributeModifier",
+        "FeatureDefinitionHealingModifier"
+      ],
+      "powers": [],
+      "dependencies": [],
+      "prerequisites": {
+        "compatible_classes": [],
+        "must_cast_spells": false,
+        "compatible_races": [],
+        "minimal_ability_score": {
+          "name": "Constitution",
+          "value": 13
+        },
+        "armor_proficiency": null,
+        "known_feats": [],
+        "family_tag": null
+      }
+    },
+    "RushToBattle": {
+      "guid": "2c4c2c8f81da92340abab23762eaa329",
+      "content_pack": "BaseGame",
+      "features": [
+        {
+          "name": "ActionAffinityFeatRushToBattle",
+          "guid": "a2cd772c6eabfee418c7312986204621"
+        }
+      ],
+      "feature_types": [
+        "FeatureDefinitionActionAffinity"
+      ],
+      "powers": [],
+      "dependencies": [],
+      "prerequisites": {
+        "compatible_classes": [],
+        "must_cast_spells": false,
+        "compatible_races": [],
+        "minimal_ability_score": null,
+        "armor_proficiency": null,
+        "known_feats": [],
+        "family_tag": null
+      }
+    },
+    "SturdinessOfTheTundra": {
+      "guid": "2f48afda426b50648af1a8c79e68bd69",
+      "content_pack": "BaseGame",
+      "features": [
+        {
+          "name": "AttributeModifierSturdinessOfTheTundra",
+          "guid": "c96e7b756d1f29a4897a547d6902f4d8"
+        },
+        {
+          "name": "ProficiencySturdinessOfTheTundraArmor",
+          "guid": "7eae0ddceda5ba846a362664a11bd11b"
+        },
+        {
+          "name": "ProficiencySturdinessOfTheTundra",
+          "guid": "70680c8d1344fae4d91605a12f7d52b2"
+        }
+      ],
+      "feature_types": [
+        "FeatureDefinitionAttributeModifier",
+        "FeatureDefinitionProficiency"
+      ],
+      "powers": [],
+      "dependencies": [],
+      "prerequisites": {
+        "compatible_classes": [],
+        "must_cast_spells": false,
+        "compatible_races": [],
+        "minimal_ability_score": null,
+        "armor_proficiency": {
+          "category": "LightArmorCategory"
+        },
+        "known_feats": [],
+        "family_tag": null
+      }
+    },
+    "TakeAim": {
+      "guid": "adab4324a567ad54a9faac84cd148f04",
+      "content_pack": "BaseGame",
+      "features": [
+        {
+          "name": "ActionAffinityFeatTakeAim",
+          "guid": "59fc2dad93396cd4daa5433df3aafb99"
+        }
+      ],
+      "feature_types": [
+        "FeatureDefinitionActionAffinity"
+      ],
+      "powers": [],
+      "dependencies": [],
+      "prerequisites": {
+        "compatible_classes": [],
+        "must_cast_spells": false,
+        "compatible_races": [],
+        "minimal_ability_score": null,
+        "armor_proficiency": null,
+        "known_feats": [],
+        "family_tag": null
+      }
+    },
+    "ToxicTouch": {
+      "guid": "7c5f3cc69ea02eb44ada2b2e0831c8cf",
+      "content_pack": "BaseGame",
+      "features": [
+        {
+          "name": "AdditionalDamageFeatToxicTouch",
+          "guid": "f41d7ef556c5e6443aa1151d79e2ac42"
+        }
+      ],
+      "feature_types": [
+        "FeatureDefinitionAdditionalDamage"
+      ],
+      "powers": [],
+      "dependencies": [],
+      "prerequisites": {
+        "compatible_classes": [],
+        "must_cast_spells": false,
+        "compatible_races": [],
+        "minimal_ability_score": null,
+        "armor_proficiency": null,
+        "known_feats": [],
+        "family_tag": "Touch"
+      }
+    },
+    "TripAttack": {
+      "guid": "a631858bf05812747971187b82c11182",
+      "content_pack": "BaseGame",
+      "features": [
+        {
+          "name": "CombatAffinityFeatTripAttack",
+          "guid": "36c5ec149c264e94a9c35d7a36c12b53"
+        }
+      ],
+      "feature_types": [
+        "FeatureDefinitionCombatAffinity"
+      ],
+      "powers": [],
+      "dependencies": [],
+      "prerequisites": {
+        "compatible_classes": [],
+        "must_cast_spells": false,
+        "compatible_races": [],
+        "minimal_ability_score": null,
+        "armor_proficiency": null,
+        "known_feats": [],
+        "family_tag": null
+      }
+    },
+    "TwinBlade": {
+      "guid": "eca03c6622ebea646872b3cc0b5496b3",
+      "content_pack": "BaseGame",
+      "features": [
+        {
+          "name": "PowerFeatTwinBlade",
+          "guid": "1069c13af472dda4fb0d0c1ce6734d05"
+        }
+      ],
+      "feature_types": [
+        "FeatureDefinitionPower"
+      ],
+      "powers": [
+        {
+          "name": "PowerFeatTwinBlade",
+          "guid": "1069c13af472dda4fb0d0c1ce6734d05",
+          "recharge_rate": "AtWill",
+          "uses_determination": "Fixed",
+          "fixed_uses_per_recharge": 1,
+          "uses_ability_score_name": "Charisma",
+          "cost_per_use": 1
+        }
+      ],
+      "dependencies": [
+        {
+          "name": "ConditionFeatTwinBlade",
+          "guid": "0a271d6613ee9894ba4c121c5f4ab1ce",
+          "type": "ConditionDefinition"
+        }
+      ],
+      "prerequisites": {
+        "compatible_classes": [],
+        "must_cast_spells": false,
+        "compatible_races": [],
+        "minimal_ability_score": null,
+        "armor_proficiency": null,
+        "known_feats": [],
+        "family_tag": null
+      }
+    },
+    "UncannyAccuracy": {
+      "guid": "f58180ea5646380438386d2ff621903c",
+      "content_pack": "BaseGame",
+      "features": [
+        {
+          "name": "AttributeModifierFeatUncannyAccuracy",
+          "guid": "008f4fc3d21796a42bfe9e57d991d683"
+        },
+        {
+          "name": "CombatAffinityFeatUncannyAccuracy",
+          "guid": "0e6cc668b99205141a5f939da78efe87"
+        }
+      ],
+      "feature_types": [
+        "FeatureDefinitionAttributeModifier",
+        "FeatureDefinitionCombatAffinity"
+      ],
+      "powers": [],
+      "dependencies": [],
+      "prerequisites": {
+        "compatible_classes": [],
+        "must_cast_spells": false,
+        "compatible_races": [],
+        "minimal_ability_score": null,
+        "armor_proficiency": null,
+        "known_feats": [],
+        "family_tag": null
+      }
+    }
+  },
+  "feature_graph": {
+    "AbilityCheckAffinityFeatLockbreaker:0123c6fd322235e41a1d7c09a1d88ad4": {
+      "guid": "0123c6fd322235e41a1d7c09a1d88ad4",
+      "type": "FeatureDefinitionAbilityCheckAffinity",
+      "features": [],
+      "dependencies": []
+    },
+    "ActionAffinityFeatRushToBattle:a2cd772c6eabfee418c7312986204621": {
+      "guid": "a2cd772c6eabfee418c7312986204621",
+      "type": "FeatureDefinitionActionAffinity",
+      "features": [],
+      "dependencies": []
+    },
+    "ActionAffinityFeatTakeAim:59fc2dad93396cd4daa5433df3aafb99": {
+      "guid": "59fc2dad93396cd4daa5433df3aafb99",
+      "type": "FeatureDefinitionActionAffinity",
+      "features": [],
+      "dependencies": []
+    },
+    "AdditionalDamageFeatBurningTouch:3494a645c9df48e448994d22d148b6c1": {
+      "guid": "3494a645c9df48e448994d22d148b6c1",
+      "type": "FeatureDefinitionAdditionalDamage",
+      "features": [],
+      "dependencies": []
+    },
+    "AdditionalDamageFeatElectrifyingTouch:468955b0243baf343ad16e0d2b1d121a": {
+      "guid": "468955b0243baf343ad16e0d2b1d121a",
+      "type": "FeatureDefinitionAdditionalDamage",
+      "features": [],
+      "dependencies": []
+    },
+    "AdditionalDamageFeatIcyTouch:4e0a9dbb743085f4c87275d19035393c": {
+      "guid": "4e0a9dbb743085f4c87275d19035393c",
+      "type": "FeatureDefinitionAdditionalDamage",
+      "features": [],
+      "dependencies": []
+    },
+    "AdditionalDamageFeatMeltingTouch:f6815e10f2a08204cac089c2a4a623a6": {
+      "guid": "f6815e10f2a08204cac089c2a4a623a6",
+      "type": "FeatureDefinitionAdditionalDamage",
+      "features": [],
+      "dependencies": []
+    },
+    "AdditionalDamageFeatToxicTouch:f41d7ef556c5e6443aa1151d79e2ac42": {
+      "guid": "f41d7ef556c5e6443aa1151d79e2ac42",
+      "type": "FeatureDefinitionAdditionalDamage",
+      "features": [],
+      "dependencies": []
+    },
+    "AdditionalDamageMightyBlow:5437fd8c397351042908970fb379a2dd": {
+      "guid": "5437fd8c397351042908970fb379a2dd",
+      "type": "FeatureDefinitionAdditionalDamage",
+      "features": [],
+      "dependencies": []
+    },
+    "AttackModifierFeatAmbidextrous:ff514c746c85d964ab3e030b5b8c207f": {
+      "guid": "ff514c746c85d964ab3e030b5b8c207f",
+      "type": "FeatureDefinitionAttackModifier",
+      "features": [],
+      "dependencies": []
+    },
+    "AttackModifierFollowUpStrike:58072672de90e0e46818551a34264e4e": {
+      "guid": "58072672de90e0e46818551a34264e4e",
+      "type": "FeatureDefinitionAttackModifier",
+      "features": [],
+      "dependencies": []
+    },
+    "AttributeModifierCreed_Of_Arun:448b8ab9ee9cd784b81e82a65d5810f0": {
+      "guid": "448b8ab9ee9cd784b81e82a65d5810f0",
+      "type": "FeatureDefinitionAttributeModifier",
+      "features": [],
+      "dependencies": []
+    },
+    "AttributeModifierCreed_Of_Einar:38c2a545af534bb45ad92ffe7f30d62e": {
+      "guid": "38c2a545af534bb45ad92ffe7f30d62e",
+      "type": "FeatureDefinitionAttributeModifier",
+      "features": [],
+      "dependencies": []
+    },
+    "AttributeModifierCreed_Of_Maraike:7fd526d5e743c6f48bad92aac9b1738d": {
+      "guid": "7fd526d5e743c6f48bad92aac9b1738d",
+      "type": "FeatureDefinitionAttributeModifier",
+      "features": [],
+      "dependencies": []
+    },
+    "AttributeModifierCreed_Of_Misaye:74d55f601f8ad8246b18a19766524280": {
+      "guid": "74d55f601f8ad8246b18a19766524280",
+      "type": "FeatureDefinitionAttributeModifier",
+      "features": [],
+      "dependencies": []
+    },
+    "AttributeModifierCreed_Of_Pakri:de9467691aafac34c890c3e25d2f306c": {
+      "guid": "de9467691aafac34c890c3e25d2f306c",
+      "type": "FeatureDefinitionAttributeModifier",
+      "features": [],
+      "dependencies": []
+    },
+    "AttributeModifierCreed_Of_Solasta:330246532ae609848887c37e44b7f7e4": {
+      "guid": "330246532ae609848887c37e44b7f7e4",
+      "type": "FeatureDefinitionAttributeModifier",
+      "features": [],
+      "dependencies": []
+    },
+    "AttributeModifierDiscretionOfTheCoedymwarth:0bf3f4a58ac30784a96ab3f7a4f3de28": {
+      "guid": "0bf3f4a58ac30784a96ab3f7a4f3de28",
+      "type": "FeatureDefinitionAttributeModifier",
+      "features": [],
+      "dependencies": []
+    },
+    "AttributeModifierEnduringBodyConstitution:31118b218a1620940b15c591985193b4": {
+      "guid": "31118b218a1620940b15c591985193b4",
+      "type": "FeatureDefinitionAttributeModifier",
+      "features": [],
+      "dependencies": []
+    },
+    "AttributeModifierEnduringBody_HitPoints:61fbf4794805edb4d9b07f872b426d67": {
+      "guid": "61fbf4794805edb4d9b07f872b426d67",
+      "type": "FeatureDefinitionAttributeModifier",
+      "features": [],
+      "dependencies": []
+    },
+    "AttributeModifierFeatAmbidextrous:4018f46d0a72a8a48b96aad8282647d1": {
+      "guid": "4018f46d0a72a8a48b96aad8282647d1",
+      "type": "FeatureDefinitionAttributeModifier",
+      "features": [],
+      "dependencies": []
+    },
+    "AttributeModifierFeatArmorMaster:c86e177937299f34e8796281f1b77d40": {
+      "guid": "c86e177937299f34e8796281f1b77d40",
+      "type": "FeatureDefinitionAttributeModifier",
+      "features": [],
+      "dependencies": []
+    },
+    "AttributeModifierFeatBadlandsMarauder:2cc86961c46d64c40ace424bdc0d9270": {
+      "guid": "2cc86961c46d64c40ace424bdc0d9270",
+      "type": "FeatureDefinitionAttributeModifier",
+      "features": [],
+      "dependencies": []
+    },
+    "AttributeModifierFeatEagerForBattle:a7af57bf10586c342a9614a92e0a0d2c": {
+      "guid": "a7af57bf10586c342a9614a92e0a0d2c",
+      "type": "FeatureDefinitionAttributeModifier",
+      "features": [],
+      "dependencies": []
+    },
+    "AttributeModifierFeatFocusedSleeper:a769052495523a0438dca5964d1062c8": {
+      "guid": "a769052495523a0438dca5964d1062c8",
+      "type": "FeatureDefinitionAttributeModifier",
+      "features": [],
+      "dependencies": []
+    },
+    "AttributeModifierFeatForestRunner:8319e939353e6494c9122280d1725648": {
+      "guid": "8319e939353e6494c9122280d1725648",
+      "type": "FeatureDefinitionAttributeModifier",
+      "features": [],
+      "dependencies": []
+    },
+    "AttributeModifierFeatHardToKill:3c7fee7599049e54988265edb9a13b6a": {
+      "guid": "3c7fee7599049e54988265edb9a13b6a",
+      "type": "FeatureDefinitionAttributeModifier",
+      "features": [],
+      "dependencies": []
+    },
+    "AttributeModifierFeatHauler:ff8441d25f424f8419d899da8cf4285d": {
+      "guid": "ff8441d25f424f8419d899da8cf4285d",
+      "type": "FeatureDefinitionAttributeModifier",
+      "features": [],
+      "dependencies": []
+    },
+    "AttributeModifierFeatRobust:41f073d623177ec4aaf94f800e50b1ff": {
+      "guid": "41f073d623177ec4aaf94f800e50b1ff",
+      "type": "FeatureDefinitionAttributeModifier",
+      "features": [],
+      "dependencies": []
+    },
+    "AttributeModifierFeatUncannyAccuracy:008f4fc3d21796a42bfe9e57d991d683": {
+      "guid": "008f4fc3d21796a42bfe9e57d991d683",
+      "type": "FeatureDefinitionAttributeModifier",
+      "features": [],
+      "dependencies": []
+    },
+    "AttributeModifierMightOfTheIronLegion:1dcfd0bdcf4ac594a9ecc969e1e0845e": {
+      "guid": "1dcfd0bdcf4ac594a9ecc969e1e0845e",
+      "type": "FeatureDefinitionAttributeModifier",
+      "features": [],
+      "dependencies": []
+    },
+    "AttributeModifierSturdinessOfTheTundra:c96e7b756d1f29a4897a547d6902f4d8": {
+      "guid": "c96e7b756d1f29a4897a547d6902f4d8",
+      "type": "FeatureDefinitionAttributeModifier",
+      "features": [],
+      "dependencies": []
+    },
+    "AttributeModiierFeatForestallingStrength:3513ffc4958661d4eaba4157ec0ad257": {
+      "guid": "3513ffc4958661d4eaba4157ec0ad257",
+      "type": "FeatureDefinitionAttributeModifier",
+      "features": [],
+      "dependencies": []
+    },
+    "CampAffinityFeatFocusedSleeper:700dbddba37dbe64e820acd53ce9d77f": {
+      "guid": "700dbddba37dbe64e820acd53ce9d77f",
+      "type": "FeatureDefinitionCampAffinity",
+      "features": [],
+      "dependencies": []
+    },
+    "CombatAffinityEagerForBattle:0e1d36f6967e55444a8c7dabb91a8aee": {
+      "guid": "0e1d36f6967e55444a8c7dabb91a8aee",
+      "type": "FeatureDefinitionCombatAffinity",
+      "features": [],
+      "dependencies": []
+    },
+    "CombatAffinityFeatReadyOrNot:4d36f87530b16b54db31451b7fc3783d": {
+      "guid": "4d36f87530b16b54db31451b7fc3783d",
+      "type": "FeatureDefinitionCombatAffinity",
+      "features": [],
+      "dependencies": []
+    },
+    "CombatAffinityFeatTripAttack:36c5ec149c264e94a9c35d7a36c12b53": {
+      "guid": "36c5ec149c264e94a9c35d7a36c12b53",
+      "type": "FeatureDefinitionCombatAffinity",
+      "features": [],
+      "dependencies": []
+    },
+    "CombatAffinityFeatUncannyAccuracy:0e6cc668b99205141a5f939da78efe87": {
+      "guid": "0e6cc668b99205141a5f939da78efe87",
+      "type": "FeatureDefinitionCombatAffinity",
+      "features": [],
+      "dependencies": []
+    },
+    "CraftingAffinityFeatMasterAlchemist:cf54d8ef8f1436948884038c6480f789": {
+      "guid": "cf54d8ef8f1436948884038c6480f789",
+      "type": "FeatureDefinitionCraftingAffinity",
+      "features": [],
+      "dependencies": [
+        {
+          "name": "HerbalismKitType",
+          "guid": "f470a833c25f4ca4e810ff7c7ea51369",
+          "type": "ToolTypeDefinition"
+        }
+      ]
+    },
+    "CraftingAffinityFeatMasterEnchanter:d45e878763c9c7f4a8d4c8158ec8d47c": {
+      "guid": "d45e878763c9c7f4a8d4c8158ec8d47c",
+      "type": "FeatureDefinitionCraftingAffinity",
+      "features": [],
+      "dependencies": [
+        {
+          "name": "EnchantingToolType",
+          "guid": "9565acf734ebd0d4e90a6ba75091887d",
+          "type": "ToolTypeDefinition"
+        }
+      ]
+    },
+    "DamageAffinityPoisonAdvantage:d4ad216037d3ca44fbbff0ea5e610bbb": {
+      "guid": "d4ad216037d3ca44fbbff0ea5e610bbb",
+      "type": "FeatureDefinitionDamageAffinity",
+      "features": [],
+      "dependencies": []
+    },
+    "DamageAffinityPoisonResistance:acd13ccc3c05d474a8a4472b0cc01a75": {
+      "guid": "acd13ccc3c05d474a8a4472b0cc01a75",
+      "type": "FeatureDefinitionDamageAffinity",
+      "features": [],
+      "dependencies": []
+    },
+    "DeathSavingThrowAffinityFeatHardToKill:0640a21e593d1bc4c920290304ab2279": {
+      "guid": "0640a21e593d1bc4c920290304ab2279",
+      "type": "FeatureDefinitionDeathSavingThrowAffinity",
+      "features": [],
+      "dependencies": []
+    },
+    "EquipmentAffinityFeatHauler:402bfd137c189124e8a6fe41af316308": {
+      "guid": "402bfd137c189124e8a6fe41af316308",
+      "type": "FeatureDefinitionEquipmentAffinity",
+      "features": [],
+      "dependencies": []
+    },
+    "HealingModifierFeatMender:bd6f482007142e84b81ccce5a2dfbe42": {
+      "guid": "bd6f482007142e84b81ccce5a2dfbe42",
+      "type": "FeatureDefinitionHealingModifier",
+      "features": [],
+      "dependencies": []
+    },
+    "HealingModifierFeatRobust:646397db89a168f45b824195a3e5c1fe": {
+      "guid": "646397db89a168f45b824195a3e5c1fe",
+      "type": "FeatureDefinitionHealingModifier",
+      "features": [],
+      "dependencies": []
+    },
+    "MagicAffinityArcaneAppraiser:55202c453bea5bf44b5c359092b33b01": {
+      "guid": "55202c453bea5bf44b5c359092b33b01",
+      "type": "FeatureDefinitionMagicAffinity",
+      "features": [],
+      "dependencies": []
+    },
+    "MagicAffinityFeatFlawlessConcentration:75bf6b2ab20de7640986f271f39b52c5": {
+      "guid": "75bf6b2ab20de7640986f271f39b52c5",
+      "type": "FeatureDefinitionMagicAffinity",
+      "features": [],
+      "dependencies": []
+    },
+    "MagicAffinityFeatMasterAlchemist:09cb1dc75f1ee3c48bd4f57f61d42cc1": {
+      "guid": "09cb1dc75f1ee3c48bd4f57f61d42cc1",
+      "type": "FeatureDefinitionMagicAffinity",
+      "features": [],
+      "dependencies": []
+    },
+    "MagicAffinityFeatPowerfulCantrip:a7ca2ca0b42382f46974ada7469d78f8": {
+      "guid": "a7ca2ca0b42382f46974ada7469d78f8",
+      "type": "FeatureDefinitionMagicAffinity",
+      "features": [],
+      "dependencies": []
+    },
+    "MovementAffinityFeatForestRunner:e50949705fa293b4f9c8c7a9d0300a0e": {
+      "guid": "e50949705fa293b4f9c8c7a9d0300a0e",
+      "type": "FeatureDefinitionMovementAffinity",
+      "features": [],
+      "dependencies": []
+    },
+    "PowerFeatBlessingOfTheElements:3a581696a8442aa468d9a9735a656073": {
+      "guid": "3a581696a8442aa468d9a9735a656073",
+      "type": "FeatureDefinitionPower",
+      "features": [],
+      "dependencies": [
+        {
+          "name": "ConditionFeatBlessingOfTheElements",
+          "guid": "af98cdb0b5b57954ab778677f520700a",
+          "type": "ConditionDefinition"
+        }
+      ],
+      "power": {
+        "recharge_rate": "ShortRest",
+        "uses_determination": "Fixed",
+        "fixed_uses_per_recharge": 1,
+        "uses_ability_score_name": "Charisma",
+        "cost_per_use": 1
+      }
+    },
+    "PowerFeatCloakAndDagger:2c856e705d2d7014ba8e8882695c7d1c": {
+      "guid": "2c856e705d2d7014ba8e8882695c7d1c",
+      "type": "FeatureDefinitionPower",
+      "features": [],
+      "dependencies": [
+        {
+          "name": "ConditionCloakAndDagger",
+          "guid": "0ce41a6e05cf3e44da347fbecf41123c",
+          "type": "ConditionDefinition"
+        }
+      ],
+      "power": {
+        "recharge_rate": "AtWill",
+        "uses_determination": "Fixed",
+        "fixed_uses_per_recharge": 1,
+        "uses_ability_score_name": "Charisma",
+        "cost_per_use": 1
+      }
+    },
+    "PowerFeatDauntingPush:79aa19589b5753049825c96c61e28ae6": {
+      "guid": "79aa19589b5753049825c96c61e28ae6",
+      "type": "FeatureDefinitionPower",
+      "features": [],
+      "dependencies": [
+        {
+          "name": "ConditionFeatDauntingPush",
+          "guid": "42ed6e20face7634cb4941f1f957d68f",
+          "type": "ConditionDefinition"
+        }
+      ],
+      "power": {
+        "recharge_rate": "AtWill",
+        "uses_determination": "Fixed",
+        "fixed_uses_per_recharge": 1,
+        "uses_ability_score_name": "Charisma",
+        "cost_per_use": 1
+      }
+    },
+    "PowerFeatDistractingGambit:eb0fc71a586598d4d9d9de9db3c8c44f": {
+      "guid": "eb0fc71a586598d4d9d9de9db3c8c44f",
+      "type": "FeatureDefinitionPower",
+      "features": [],
+      "dependencies": [
+        {
+          "name": "CondiitonFeatDistractingGambit",
+          "guid": "945e4f634a1ad5c4e8ca644def36787b",
+          "type": "ConditionDefinition"
+        }
+      ],
+      "power": {
+        "recharge_rate": "AtWill",
+        "uses_determination": "Fixed",
+        "fixed_uses_per_recharge": 1,
+        "uses_ability_score_name": "Charisma",
+        "cost_per_use": 1
+      }
+    },
+    "PowerFeatRaiseShield:cac99af2e8c3c5845a677213cc965c15": {
+      "guid": "cac99af2e8c3c5845a677213cc965c15",
+      "type": "FeatureDefinitionPower",
+      "features": [],
+      "dependencies": [
+        {
+          "name": "ConditionFeatRaiseShield",
+          "guid": "54282c3c3f73d8545add2b125ab6efe7",
+          "type": "ConditionDefinition"
+        }
+      ],
+      "power": {
+        "recharge_rate": "AtWill",
+        "uses_determination": "Fixed",
+        "fixed_uses_per_recharge": 1,
+        "uses_ability_score_name": "Charisma",
+        "cost_per_use": 1
+      }
+    },
+    "PowerFeatTwinBlade:1069c13af472dda4fb0d0c1ce6734d05": {
+      "guid": "1069c13af472dda4fb0d0c1ce6734d05",
+      "type": "FeatureDefinitionPower",
+      "features": [],
+      "dependencies": [
+        {
+          "name": "ConditionFeatTwinBlade",
+          "guid": "0a271d6613ee9894ba4c121c5f4ab1ce",
+          "type": "ConditionDefinition"
+        }
+      ],
+      "power": {
+        "recharge_rate": "AtWill",
+        "uses_determination": "Fixed",
+        "fixed_uses_per_recharge": 1,
+        "uses_ability_score_name": "Charisma",
+        "cost_per_use": 1
+      }
+    },
+    "ProficiencyDiscretionOfTheCoedymwarth:873420c03b0e4af4bbf7c2f040384703": {
+      "guid": "873420c03b0e4af4bbf7c2f040384703",
+      "type": "FeatureDefinitionProficiency",
+      "features": [],
+      "dependencies": []
+    },
+    "ProficiencyDiscretionOfTheCoedymwarthArmor:ce94c2d957d588b47ae6fec817151d02": {
+      "guid": "ce94c2d957d588b47ae6fec817151d02",
+      "type": "FeatureDefinitionProficiency",
+      "features": [],
+      "dependencies": []
+    },
+    "ProficiencyFeatInitiateAlchemistSkill:2cfca5a3fa2f5c3418590b8b385bccb2": {
+      "guid": "2cfca5a3fa2f5c3418590b8b385bccb2",
+      "type": "FeatureDefinitionProficiency",
+      "features": [],
+      "dependencies": []
+    },
+    "ProficiencyFeatInitiateAlchemistTool1:783096458c4d9ea4cbf3097368c91f91": {
+      "guid": "783096458c4d9ea4cbf3097368c91f91",
+      "type": "FeatureDefinitionProficiency",
+      "features": [],
+      "dependencies": []
+    },
+    "ProficiencyFeatInitiateAlchemistTool2:1ef980b89fa4ca5488877e2419c19496": {
+      "guid": "1ef980b89fa4ca5488877e2419c19496",
+      "type": "FeatureDefinitionProficiency",
+      "features": [],
+      "dependencies": []
+    },
+    "ProficiencyFeatInitiateEnchanterSkill:18b5c7c61d41c2f409848c83ddf6d9fc": {
+      "guid": "18b5c7c61d41c2f409848c83ddf6d9fc",
+      "type": "FeatureDefinitionProficiency",
+      "features": [],
+      "dependencies": []
+    },
+    "ProficiencyFeatInitiateEnchanterTool:69edc46afa2dfb142bd241c08665b7cb": {
+      "guid": "69edc46afa2dfb142bd241c08665b7cb",
+      "type": "FeatureDefinitionProficiency",
+      "features": [],
+      "dependencies": []
+    },
+    "ProficiencyFeatLockbreaker:c589ca6fc8670d74fb4a27b2ebe8fd1b": {
+      "guid": "c589ca6fc8670d74fb4a27b2ebe8fd1b",
+      "type": "FeatureDefinitionProficiency",
+      "features": [],
+      "dependencies": []
+    },
+    "ProficiencyFeatManipulatorSkillOrExpertise:d0e0c050dbe9c4a4e9128966a168fe53": {
+      "guid": "d0e0c050dbe9c4a4e9128966a168fe53",
+      "type": "FeatureDefinitionProficiency",
+      "features": [],
+      "dependencies": []
+    },
+    "ProficiencyMightOfTheIronLegion:9e31cba61f8d27d4c8e909a6b330f68b": {
+      "guid": "9e31cba61f8d27d4c8e909a6b330f68b",
+      "type": "FeatureDefinitionProficiency",
+      "features": [],
+      "dependencies": []
+    },
+    "ProficiencyMightOfTheIronLegionArmor:9117a4cd230576442a39d519a8298c8f": {
+      "guid": "9117a4cd230576442a39d519a8298c8f",
+      "type": "FeatureDefinitionProficiency",
+      "features": [],
+      "dependencies": []
+    },
+    "ProficiencyRaiseShield:21cdb60bebfe2034499c42f33c16205e": {
+      "guid": "21cdb60bebfe2034499c42f33c16205e",
+      "type": "FeatureDefinitionProficiency",
+      "features": [],
+      "dependencies": []
+    },
+    "ProficiencySturdinessOfTheTundra:70680c8d1344fae4d91605a12f7d52b2": {
+      "guid": "70680c8d1344fae4d91605a12f7d52b2",
+      "type": "FeatureDefinitionProficiency",
+      "features": [],
+      "dependencies": []
+    },
+    "ProficiencySturdinessOfTheTundraArmor:7eae0ddceda5ba846a362664a11bd11b": {
+      "guid": "7eae0ddceda5ba846a362664a11bd11b",
+      "type": "FeatureDefinitionProficiency",
+      "features": [],
+      "dependencies": []
+    },
+    "SavingThrowAffinityCreedOfArun:b5186e087583fe74e821ba6cb61f89d1": {
+      "guid": "b5186e087583fe74e821ba6cb61f89d1",
+      "type": "FeatureDefinitionSavingThrowAffinity",
+      "features": [],
+      "dependencies": []
+    },
+    "SavingThrowAffinityCreedOfEinar:76c3b09b766a1c34086d9f01e0aee813": {
+      "guid": "76c3b09b766a1c34086d9f01e0aee813",
+      "type": "FeatureDefinitionSavingThrowAffinity",
+      "features": [],
+      "dependencies": []
+    },
+    "SavingThrowAffinityCreedOfMaraike:39c4d52229518ce4db6805304fd5fba0": {
+      "guid": "39c4d52229518ce4db6805304fd5fba0",
+      "type": "FeatureDefinitionSavingThrowAffinity",
+      "features": [],
+      "dependencies": []
+    },
+    "SavingThrowAffinityCreedOfMisaye:92bcddf8216f8054ba01e701ce82b268": {
+      "guid": "92bcddf8216f8054ba01e701ce82b268",
+      "type": "FeatureDefinitionSavingThrowAffinity",
+      "features": [],
+      "dependencies": []
+    },
+    "SavingThrowAffinityCreedOfPakri:9d43e6a909c8f7d49814bf89494ecceb": {
+      "guid": "9d43e6a909c8f7d49814bf89494ecceb",
+      "type": "FeatureDefinitionSavingThrowAffinity",
+      "features": [],
+      "dependencies": []
+    },
+    "SavingThrowAffinityCreedOfSolasta:684c3cc4950cbc4448e2f9534c17adf3": {
+      "guid": "684c3cc4950cbc4448e2f9534c17adf3",
+      "type": "FeatureDefinitionSavingThrowAffinity",
+      "features": [],
+      "dependencies": []
+    }
+  }
+}

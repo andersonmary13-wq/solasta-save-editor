@@ -2,13 +2,13 @@ import os
 
 os.environ["SOLASTA_LANG"] = "pt"
 import unittest
-import sys
 import tempfile
 from pathlib import Path
 from editor_core import Save, FormatError, rename_descriptor
 from create_item import add, catalog
+from test_support import path_argument
 
-ROOT = Path(sys.argv.pop(1))
+ROOT = path_argument(required=True)
 
 
 class RenameTests(unittest.TestCase):

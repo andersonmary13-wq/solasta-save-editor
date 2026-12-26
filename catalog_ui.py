@@ -14,6 +14,7 @@ NAMES = {
     "Torch": "Tocha",
     "Food_Ration": "Ração",
     "ScrollRevivify": "Pergaminho de revivificar",
+    "Spellbook": "Grimório",
     "Longsword": "Espada longa",
     "Shortsword": "Espada curta",
     "Greatsword": "Espadão",

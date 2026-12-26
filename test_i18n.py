@@ -29,6 +29,8 @@ class LocalizationTests(unittest.TestCase):
             i18n.set_language(lang)
             self.assertTrue(catalog_ui.matches("Longsword+2", "espada longa", "Armas"))
             self.assertTrue(catalog_ui.matches("Longsword+2", "longsword", "Armas"))
+            self.assertTrue(catalog_ui.matches("Spellbook", "grimorio", "Todas"))
+            self.assertTrue(catalog_ui.matches("Spellbook", "spellbook", "Todas"))
             self.assertFalse(
                 catalog_ui.matches("Longsword+2", "longsword", "Ingredientes")
             )
@@ -47,7 +49,22 @@ class LocalizationTests(unittest.TestCase):
         for lang, word in [("en", "delayed"), ("pt", "adiante")]:
             i18n.set_language(lang)
             self.assertIn(word, i18n.risk_warning())
-            self.assertEqual(len([i18n.feature_warning(i) for i in range(8)]), 8)
+            warnings = [i18n.feature_warning(i) for i in range(11)]
+            self.assertTrue(all(warnings))
+            self.assertIn("subclasse" if lang == "pt" else "subclass", warnings[10])
+
+    def test_spellbook_label(self):
+        for lang, expected in (
+            ("pt", "Exp: grimório vazio"),
+            ("en", "Experimental: empty spellbook"),
+        ):
+            i18n.set_language(lang)
+            self.assertEqual(i18n.tr("Exp: grimório vazio"), expected)
+
+    def test_racial_warning(self):
+        for lang, word in (("en", "racial"), ("pt", "raciais")):
+            i18n.set_language(lang)
+            self.assertIn(word, i18n.feature_warning(8))
 
     def test_attunement_policy_unchanged(self):
         for lang in ("en", "pt"):

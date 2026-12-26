@@ -11,6 +11,7 @@ venv/
 *.jpg
 *.jpeg
 *.webp
+!web/crown.webp
 *.log
 .env
 .env.*
@@ -19,3 +20,8 @@ private/
 
 PUBLISH_GITHUB.ps1
 PUBLICAR_NO_GITHUB.bat
+
+node_modules/
+dist/
+playwright-report/
+test-results/

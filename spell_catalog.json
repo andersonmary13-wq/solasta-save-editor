@@ -1,0 +1,3685 @@
+{
+  "schema_version": 1,
+  "kind": "SpellDefinition",
+  "source": {
+    "repository": "EnderWiggin/SolastaUnfinishedBusiness",
+    "commit": "dad98f5b107c66760e8cb6d58ac3d0916a80c6b0",
+    "path": "Diagnostics/OfficialBlueprints",
+    "game_version": "Solasta 1.5.46.4",
+    "note": "Identifier/mechanics metadata only; no localized descriptions or artwork."
+  },
+  "count": 279,
+  "definitions": [
+    {
+      "name": "AcidSplash",
+      "guid": "98ea9fff39f7c054ba171c32b00a90e6",
+      "level": 0,
+      "content_pack": "BaseGame",
+      "implemented": true,
+      "hidden": false,
+      "spells_bundle": false,
+      "subspells": [],
+      "subspell_parents": [],
+      "selectable": true
+    },
+    {
+      "name": "AnnoyingBee",
+      "guid": "d380ed36cd287394d8ddc88115fd8fa1",
+      "level": 0,
+      "content_pack": "BaseGame",
+      "implemented": true,
+      "hidden": false,
+      "spells_bundle": false,
+      "subspells": [],
+      "subspell_parents": [],
+      "selectable": true
+    },
+    {
+      "name": "ChillTouch",
+      "guid": "2dffe98ad497e4b418abc947f6077fb7",
+      "level": 0,
+      "content_pack": "BaseGame",
+      "implemented": true,
+      "hidden": false,
+      "spells_bundle": false,
+      "subspells": [],
+      "subspell_parents": [],
+      "selectable": true
+    },
+    {
+      "name": "DancingLights",
+      "guid": "ca63de70121df1b46ae3c1f8c183f941",
+      "level": 0,
+      "content_pack": "BaseGame",
+      "implemented": true,
+      "hidden": false,
+      "spells_bundle": false,
+      "subspells": [],
+      "subspell_parents": [],
+      "selectable": true
+    },
+    {
+      "name": "Dazzle",
+      "guid": "dc9e69f2397e0d541a8821fe4e4cf6ba",
+      "level": 0,
+      "content_pack": "BaseGame",
+      "implemented": true,
+      "hidden": false,
+      "spells_bundle": false,
+      "subspells": [],
+      "subspell_parents": [],
+      "selectable": true
+    },
+    {
+      "name": "EldritchBlast",
+      "guid": "1bc808c50803d9841be7af7314327d6d",
+      "level": 0,
+      "content_pack": "BaseGame",
+      "implemented": true,
+      "hidden": false,
+      "spells_bundle": false,
+      "subspells": [],
+      "subspell_parents": [],
+      "selectable": true
+    },
+    {
+      "name": "FireBolt",
+      "guid": "fac7c06d87f301d4ca3798b4c18d86c8",
+      "level": 0,
+      "content_pack": "BaseGame",
+      "implemented": true,
+      "hidden": false,
+      "spells_bundle": false,
+      "subspells": [],
+      "subspell_parents": [],
+      "selectable": true
+    },
+    {
+      "name": "Guidance",
+      "guid": "94ed96edd24acbe4f87e72375221868a",
+      "level": 0,
+      "content_pack": "BaseGame",
+      "implemented": true,
+      "hidden": false,
+      "spells_bundle": false,
+      "subspells": [],
+      "subspell_parents": [],
+      "selectable": true
+    },
+    {
+      "name": "Light",
+      "guid": "c1d0bf7d6cd76e543a665bd1cb3aa01c",
+      "level": 0,
+      "content_pack": "BaseGame",
+      "implemented": true,
+      "hidden": false,
+      "spells_bundle": false,
+      "subspells": [],
+      "subspell_parents": [],
+      "selectable": true
+    },
+    {
+      "name": "Light_Monk_NoFocus",
+      "guid": "1076f9e103059014a90cc99563640e1d",
+      "level": 0,
+      "content_pack": "BaseGame",
+      "implemented": true,
+      "hidden": false,
+      "spells_bundle": false,
+      "subspells": [],
+      "subspell_parents": [],
+      "selectable": true
+    },
+    {
+      "name": "PoisonSpray",
+      "guid": "d3aec91794deb6646b41c246e57a1f1e",
+      "level": 0,
+      "content_pack": "BaseGame",
+      "implemented": true,
+      "hidden": false,
+      "spells_bundle": false,
+      "subspells": [],
+      "subspell_parents": [],
+      "selectable": true
+    },
+    {
+      "name": "ProduceFlame",
+      "guid": "99a59d41bc8a00a458199a4c2e7d9571",
+      "level": 0,
+      "content_pack": "BaseGame",
+      "implemented": true,
+      "hidden": false,
+      "spells_bundle": true,
+      "subspells": [
+        "ProduceFlameHold",
+        "ProduceFlameHurl"
+      ],
+      "subspell_parents": [],
+      "selectable": true
+    },
+    {
+      "name": "ProduceFlameHold",
+      "guid": "bb3e457eacac7e748bb1662a1483f30c",
+      "level": 0,
+      "content_pack": "BaseGame",
+      "implemented": true,
+      "hidden": false,
+      "spells_bundle": false,
+      "subspells": [],
+      "subspell_parents": [
+        "ProduceFlame"
+      ],
+      "selectable": false,
+      "availability_note": "subspell"
+    },
+    {
+      "name": "ProduceFlameHurl",
+      "guid": "cdc8d9e8d0cacbc45ab1f1358dc1f0d2",
+      "level": 0,
+      "content_pack": "BaseGame",
+      "implemented": true,
+      "hidden": false,
+      "spells_bundle": false,
+      "subspells": [],
+      "subspell_parents": [
+        "ProduceFlame"
+      ],
+      "selectable": false,
+      "availability_note": "subspell"
+    },
+    {
+      "name": "RayOfFrost",
+      "guid": "637a3697f05a4614e8200abfa5daaaff",
+      "level": 0,
+      "content_pack": "BaseGame",
+      "implemented": true,
+      "hidden": false,
+      "spells_bundle": false,
+      "subspells": [],
+      "subspell_parents": [],
+      "selectable": true
+    },
+    {
+      "name": "Resistance",
+      "guid": "384dce9da39ad4e4b82106fa7829c17c",
+      "level": 0,
+      "content_pack": "BaseGame",
+      "implemented": true,
+      "hidden": false,
+      "spells_bundle": false,
+      "subspells": [],
+      "subspell_parents": [],
+      "selectable": true
+    },
+    {
+      "name": "SacredFlame",
+      "guid": "e49182bcdd6632e428a185bd55ef8355",
+      "level": 0,
+      "content_pack": "BaseGame",
+      "implemented": true,
+      "hidden": false,
+      "spells_bundle": false,
+      "subspells": [],
+      "subspell_parents": [],
+      "selectable": true
+    },
+    {
+      "name": "SacredFlame_B",
+      "guid": "6e2fce5f13d308d4e9913485371243f8",
+      "level": 0,
+      "content_pack": "DigitalBackerContent",
+      "implemented": true,
+      "hidden": false,
+      "spells_bundle": false,
+      "subspells": [],
+      "subspell_parents": [],
+      "selectable": true
+    },
+    {
+      "name": "ShadowArmor",
+      "guid": "2542a6717952164479079fcad2ed60f9",
+      "level": 0,
+      "content_pack": "BaseGame",
+      "implemented": true,
+      "hidden": false,
+      "spells_bundle": false,
+      "subspells": [],
+      "subspell_parents": [],
+      "selectable": true
+    },
+    {
+      "name": "ShadowDagger",
+      "guid": "3402c51b9ccb99b48bb7cb62eaa5dcab",
+      "level": 0,
+      "content_pack": "BaseGame",
+      "implemented": true,
+      "hidden": false,
+      "spells_bundle": false,
+      "subspells": [],
+      "subspell_parents": [],
+      "selectable": true
+    },
+    {
+      "name": "Shillelagh",
+      "guid": "2143d3cd84db2c540b80fe022d0adf1d",
+      "level": 0,
+      "content_pack": "BaseGame",
+      "implemented": true,
+      "hidden": false,
+      "spells_bundle": false,
+      "subspells": [],
+      "subspell_parents": [],
+      "selectable": true
+    },
+    {
+      "name": "Shine",
+      "guid": "5581bdee6e264364cb9b10558010dddf",
+      "level": 0,
+      "content_pack": "BaseGame",
+      "implemented": true,
+      "hidden": false,
+      "spells_bundle": false,
+      "subspells": [],
+      "subspell_parents": [],
+      "selectable": true
+    },
+    {
+      "name": "ShockingGrasp",
+      "guid": "0bcfc5c29da450c4bb0f27df027616eb",
+      "level": 0,
+      "content_pack": "BaseGame",
+      "implemented": true,
+      "hidden": false,
+      "spells_bundle": false,
+      "subspells": [],
+      "subspell_parents": [],
+      "selectable": true
+    },
+    {
+      "name": "SpareTheDying",
+      "guid": "4f1e3d9c88278a94fbc457664ab8d6bf",
+      "level": 0,
+      "content_pack": "BaseGame",
+      "implemented": true,
+      "hidden": false,
+      "spells_bundle": false,
+      "subspells": [],
+      "subspell_parents": [],
+      "selectable": true
+    },
+    {
+      "name": "Sparkle",
+      "guid": "ac43e07871656cd4db792bdbdc77ac44",
+      "level": 0,
+      "content_pack": "BaseGame",
+      "implemented": true,
+      "hidden": false,
+      "spells_bundle": false,
+      "subspells": [],
+      "subspell_parents": [],
+      "selectable": true
+    },
+    {
+      "name": "TrueStrike",
+      "guid": "8adca77af0c221445af40629f3743ec8",
+      "level": 0,
+      "content_pack": "BaseGame",
+      "implemented": true,
+      "hidden": false,
+      "spells_bundle": false,
+      "subspells": [],
+      "subspell_parents": [],
+      "selectable": true
+    },
+    {
+      "name": "VenomousSpike",
+      "guid": "804bffd98d2384c4b9c01ebb30f3cbee",
+      "level": 0,
+      "content_pack": "PrimalCalling",
+      "implemented": true,
+      "hidden": false,
+      "spells_bundle": false,
+      "subspells": [],
+      "subspell_parents": [],
+      "selectable": true
+    },
+    {
+      "name": "ViciousMockery",
+      "guid": "001568c9862db2f449b64db4cdbb127f",
+      "level": 0,
+      "content_pack": "BaseGame",
+      "implemented": true,
+      "hidden": false,
+      "spells_bundle": false,
+      "subspells": [],
+      "subspell_parents": [],
+      "selectable": true
+    },
+    {
+      "name": "AnimalFriendship",
+      "guid": "5f03823791376fd48b1868183b041cb3",
+      "level": 1,
+      "content_pack": "BaseGame",
+      "implemented": true,
+      "hidden": false,
+      "spells_bundle": false,
+      "subspells": [],
+      "subspell_parents": [],
+      "selectable": true
+    },
+    {
+      "name": "Bane",
+      "guid": "2e60d6f650100a84f917bd5d0e69b356",
+      "level": 1,
+      "content_pack": "BaseGame",
+      "implemented": true,
+      "hidden": false,
+      "spells_bundle": false,
+      "subspells": [],
+      "subspell_parents": [],
+      "selectable": true
+    },
+    {
+      "name": "Bless",
+      "guid": "c2c3de28b2c1e294f9a604cdf03b9fd8",
+      "level": 1,
+      "content_pack": "BaseGame",
+      "implemented": true,
+      "hidden": false,
+      "spells_bundle": false,
+      "subspells": [],
+      "subspell_parents": [],
+      "selectable": true
+    },
+    {
+      "name": "BurningHands",
+      "guid": "a2c42e38e03448e438a2abfc3252352a",
+      "level": 1,
+      "content_pack": "BaseGame",
+      "implemented": true,
+      "hidden": false,
+      "spells_bundle": false,
+      "subspells": [],
+      "subspell_parents": [],
+      "selectable": true
+    },
+    {
+      "name": "BurningHands_B",
+      "guid": "ba16d3435466af74abdaa2a3ecaf934b",
+      "level": 1,
+      "content_pack": "DigitalBackerContent",
+      "implemented": true,
+      "hidden": false,
+      "spells_bundle": false,
+      "subspells": [],
+      "subspell_parents": [],
+      "selectable": true
+    },
+    {
+      "name": "CharmPerson",
+      "guid": "9c98e5cba0f8b1649b3217a97cbc111b",
+      "level": 1,
+      "content_pack": "BaseGame",
+      "implemented": true,
+      "hidden": false,
+      "spells_bundle": false,
+      "subspells": [],
+      "subspell_parents": [],
+      "selectable": true
+    },
+    {
+      "name": "ColorSpray",
+      "guid": "72939f681f479494e97e0025f67726fe",
+      "level": 1,
+      "content_pack": "BaseGame",
+      "implemented": true,
+      "hidden": false,
+      "spells_bundle": false,
+      "subspells": [],
+      "subspell_parents": [],
+      "selectable": true
+    },
+    {
+      "name": "Command",
+      "guid": "2e8593be0a135614c91f4a02123d7c47",
+      "level": 1,
+      "content_pack": "BaseGame",
+      "implemented": false,
+      "hidden": false,
+      "spells_bundle": true,
+      "subspells": [
+        "CommandApproach",
+        "CommandDrop",
+        "CommandFlee",
+        "CommandGrovel",
+        "CommandHalt"
+      ],
+      "subspell_parents": [],
+      "selectable": false,
+      "availability_note": "unimplemented"
+    },
+    {
+      "name": "CommandApproach",
+      "guid": "c586be8dd7a7f664a891c9f2ed5cb797",
+      "level": 1,
+      "content_pack": "BaseGame",
+      "implemented": false,
+      "hidden": false,
+      "spells_bundle": false,
+      "subspells": [],
+      "subspell_parents": [
+        "Command"
+      ],
+      "selectable": false,
+      "availability_note": "unimplemented, subspell"
+    },
+    {
+      "name": "CommandDrop",
+      "guid": "d70269f8cdf5a6040a262573e409bc00",
+      "level": 1,
+      "content_pack": "BaseGame",
+      "implemented": false,
+      "hidden": false,
+      "spells_bundle": false,
+      "subspells": [],
+      "subspell_parents": [
+        "Command"
+      ],
+      "selectable": false,
+      "availability_note": "unimplemented, subspell"
+    },
+    {
+      "name": "CommandFlee",
+      "guid": "a539aa1c544392647a0f84239ef61ebc",
+      "level": 1,
+      "content_pack": "BaseGame",
+      "implemented": false,
+      "hidden": false,
+      "spells_bundle": false,
+      "subspells": [],
+      "subspell_parents": [
+        "Command"
+      ],
+      "selectable": false,
+      "availability_note": "unimplemented, subspell"
+    },
+    {
+      "name": "CommandGrovel",
+      "guid": "1d22184350bf4ca4e85b98afdd5494fd",
+      "level": 1,
+      "content_pack": "BaseGame",
+      "implemented": false,
+      "hidden": false,
+      "spells_bundle": false,
+      "subspells": [],
+      "subspell_parents": [
+        "Command"
+      ],
+      "selectable": false,
+      "availability_note": "unimplemented, subspell"
+    },
+    {
+      "name": "CommandHalt",
+      "guid": "ad5862c705e02b24e89aa689203a155e",
+      "level": 1,
+      "content_pack": "BaseGame",
+      "implemented": false,
+      "hidden": false,
+      "spells_bundle": false,
+      "subspells": [],
+      "subspell_parents": [
+        "Command"
+      ],
+      "selectable": false,
+      "availability_note": "unimplemented, subspell"
+    },
+    {
+      "name": "ComprehendLanguages",
+      "guid": "78c2b416e515641468aa1c384db23535",
+      "level": 1,
+      "content_pack": "BaseGame",
+      "implemented": true,
+      "hidden": false,
+      "spells_bundle": false,
+      "subspells": [],
+      "subspell_parents": [],
+      "selectable": true
+    },
+    {
+      "name": "CureWounds",
+      "guid": "c401c5cf11ac8274f98a0dc809ff5863",
+      "level": 1,
+      "content_pack": "BaseGame",
+      "implemented": true,
+      "hidden": false,
+      "spells_bundle": false,
+      "subspells": [],
+      "subspell_parents": [],
+      "selectable": true
+    },
+    {
+      "name": "DetectEvilAndGood",
+      "guid": "e3e901f033c79014bb90853c4c0bf29d",
+      "level": 1,
+      "content_pack": "BaseGame",
+      "implemented": true,
+      "hidden": false,
+      "spells_bundle": false,
+      "subspells": [],
+      "subspell_parents": [],
+      "selectable": true
+    },
+    {
+      "name": "DetectMagic",
+      "guid": "a00ea7ca05339cb42a49056d722b6680",
+      "level": 1,
+      "content_pack": "BaseGame",
+      "implemented": true,
+      "hidden": false,
+      "spells_bundle": false,
+      "subspells": [],
+      "subspell_parents": [],
+      "selectable": true
+    },
+    {
+      "name": "DetectPoisonAndDisease",
+      "guid": "18da711013867d949913c54b69bc70f1",
+      "level": 1,
+      "content_pack": "BaseGame",
+      "implemented": true,
+      "hidden": false,
+      "spells_bundle": false,
+      "subspells": [],
+      "subspell_parents": [],
+      "selectable": true
+    },
+    {
+      "name": "DivineFavor",
+      "guid": "1a1c36371776b464fb7a633c5cd22af4",
+      "level": 1,
+      "content_pack": "BaseGame",
+      "implemented": true,
+      "hidden": false,
+      "spells_bundle": false,
+      "subspells": [],
+      "subspell_parents": [],
+      "selectable": true
+    },
+    {
+      "name": "Entangle",
+      "guid": "0224dcb79ea69f34eb9a51546fc78d0d",
+      "level": 1,
+      "content_pack": "BaseGame",
+      "implemented": true,
+      "hidden": false,
+      "spells_bundle": false,
+      "subspells": [],
+      "subspell_parents": [],
+      "selectable": true
+    },
+    {
+      "name": "ExpeditiousRetreat",
+      "guid": "3713ff85f9f53f2459ae8d7a976a24b8",
+      "level": 1,
+      "content_pack": "BaseGame",
+      "implemented": true,
+      "hidden": false,
+      "spells_bundle": false,
+      "subspells": [],
+      "subspell_parents": [],
+      "selectable": true
+    },
+    {
+      "name": "FaerieFire",
+      "guid": "72b2d8c811efbb04e8d70c0a41f5d963",
+      "level": 1,
+      "content_pack": "BaseGame",
+      "implemented": true,
+      "hidden": false,
+      "spells_bundle": false,
+      "subspells": [],
+      "subspell_parents": [],
+      "selectable": true
+    },
+    {
+      "name": "FalseLife",
+      "guid": "97d70ac4c94f31540aa7b7e1555b7a49",
+      "level": 1,
+      "content_pack": "BaseGame",
+      "implemented": true,
+      "hidden": false,
+      "spells_bundle": false,
+      "subspells": [],
+      "subspell_parents": [],
+      "selectable": true
+    },
+    {
+      "name": "FeatherFall",
+      "guid": "4e3a52bac403e3246bb7c4c12f520245",
+      "level": 1,
+      "content_pack": "BaseGame",
+      "implemented": true,
+      "hidden": false,
+      "spells_bundle": false,
+      "subspells": [],
+      "subspell_parents": [],
+      "selectable": true
+    },
+    {
+      "name": "FogCloud",
+      "guid": "c0914cf3ec2124242b9f64d267e94c17",
+      "level": 1,
+      "content_pack": "BaseGame",
+      "implemented": true,
+      "hidden": false,
+      "spells_bundle": false,
+      "subspells": [],
+      "subspell_parents": [],
+      "selectable": true
+    },
+    {
+      "name": "Goodberry",
+      "guid": "6183e557cd5222e4eb6134ccbeb9db10",
+      "level": 1,
+      "content_pack": "BaseGame",
+      "implemented": true,
+      "hidden": false,
+      "spells_bundle": false,
+      "subspells": [],
+      "subspell_parents": [],
+      "selectable": true
+    },
+    {
+      "name": "Grease",
+      "guid": "31f056cc8a643054ba1e59be0d224482",
+      "level": 1,
+      "content_pack": "BaseGame",
+      "implemented": true,
+      "hidden": false,
+      "spells_bundle": false,
+      "subspells": [],
+      "subspell_parents": [],
+      "selectable": true
+    },
+    {
+      "name": "GuidingBolt",
+      "guid": "97277a5063bcd6d48af24984618dc218",
+      "level": 1,
+      "content_pack": "BaseGame",
+      "implemented": true,
+      "hidden": false,
+      "spells_bundle": false,
+      "subspells": [],
+      "subspell_parents": [],
+      "selectable": true
+    },
+    {
+      "name": "HealingWord",
+      "guid": "0d615e01b2fdf5f42815342ea1e0a26f",
+      "level": 1,
+      "content_pack": "BaseGame",
+      "implemented": true,
+      "hidden": false,
+      "spells_bundle": false,
+      "subspells": [],
+      "subspell_parents": [],
+      "selectable": true
+    },
+    {
+      "name": "HellishRebuke",
+      "guid": "ce1fe7c80c29bfc438c6f8150658083b",
+      "level": 1,
+      "content_pack": "BaseGame",
+      "implemented": true,
+      "hidden": false,
+      "spells_bundle": false,
+      "subspells": [],
+      "subspell_parents": [],
+      "selectable": true
+    },
+    {
+      "name": "HellishRebukeTiefling",
+      "guid": "d53e314869b249d44b9b72d3d9f4f86d",
+      "level": 1,
+      "content_pack": "BaseGame",
+      "implemented": true,
+      "hidden": false,
+      "spells_bundle": false,
+      "subspells": [],
+      "subspell_parents": [],
+      "selectable": true
+    },
+    {
+      "name": "Heroism",
+      "guid": "05578696fa5d08c4cacde7fcaa7ef9cb",
+      "level": 1,
+      "content_pack": "BaseGame",
+      "implemented": true,
+      "hidden": false,
+      "spells_bundle": false,
+      "subspells": [],
+      "subspell_parents": [],
+      "selectable": true
+    },
+    {
+      "name": "HideousLaughter",
+      "guid": "8773ef52f0dd71e4a8dbe8a2814b3cf4",
+      "level": 1,
+      "content_pack": "BaseGame",
+      "implemented": true,
+      "hidden": false,
+      "spells_bundle": false,
+      "subspells": [],
+      "subspell_parents": [],
+      "selectable": true
+    },
+    {
+      "name": "HuntersMark",
+      "guid": "a4976a0eae64c43478a3711dc064fb8b",
+      "level": 1,
+      "content_pack": "BaseGame",
+      "implemented": true,
+      "hidden": false,
+      "spells_bundle": false,
+      "subspells": [],
+      "subspell_parents": [],
+      "selectable": true
+    },
+    {
+      "name": "Identify",
+      "guid": "e398d34493329f147bae4902122057c2",
+      "level": 1,
+      "content_pack": "BaseGame",
+      "implemented": true,
+      "hidden": false,
+      "spells_bundle": false,
+      "subspells": [],
+      "subspell_parents": [],
+      "selectable": true
+    },
+    {
+      "name": "InflictWounds",
+      "guid": "473bbe804543d0f4ebe68ba6db675a49",
+      "level": 1,
+      "content_pack": "BaseGame",
+      "implemented": true,
+      "hidden": false,
+      "spells_bundle": false,
+      "subspells": [],
+      "subspell_parents": [],
+      "selectable": true
+    },
+    {
+      "name": "Jump",
+      "guid": "f9b46eef2189b8342a4943588e2f947c",
+      "level": 1,
+      "content_pack": "BaseGame",
+      "implemented": true,
+      "hidden": false,
+      "spells_bundle": false,
+      "subspells": [],
+      "subspell_parents": [],
+      "selectable": true
+    },
+    {
+      "name": "JumpOtherworldlyLeap",
+      "guid": "851795e0c0bef444797b51d4688951f6",
+      "level": 1,
+      "content_pack": "BaseGame",
+      "implemented": true,
+      "hidden": false,
+      "spells_bundle": false,
+      "subspells": [],
+      "subspell_parents": [],
+      "selectable": true
+    },
+    {
+      "name": "Longstrider",
+      "guid": "79bd842bd1a7d65499d148a671f7ce83",
+      "level": 1,
+      "content_pack": "BaseGame",
+      "implemented": true,
+      "hidden": false,
+      "spells_bundle": false,
+      "subspells": [],
+      "subspell_parents": [],
+      "selectable": true
+    },
+    {
+      "name": "MageArmor",
+      "guid": "4772a21b455a76149adcc38d58267a10",
+      "level": 1,
+      "content_pack": "BaseGame",
+      "implemented": true,
+      "hidden": false,
+      "spells_bundle": false,
+      "subspells": [],
+      "subspell_parents": [],
+      "selectable": true
+    },
+    {
+      "name": "MageArmorInvocationArmorShadows",
+      "guid": "2f7bcd95edac88f48a89aa323ec77aab",
+      "level": 1,
+      "content_pack": "BaseGame",
+      "implemented": true,
+      "hidden": false,
+      "spells_bundle": false,
+      "subspells": [],
+      "subspell_parents": [],
+      "selectable": true
+    },
+    {
+      "name": "MagicMissile",
+      "guid": "2b2b43fb6eeb735479a21209286db382",
+      "level": 1,
+      "content_pack": "BaseGame",
+      "implemented": true,
+      "hidden": false,
+      "spells_bundle": false,
+      "subspells": [],
+      "subspell_parents": [],
+      "selectable": true
+    },
+    {
+      "name": "Malediction",
+      "guid": "1aeeac9ea6f521b46892438da2948664",
+      "level": 1,
+      "content_pack": "BaseGame",
+      "implemented": true,
+      "hidden": false,
+      "spells_bundle": false,
+      "subspells": [],
+      "subspell_parents": [],
+      "selectable": true
+    },
+    {
+      "name": "ProtectionFromEvilGood",
+      "guid": "b8a59d1a01529b04893e0c440cecee39",
+      "level": 1,
+      "content_pack": "BaseGame",
+      "implemented": true,
+      "hidden": false,
+      "spells_bundle": false,
+      "subspells": [],
+      "subspell_parents": [],
+      "selectable": true
+    },
+    {
+      "name": "Shield",
+      "guid": "f69bd9c9375fc074a90043c42f9868fe",
+      "level": 1,
+      "content_pack": "BaseGame",
+      "implemented": true,
+      "hidden": false,
+      "spells_bundle": false,
+      "subspells": [],
+      "subspell_parents": [],
+      "selectable": true
+    },
+    {
+      "name": "ShieldOfFaith",
+      "guid": "eb2cf2e67b1a4fb458de58dcee2bd309",
+      "level": 1,
+      "content_pack": "BaseGame",
+      "implemented": true,
+      "hidden": false,
+      "spells_bundle": false,
+      "subspells": [],
+      "subspell_parents": [],
+      "selectable": true
+    },
+    {
+      "name": "Sleep",
+      "guid": "9bfc9d5dc54cc2c4ab7e4baade97bf64",
+      "level": 1,
+      "content_pack": "BaseGame",
+      "implemented": true,
+      "hidden": false,
+      "spells_bundle": false,
+      "subspells": [],
+      "subspell_parents": [],
+      "selectable": true
+    },
+    {
+      "name": "Thunderwave",
+      "guid": "6c670662de0366842bca44119e9104da",
+      "level": 1,
+      "content_pack": "BaseGame",
+      "implemented": true,
+      "hidden": false,
+      "spells_bundle": false,
+      "subspells": [],
+      "subspell_parents": [],
+      "selectable": true
+    },
+    {
+      "name": "AcidArrow",
+      "guid": "f37e9c53e7ea033458b5eba667a67f84",
+      "level": 2,
+      "content_pack": "BaseGame",
+      "implemented": true,
+      "hidden": false,
+      "spells_bundle": false,
+      "subspells": [],
+      "subspell_parents": [],
+      "selectable": true
+    },
+    {
+      "name": "Aid",
+      "guid": "d2af062b671377f449bad1b3f920d331",
+      "level": 2,
+      "content_pack": "BaseGame",
+      "implemented": true,
+      "hidden": false,
+      "spells_bundle": false,
+      "subspells": [],
+      "subspell_parents": [],
+      "selectable": true
+    },
+    {
+      "name": "Barkskin",
+      "guid": "fcb74f4deaec07b40814328a9d5aa5f6",
+      "level": 2,
+      "content_pack": "BaseGame",
+      "implemented": true,
+      "hidden": false,
+      "spells_bundle": false,
+      "subspells": [],
+      "subspell_parents": [],
+      "selectable": true
+    },
+    {
+      "name": "Blindness",
+      "guid": "3470e52d7a8b472498ee397e2532db04",
+      "level": 2,
+      "content_pack": "BaseGame",
+      "implemented": true,
+      "hidden": false,
+      "spells_bundle": false,
+      "subspells": [],
+      "subspell_parents": [],
+      "selectable": true
+    },
+    {
+      "name": "Blur",
+      "guid": "277b11af157a3c84292024790e6173b3",
+      "level": 2,
+      "content_pack": "BaseGame",
+      "implemented": true,
+      "hidden": false,
+      "spells_bundle": false,
+      "subspells": [],
+      "subspell_parents": [],
+      "selectable": true
+    },
+    {
+      "name": "BrandingSmite",
+      "guid": "1da57f03be1764642968c141460fe859",
+      "level": 2,
+      "content_pack": "BaseGame",
+      "implemented": true,
+      "hidden": false,
+      "spells_bundle": false,
+      "subspells": [],
+      "subspell_parents": [],
+      "selectable": true
+    },
+    {
+      "name": "CalmEmotions",
+      "guid": "a879080b607fd75458e0eca2dea58e8a",
+      "level": 2,
+      "content_pack": "BaseGame",
+      "implemented": true,
+      "hidden": false,
+      "spells_bundle": true,
+      "subspells": [
+        "CalmEmotionsOnAlly",
+        "CalmEmotionsOnEnemy"
+      ],
+      "subspell_parents": [],
+      "selectable": true
+    },
+    {
+      "name": "CalmEmotionsOnAlly",
+      "guid": "c9f207be91400754d81771a737559ea2",
+      "level": 2,
+      "content_pack": "BaseGame",
+      "implemented": false,
+      "hidden": false,
+      "spells_bundle": false,
+      "subspells": [],
+      "subspell_parents": [
+        "CalmEmotions"
+      ],
+      "selectable": false,
+      "availability_note": "unimplemented, subspell"
+    },
+    {
+      "name": "CalmEmotionsOnEnemy",
+      "guid": "62de388719576ab4ea2aba2cada27a55",
+      "level": 2,
+      "content_pack": "BaseGame",
+      "implemented": false,
+      "hidden": false,
+      "spells_bundle": false,
+      "subspells": [],
+      "subspell_parents": [
+        "CalmEmotions"
+      ],
+      "selectable": false,
+      "availability_note": "unimplemented, subspell"
+    },
+    {
+      "name": "ConjureGoblinoids",
+      "guid": "f8af597cea616aa478d76ba8e57b78af",
+      "level": 2,
+      "content_pack": "BaseGame",
+      "implemented": true,
+      "hidden": false,
+      "spells_bundle": false,
+      "subspells": [],
+      "subspell_parents": [],
+      "selectable": true
+    },
+    {
+      "name": "Darkness",
+      "guid": "b8d5ac9f43f55be479da08cd37744584",
+      "level": 2,
+      "content_pack": "BaseGame",
+      "implemented": true,
+      "hidden": false,
+      "spells_bundle": false,
+      "subspells": [],
+      "subspell_parents": [],
+      "selectable": true
+    },
+    {
+      "name": "Darkvision",
+      "guid": "346361c8cc5708f4fb70d42c31fe4823",
+      "level": 2,
+      "content_pack": "BaseGame",
+      "implemented": true,
+      "hidden": false,
+      "spells_bundle": false,
+      "subspells": [],
+      "subspell_parents": [],
+      "selectable": true
+    },
+    {
+      "name": "EnhanceAbility",
+      "guid": "08840275ddebe7f40abaa4bc145ee9f8",
+      "level": 2,
+      "content_pack": "BaseGame",
+      "implemented": true,
+      "hidden": false,
+      "spells_bundle": true,
+      "subspells": [
+        "EnhanceAbilityBearsEndurance",
+        "EnhanceAbilityBullsStrength",
+        "EnhanceAbilityCatsGrace",
+        "EnhanceAbilityEaglesSplendor",
+        "EnhanceAbilityFoxsCunning",
+        "EnhanceAbilityOwlsWisdom"
+      ],
+      "subspell_parents": [],
+      "selectable": true
+    },
+    {
+      "name": "EnhanceAbilityBearsEndurance",
+      "guid": "c1f8c2c4c836c144cb1ecabb6cc77400",
+      "level": 2,
+      "content_pack": "BaseGame",
+      "implemented": false,
+      "hidden": false,
+      "spells_bundle": false,
+      "subspells": [],
+      "subspell_parents": [
+        "EnhanceAbility"
+      ],
+      "selectable": false,
+      "availability_note": "unimplemented, subspell"
+    },
+    {
+      "name": "EnhanceAbilityBullsStrength",
+      "guid": "9a65cc0a2d08f56469c98021e9f6739e",
+      "level": 2,
+      "content_pack": "BaseGame",
+      "implemented": false,
+      "hidden": false,
+      "spells_bundle": false,
+      "subspells": [],
+      "subspell_parents": [
+        "EnhanceAbility"
+      ],
+      "selectable": false,
+      "availability_note": "unimplemented, subspell"
+    },
+    {
+      "name": "EnhanceAbilityCatsGrace",
+      "guid": "fa84c7b083f9e1a4bbd42c9ca92122df",
+      "level": 2,
+      "content_pack": "BaseGame",
+      "implemented": false,
+      "hidden": false,
+      "spells_bundle": false,
+      "subspells": [],
+      "subspell_parents": [
+        "EnhanceAbility"
+      ],
+      "selectable": false,
+      "availability_note": "unimplemented, subspell"
+    },
+    {
+      "name": "EnhanceAbilityEaglesSplendor",
+      "guid": "2fb2223684032f74a9b0f970717ffc97",
+      "level": 2,
+      "content_pack": "BaseGame",
+      "implemented": false,
+      "hidden": false,
+      "spells_bundle": false,
+      "subspells": [],
+      "subspell_parents": [
+        "EnhanceAbility"
+      ],
+      "selectable": false,
+      "availability_note": "unimplemented, subspell"
+    },
+    {
+      "name": "EnhanceAbilityFoxsCunning",
+      "guid": "998141c982251174a8553253f66553cf",
+      "level": 2,
+      "content_pack": "BaseGame",
+      "implemented": false,
+      "hidden": false,
+      "spells_bundle": false,
+      "subspells": [],
+      "subspell_parents": [
+        "EnhanceAbility"
+      ],
+      "selectable": false,
+      "availability_note": "unimplemented, subspell"
+    },
+    {
+      "name": "EnhanceAbilityOwlsWisdom",
+      "guid": "2ee432693a5fd0344bad3ff57af2413b",
+      "level": 2,
+      "content_pack": "BaseGame",
+      "implemented": false,
+      "hidden": false,
+      "spells_bundle": false,
+      "subspells": [],
+      "subspell_parents": [
+        "EnhanceAbility"
+      ],
+      "selectable": false,
+      "availability_note": "unimplemented, subspell"
+    },
+    {
+      "name": "FindTraps",
+      "guid": "784a59eab3d513b42aeab8547027e5f5",
+      "level": 2,
+      "content_pack": "BaseGame",
+      "implemented": true,
+      "hidden": false,
+      "spells_bundle": false,
+      "subspells": [],
+      "subspell_parents": [],
+      "selectable": true
+    },
+    {
+      "name": "FlameBlade",
+      "guid": "0547a31a7b87dbb438758ae4cf914af7",
+      "level": 2,
+      "content_pack": "BaseGame",
+      "implemented": true,
+      "hidden": false,
+      "spells_bundle": false,
+      "subspells": [],
+      "subspell_parents": [],
+      "selectable": true
+    },
+    {
+      "name": "FlamingSphere",
+      "guid": "3b54dc222148dc8499eb981f7383c71f",
+      "level": 2,
+      "content_pack": "BaseGame",
+      "implemented": true,
+      "hidden": false,
+      "spells_bundle": false,
+      "subspells": [],
+      "subspell_parents": [],
+      "selectable": true
+    },
+    {
+      "name": "HeatMetal",
+      "guid": "79c46ad5f66e0a34e8ec9ed3f08933fa",
+      "level": 2,
+      "content_pack": "BaseGame",
+      "implemented": true,
+      "hidden": false,
+      "spells_bundle": false,
+      "subspells": [],
+      "subspell_parents": [],
+      "selectable": true
+    },
+    {
+      "name": "HoldPerson",
+      "guid": "cbc582b44f08e7f4b8ea69077471bc64",
+      "level": 2,
+      "content_pack": "BaseGame",
+      "implemented": true,
+      "hidden": false,
+      "spells_bundle": false,
+      "subspells": [],
+      "subspell_parents": [],
+      "selectable": true
+    },
+    {
+      "name": "Invisibility",
+      "guid": "191eaa38bdc35ea429f843cc00e7e559",
+      "level": 2,
+      "content_pack": "BaseGame",
+      "implemented": true,
+      "hidden": false,
+      "spells_bundle": false,
+      "subspells": [],
+      "subspell_parents": [],
+      "selectable": true
+    },
+    {
+      "name": "Knock",
+      "guid": "7b59b8af31053a843a006d0e375dbd89",
+      "level": 2,
+      "content_pack": "BaseGame",
+      "implemented": true,
+      "hidden": false,
+      "spells_bundle": false,
+      "subspells": [],
+      "subspell_parents": [],
+      "selectable": true
+    },
+    {
+      "name": "LesserRestoration",
+      "guid": "5da149e59ebb042419041382af919aea",
+      "level": 2,
+      "content_pack": "BaseGame",
+      "implemented": true,
+      "hidden": false,
+      "spells_bundle": false,
+      "subspells": [],
+      "subspell_parents": [],
+      "selectable": true
+    },
+    {
+      "name": "Levitate",
+      "guid": "ad416e5b882b3974c929eb75863f0e84",
+      "level": 2,
+      "content_pack": "BaseGame",
+      "implemented": true,
+      "hidden": false,
+      "spells_bundle": false,
+      "subspells": [],
+      "subspell_parents": [],
+      "selectable": true
+    },
+    {
+      "name": "LevitateBoots",
+      "guid": "4f1152330fc8ab441bbaccf535f105a2",
+      "level": 2,
+      "content_pack": "BaseGame",
+      "implemented": true,
+      "hidden": false,
+      "spells_bundle": false,
+      "subspells": [],
+      "subspell_parents": [],
+      "selectable": true
+    },
+    {
+      "name": "MagicWeapon",
+      "guid": "c9c2c6779e83836468fb6f4ab562897f",
+      "level": 2,
+      "content_pack": "BaseGame",
+      "implemented": true,
+      "hidden": false,
+      "spells_bundle": false,
+      "subspells": [],
+      "subspell_parents": [],
+      "selectable": true
+    },
+    {
+      "name": "MirrorImage",
+      "guid": "5c2d6ee9e5e53e742974baf0e543224c",
+      "level": 2,
+      "content_pack": "BaseGame",
+      "implemented": false,
+      "hidden": false,
+      "spells_bundle": false,
+      "subspells": [],
+      "subspell_parents": [],
+      "selectable": false,
+      "availability_note": "unimplemented"
+    },
+    {
+      "name": "MistyStep",
+      "guid": "f4619f117544fe148aae6952202da5e3",
+      "level": 2,
+      "content_pack": "BaseGame",
+      "implemented": true,
+      "hidden": false,
+      "spells_bundle": false,
+      "subspells": [],
+      "subspell_parents": [],
+      "selectable": true
+    },
+    {
+      "name": "MoonBeam",
+      "guid": "2888ca7e95be24447b669a33ccf80e9b",
+      "level": 2,
+      "content_pack": "BaseGame",
+      "implemented": true,
+      "hidden": false,
+      "spells_bundle": false,
+      "subspells": [],
+      "subspell_parents": [],
+      "selectable": true
+    },
+    {
+      "name": "PassWithoutTrace",
+      "guid": "f6e7156667938ea48ba53c669cc59019",
+      "level": 2,
+      "content_pack": "BaseGame",
+      "implemented": true,
+      "hidden": false,
+      "spells_bundle": false,
+      "subspells": [],
+      "subspell_parents": [],
+      "selectable": true
+    },
+    {
+      "name": "PrayerOfHealing",
+      "guid": "f560b05d2587f5e4894220356a589968",
+      "level": 2,
+      "content_pack": "BaseGame",
+      "implemented": true,
+      "hidden": false,
+      "spells_bundle": false,
+      "subspells": [],
+      "subspell_parents": [],
+      "selectable": true
+    },
+    {
+      "name": "ProtectionFromPoison",
+      "guid": "a7ceb55598ebbfd4cb4dfded0a7450f9",
+      "level": 2,
+      "content_pack": "BaseGame",
+      "implemented": true,
+      "hidden": false,
+      "spells_bundle": false,
+      "subspells": [],
+      "subspell_parents": [],
+      "selectable": true
+    },
+    {
+      "name": "RayOfEnfeeblement",
+      "guid": "b617f68e7f041b74bb018ce5bf9a1c5c",
+      "level": 2,
+      "content_pack": "BaseGame",
+      "implemented": true,
+      "hidden": false,
+      "spells_bundle": false,
+      "subspells": [],
+      "subspell_parents": [],
+      "selectable": true
+    },
+    {
+      "name": "ScorchingRay",
+      "guid": "2196d4d1af65ab8469bcb2b382014a58",
+      "level": 2,
+      "content_pack": "BaseGame",
+      "implemented": true,
+      "hidden": false,
+      "spells_bundle": false,
+      "subspells": [],
+      "subspell_parents": [],
+      "selectable": true
+    },
+    {
+      "name": "SeeInvisibility",
+      "guid": "10c15ca8321632e42825254149dfb885",
+      "level": 2,
+      "content_pack": "BaseGame",
+      "implemented": true,
+      "hidden": false,
+      "spells_bundle": false,
+      "subspells": [],
+      "subspell_parents": [],
+      "selectable": true
+    },
+    {
+      "name": "Shatter",
+      "guid": "acb96b651384a47428da7c0c32ab359e",
+      "level": 2,
+      "content_pack": "BaseGame",
+      "implemented": true,
+      "hidden": false,
+      "spells_bundle": false,
+      "subspells": [],
+      "subspell_parents": [],
+      "selectable": true
+    },
+    {
+      "name": "Silence",
+      "guid": "2bdf5914091beca4ab1da6383af0feac",
+      "level": 2,
+      "content_pack": "BaseGame",
+      "implemented": true,
+      "hidden": false,
+      "spells_bundle": false,
+      "subspells": [],
+      "subspell_parents": [],
+      "selectable": true
+    },
+    {
+      "name": "SpiderClimb",
+      "guid": "1ba4092482a450c4da60e17cbe4577df",
+      "level": 2,
+      "content_pack": "BaseGame",
+      "implemented": true,
+      "hidden": false,
+      "spells_bundle": false,
+      "subspells": [],
+      "subspell_parents": [],
+      "selectable": true
+    },
+    {
+      "name": "SpikeGrowth",
+      "guid": "489c8aa040535444da10a267213ee7dc",
+      "level": 2,
+      "content_pack": "BaseGame",
+      "implemented": true,
+      "hidden": false,
+      "spells_bundle": false,
+      "subspells": [],
+      "subspell_parents": [],
+      "selectable": true
+    },
+    {
+      "name": "SpiritualWeapon",
+      "guid": "2a304c1b2bfa7be4c9cf7c7e08268fd7",
+      "level": 2,
+      "content_pack": "BaseGame",
+      "implemented": true,
+      "hidden": false,
+      "spells_bundle": false,
+      "subspells": [],
+      "subspell_parents": [],
+      "selectable": true
+    },
+    {
+      "name": "WardingBond",
+      "guid": "4b7efdb2a1f643c419bcc1d1747a85bb",
+      "level": 2,
+      "content_pack": "BaseGame",
+      "implemented": true,
+      "hidden": false,
+      "spells_bundle": false,
+      "subspells": [],
+      "subspell_parents": [],
+      "selectable": true
+    },
+    {
+      "name": "AnimateDead",
+      "guid": "8980137f1d2f2a348ad894a92259707d",
+      "level": 3,
+      "content_pack": "BaseGame",
+      "implemented": false,
+      "hidden": false,
+      "spells_bundle": false,
+      "subspells": [],
+      "subspell_parents": [],
+      "selectable": false,
+      "availability_note": "unimplemented"
+    },
+    {
+      "name": "BeaconOfHope",
+      "guid": "5252b1be2462c8140ada004d265e277b",
+      "level": 3,
+      "content_pack": "BaseGame",
+      "implemented": true,
+      "hidden": false,
+      "spells_bundle": false,
+      "subspells": [],
+      "subspell_parents": [],
+      "selectable": true
+    },
+    {
+      "name": "BestowCurse",
+      "guid": "c7af146d2e243eb42910adbddec1d7d3",
+      "level": 3,
+      "content_pack": "BaseGame",
+      "implemented": true,
+      "hidden": false,
+      "spells_bundle": true,
+      "subspells": [
+        "BestowCurseOnAttackRoll",
+        "BestowCurseOnActionTurn",
+        "BestowCurseOnDamageAddNecrotic",
+        "BestowCurseAbilityStrength",
+        "BestowCurseAbilityDexterity",
+        "BestowCurseAbilityConstitution",
+        "BestowCurseAbilityIntelligence",
+        "BestowCurseAbilityWisdom",
+        "BestowCurseAbilityCharisma"
+      ],
+      "subspell_parents": [],
+      "selectable": true
+    },
+    {
+      "name": "BestowCurseAbilityCharisma",
+      "guid": "6c6f1ded10287504f86fdb148e4e511a",
+      "level": 3,
+      "content_pack": "BaseGame",
+      "implemented": false,
+      "hidden": false,
+      "spells_bundle": false,
+      "subspells": [],
+      "subspell_parents": [
+        "BestowCurse"
+      ],
+      "selectable": false,
+      "availability_note": "unimplemented, subspell"
+    },
+    {
+      "name": "BestowCurseAbilityConstitution",
+      "guid": "99ce31115d140b8469963f4002935f31",
+      "level": 3,
+      "content_pack": "BaseGame",
+      "implemented": false,
+      "hidden": false,
+      "spells_bundle": false,
+      "subspells": [],
+      "subspell_parents": [
+        "BestowCurse"
+      ],
+      "selectable": false,
+      "availability_note": "unimplemented, subspell"
+    },
+    {
+      "name": "BestowCurseAbilityDexterity",
+      "guid": "902f72b4983547544995efa0e6807b35",
+      "level": 3,
+      "content_pack": "BaseGame",
+      "implemented": false,
+      "hidden": false,
+      "spells_bundle": false,
+      "subspells": [],
+      "subspell_parents": [
+        "BestowCurse"
+      ],
+      "selectable": false,
+      "availability_note": "unimplemented, subspell"
+    },
+    {
+      "name": "BestowCurseAbilityIntelligence",
+      "guid": "de7bc5160f0eea74ebe746c0bbe0acf7",
+      "level": 3,
+      "content_pack": "BaseGame",
+      "implemented": false,
+      "hidden": false,
+      "spells_bundle": false,
+      "subspells": [],
+      "subspell_parents": [
+        "BestowCurse"
+      ],
+      "selectable": false,
+      "availability_note": "unimplemented, subspell"
+    },
+    {
+      "name": "BestowCurseAbilityStrength",
+      "guid": "736bfff6c69eac849851fa33129c6175",
+      "level": 3,
+      "content_pack": "BaseGame",
+      "implemented": false,
+      "hidden": false,
+      "spells_bundle": false,
+      "subspells": [],
+      "subspell_parents": [
+        "BestowCurse"
+      ],
+      "selectable": false,
+      "availability_note": "unimplemented, subspell"
+    },
+    {
+      "name": "BestowCurseAbilityWisdom",
+      "guid": "fdcb303f681a0094c9570b2dd09d6256",
+      "level": 3,
+      "content_pack": "BaseGame",
+      "implemented": false,
+      "hidden": false,
+      "spells_bundle": false,
+      "subspells": [],
+      "subspell_parents": [
+        "BestowCurse"
+      ],
+      "selectable": false,
+      "availability_note": "unimplemented, subspell"
+    },
+    {
+      "name": "BestowCurseOnActionTurn",
+      "guid": "f458623d6528f7849870d8c43d3f9030",
+      "level": 3,
+      "content_pack": "BaseGame",
+      "implemented": false,
+      "hidden": false,
+      "spells_bundle": false,
+      "subspells": [],
+      "subspell_parents": [
+        "BestowCurse"
+      ],
+      "selectable": false,
+      "availability_note": "unimplemented, subspell"
+    },
+    {
+      "name": "BestowCurseOnAttackRoll",
+      "guid": "39d2676834705034b8b3fa2d9f29f293",
+      "level": 3,
+      "content_pack": "BaseGame",
+      "implemented": false,
+      "hidden": false,
+      "spells_bundle": false,
+      "subspells": [],
+      "subspell_parents": [
+        "BestowCurse"
+      ],
+      "selectable": false,
+      "availability_note": "unimplemented, subspell"
+    },
+    {
+      "name": "BestowCurseOnDamageAddNecrotic",
+      "guid": "96716d2998ea6c3488ff852bcd76fa6f",
+      "level": 3,
+      "content_pack": "BaseGame",
+      "implemented": false,
+      "hidden": false,
+      "spells_bundle": false,
+      "subspells": [],
+      "subspell_parents": [
+        "BestowCurse"
+      ],
+      "selectable": false,
+      "availability_note": "unimplemented, subspell"
+    },
+    {
+      "name": "CallLightning",
+      "guid": "bbb46df8e1040014ea6bdaf36cc1e82b",
+      "level": 3,
+      "content_pack": "BaseGame",
+      "implemented": true,
+      "hidden": false,
+      "spells_bundle": false,
+      "subspells": [],
+      "subspell_parents": [],
+      "selectable": true
+    },
+    {
+      "name": "ConjureAnimals",
+      "guid": "f0e0d1125df2d554eb10d3dde3a2050d",
+      "level": 3,
+      "content_pack": "BaseGame",
+      "implemented": true,
+      "hidden": false,
+      "spells_bundle": true,
+      "subspells": [
+        "ConjureAnimalsOneBeast",
+        "ConjureAnimalsTwoBeasts",
+        "ConjureAnimalsFourBeasts"
+      ],
+      "subspell_parents": [],
+      "selectable": true
+    },
+    {
+      "name": "ConjureAnimalsFourBeasts",
+      "guid": "d9d225a904e37f442aa166ac71bc41d3",
+      "level": 3,
+      "content_pack": "BaseGame",
+      "implemented": false,
+      "hidden": false,
+      "spells_bundle": false,
+      "subspells": [],
+      "subspell_parents": [
+        "ConjureAnimals"
+      ],
+      "selectable": false,
+      "availability_note": "unimplemented, subspell"
+    },
+    {
+      "name": "ConjureAnimalsOneBeast",
+      "guid": "39384514f561754498fb936f07ad85c3",
+      "level": 3,
+      "content_pack": "BaseGame",
+      "implemented": false,
+      "hidden": false,
+      "spells_bundle": false,
+      "subspells": [],
+      "subspell_parents": [
+        "ConjureAnimals"
+      ],
+      "selectable": false,
+      "availability_note": "unimplemented, subspell"
+    },
+    {
+      "name": "ConjureAnimalsTwoBeasts",
+      "guid": "afb3edb4c026fb4428ade3393bb73c2f",
+      "level": 3,
+      "content_pack": "BaseGame",
+      "implemented": false,
+      "hidden": false,
+      "spells_bundle": false,
+      "subspells": [],
+      "subspell_parents": [
+        "ConjureAnimals"
+      ],
+      "selectable": false,
+      "availability_note": "unimplemented, subspell"
+    },
+    {
+      "name": "Counterspell",
+      "guid": "699759f98dacad84fb2d7323e0788179",
+      "level": 3,
+      "content_pack": "BaseGame",
+      "implemented": true,
+      "hidden": false,
+      "spells_bundle": false,
+      "subspells": [],
+      "subspell_parents": [],
+      "selectable": true
+    },
+    {
+      "name": "CreateFood",
+      "guid": "ec735d1c4c89e0a4eb77dd6422948d3b",
+      "level": 3,
+      "content_pack": "BaseGame",
+      "implemented": true,
+      "hidden": false,
+      "spells_bundle": false,
+      "subspells": [],
+      "subspell_parents": [],
+      "selectable": true
+    },
+    {
+      "name": "Daylight",
+      "guid": "73762817061cfec47b824d2f3a9fc3f6",
+      "level": 3,
+      "content_pack": "BaseGame",
+      "implemented": true,
+      "hidden": false,
+      "spells_bundle": false,
+      "subspells": [],
+      "subspell_parents": [],
+      "selectable": true
+    },
+    {
+      "name": "DispelMagic",
+      "guid": "296e789b353c0324b804bee2c16a419a",
+      "level": 3,
+      "content_pack": "BaseGame",
+      "implemented": true,
+      "hidden": false,
+      "spells_bundle": false,
+      "subspells": [],
+      "subspell_parents": [],
+      "selectable": true
+    },
+    {
+      "name": "Fear",
+      "guid": "cff391ef9dd8106448ed464270dcc9c4",
+      "level": 3,
+      "content_pack": "BaseGame",
+      "implemented": true,
+      "hidden": false,
+      "spells_bundle": false,
+      "subspells": [],
+      "subspell_parents": [],
+      "selectable": true
+    },
+    {
+      "name": "Fireball",
+      "guid": "3f88bf59a445ce64aa23dfb935750535",
+      "level": 3,
+      "content_pack": "BaseGame",
+      "implemented": true,
+      "hidden": false,
+      "spells_bundle": false,
+      "subspells": [],
+      "subspell_parents": [],
+      "selectable": true
+    },
+    {
+      "name": "Fly",
+      "guid": "6c13f5461f5047645a8c165cc0f43f83",
+      "level": 3,
+      "content_pack": "BaseGame",
+      "implemented": true,
+      "hidden": false,
+      "spells_bundle": false,
+      "subspells": [],
+      "subspell_parents": [],
+      "selectable": true
+    },
+    {
+      "name": "Haste",
+      "guid": "134efafc59c7c58438b711271fb2c785",
+      "level": 3,
+      "content_pack": "BaseGame",
+      "implemented": true,
+      "hidden": false,
+      "spells_bundle": false,
+      "subspells": [],
+      "subspell_parents": [],
+      "selectable": true
+    },
+    {
+      "name": "HypnoticPattern",
+      "guid": "363c0134112bc864b871f0fef729be6b",
+      "level": 3,
+      "content_pack": "BaseGame",
+      "implemented": true,
+      "hidden": false,
+      "spells_bundle": false,
+      "subspells": [],
+      "subspell_parents": [],
+      "selectable": true
+    },
+    {
+      "name": "LightningBolt",
+      "guid": "f6e4a759d9257fe429523d7f3e8d9eb3",
+      "level": 3,
+      "content_pack": "BaseGame",
+      "implemented": true,
+      "hidden": false,
+      "spells_bundle": false,
+      "subspells": [],
+      "subspell_parents": [],
+      "selectable": true
+    },
+    {
+      "name": "MassHealingWord",
+      "guid": "1b13f79192a474947a2c0138ded903b3",
+      "level": 3,
+      "content_pack": "BaseGame",
+      "implemented": true,
+      "hidden": false,
+      "spells_bundle": false,
+      "subspells": [],
+      "subspell_parents": [],
+      "selectable": true
+    },
+    {
+      "name": "ProtectionFromEnergy",
+      "guid": "8416ac74aea478f498e2d50380376e90",
+      "level": 3,
+      "content_pack": "BaseGame",
+      "implemented": true,
+      "hidden": false,
+      "spells_bundle": true,
+      "subspells": [
+        "ProtectionFromEnergyAcid",
+        "ProtectionFromEnergyCold",
+        "ProtectionFromEnergyFire",
+        "ProtectionFromEnergyLightning",
+        "ProtectionFromEnergyThunder"
+      ],
+      "subspell_parents": [],
+      "selectable": true
+    },
+    {
+      "name": "ProtectionFromEnergyAcid",
+      "guid": "994a9de1196700e4283feabf5489d834",
+      "level": 3,
+      "content_pack": "BaseGame",
+      "implemented": true,
+      "hidden": false,
+      "spells_bundle": false,
+      "subspells": [],
+      "subspell_parents": [
+        "ProtectionFromEnergy"
+      ],
+      "selectable": false,
+      "availability_note": "subspell"
+    },
+    {
+      "name": "ProtectionFromEnergyCold",
+      "guid": "75ad363562b58ab4ab8ac7b74452e496",
+      "level": 3,
+      "content_pack": "BaseGame",
+      "implemented": true,
+      "hidden": false,
+      "spells_bundle": false,
+      "subspells": [],
+      "subspell_parents": [
+        "ProtectionFromEnergy"
+      ],
+      "selectable": false,
+      "availability_note": "subspell"
+    },
+    {
+      "name": "ProtectionFromEnergyFire",
+      "guid": "b27c8039c037a5344882f2ce0ad8a809",
+      "level": 3,
+      "content_pack": "BaseGame",
+      "implemented": true,
+      "hidden": false,
+      "spells_bundle": false,
+      "subspells": [],
+      "subspell_parents": [
+        "ProtectionFromEnergy"
+      ],
+      "selectable": false,
+      "availability_note": "subspell"
+    },
+    {
+      "name": "ProtectionFromEnergyLightning",
+      "guid": "e83d092289cddc14fa0ca208bc18bc0a",
+      "level": 3,
+      "content_pack": "BaseGame",
+      "implemented": true,
+      "hidden": false,
+      "spells_bundle": false,
+      "subspells": [],
+      "subspell_parents": [
+        "ProtectionFromEnergy"
+      ],
+      "selectable": false,
+      "availability_note": "subspell"
+    },
+    {
+      "name": "ProtectionFromEnergyThunder",
+      "guid": "b84692fdc256b2e4697e77af7c6d11e7",
+      "level": 3,
+      "content_pack": "BaseGame",
+      "implemented": true,
+      "hidden": false,
+      "spells_bundle": false,
+      "subspells": [],
+      "subspell_parents": [
+        "ProtectionFromEnergy"
+      ],
+      "selectable": false,
+      "availability_note": "subspell"
+    },
+    {
+      "name": "RemoveCurse",
+      "guid": "ecabaf5104767c04b9a6549866fccfa0",
+      "level": 3,
+      "content_pack": "BaseGame",
+      "implemented": true,
+      "hidden": false,
+      "spells_bundle": false,
+      "subspells": [],
+      "subspell_parents": [],
+      "selectable": true
+    },
+    {
+      "name": "Revivify",
+      "guid": "16e7fb95186cf9b41806d15fbacd81af",
+      "level": 3,
+      "content_pack": "BaseGame",
+      "implemented": true,
+      "hidden": false,
+      "spells_bundle": false,
+      "subspells": [],
+      "subspell_parents": [],
+      "selectable": true
+    },
+    {
+      "name": "SleetStorm",
+      "guid": "180d1c76c4d7ace4bae4ab9ad6b21b82",
+      "level": 3,
+      "content_pack": "BaseGame",
+      "implemented": true,
+      "hidden": false,
+      "spells_bundle": false,
+      "subspells": [],
+      "subspell_parents": [],
+      "selectable": true
+    },
+    {
+      "name": "Slow",
+      "guid": "ee93dd5046aabe14e90ba99da310fbb4",
+      "level": 3,
+      "content_pack": "BaseGame",
+      "implemented": true,
+      "hidden": false,
+      "spells_bundle": false,
+      "subspells": [],
+      "subspell_parents": [],
+      "selectable": true
+    },
+    {
+      "name": "SpiritGuardians",
+      "guid": "e44bc16c38bca35458599d87cf6def2d",
+      "level": 3,
+      "content_pack": "BaseGame",
+      "implemented": true,
+      "hidden": false,
+      "spells_bundle": false,
+      "subspells": [],
+      "subspell_parents": [],
+      "selectable": true
+    },
+    {
+      "name": "StinkingCloud",
+      "guid": "b62f452e6a757124da5eef6ca9fd46e9",
+      "level": 3,
+      "content_pack": "BaseGame",
+      "implemented": true,
+      "hidden": false,
+      "spells_bundle": false,
+      "subspells": [],
+      "subspell_parents": [],
+      "selectable": true
+    },
+    {
+      "name": "Tongues",
+      "guid": "fa71b90885b308f4b8998d433c9e41e8",
+      "level": 3,
+      "content_pack": "BaseGame",
+      "implemented": true,
+      "hidden": false,
+      "spells_bundle": false,
+      "subspells": [],
+      "subspell_parents": [],
+      "selectable": true
+    },
+    {
+      "name": "VampiricTouch",
+      "guid": "149a2d0a835fda54b99a710e0dabfd53",
+      "level": 3,
+      "content_pack": "BaseGame",
+      "implemented": true,
+      "hidden": false,
+      "spells_bundle": false,
+      "subspells": [],
+      "subspell_parents": [],
+      "selectable": true
+    },
+    {
+      "name": "WaterBreathing",
+      "guid": "46ddd0ca4128ae847bf6a1ff90a26109",
+      "level": 3,
+      "content_pack": "BaseGame",
+      "implemented": false,
+      "hidden": false,
+      "spells_bundle": false,
+      "subspells": [],
+      "subspell_parents": [],
+      "selectable": false,
+      "availability_note": "unimplemented"
+    },
+    {
+      "name": "WaterWalk",
+      "guid": "06ca2247abf82e544aa674f7e4798fd2",
+      "level": 3,
+      "content_pack": "BaseGame",
+      "implemented": false,
+      "hidden": false,
+      "spells_bundle": false,
+      "subspells": [],
+      "subspell_parents": [],
+      "selectable": false,
+      "availability_note": "unimplemented"
+    },
+    {
+      "name": "WindWall",
+      "guid": "c76d03525ff3cff4b81e13884aa155f9",
+      "level": 3,
+      "content_pack": "BaseGame",
+      "implemented": true,
+      "hidden": false,
+      "spells_bundle": false,
+      "subspells": [],
+      "subspell_parents": [],
+      "selectable": true
+    },
+    {
+      "name": "Banishment",
+      "guid": "5f6a4b43068dbdc448632b9d43022eb8",
+      "level": 4,
+      "content_pack": "BaseGame",
+      "implemented": true,
+      "hidden": false,
+      "spells_bundle": false,
+      "subspells": [],
+      "subspell_parents": [],
+      "selectable": true
+    },
+    {
+      "name": "BlackTentacles",
+      "guid": "3ed042e75b44763479efbc4b9680dd3a",
+      "level": 4,
+      "content_pack": "BaseGame",
+      "implemented": true,
+      "hidden": false,
+      "spells_bundle": false,
+      "subspells": [],
+      "subspell_parents": [],
+      "selectable": true
+    },
+    {
+      "name": "Blight",
+      "guid": "bd131ed580e31734abb8189ab7e17a10",
+      "level": 4,
+      "content_pack": "BaseGame",
+      "implemented": true,
+      "hidden": false,
+      "spells_bundle": false,
+      "subspells": [],
+      "subspell_parents": [],
+      "selectable": true
+    },
+    {
+      "name": "Confusion",
+      "guid": "206eb2e0497fe014595e99aa7d4fae5e",
+      "level": 4,
+      "content_pack": "BaseGame",
+      "implemented": true,
+      "hidden": false,
+      "spells_bundle": false,
+      "subspells": [],
+      "subspell_parents": [],
+      "selectable": true
+    },
+    {
+      "name": "ConjureMinorElementals",
+      "guid": "d90fff57665a51c4faf587eb54f3e001",
+      "level": 4,
+      "content_pack": "BaseGame",
+      "implemented": true,
+      "hidden": false,
+      "spells_bundle": true,
+      "subspells": [
+        "ConjureMinorElementalsOne",
+        "ConjureMinorElementalsOne_b",
+        "ConjureMinorElementalsTwo"
+      ],
+      "subspell_parents": [],
+      "selectable": true
+    },
+    {
+      "name": "ConjureMinorElementalsFour",
+      "guid": "9b3aabfea2da69741ae727ad9deb7571",
+      "level": 4,
+      "content_pack": "BaseGame",
+      "implemented": true,
+      "hidden": false,
+      "spells_bundle": false,
+      "subspells": [],
+      "subspell_parents": [],
+      "selectable": true
+    },
+    {
+      "name": "ConjureMinorElementalsOne",
+      "guid": "1a9c0593f75544a4dbc0744b9ff42ea3",
+      "level": 4,
+      "content_pack": "BaseGame",
+      "implemented": true,
+      "hidden": false,
+      "spells_bundle": false,
+      "subspells": [],
+      "subspell_parents": [
+        "ConjureMinorElementals"
+      ],
+      "selectable": false,
+      "availability_note": "subspell"
+    },
+    {
+      "name": "ConjureMinorElementalsOne_b",
+      "guid": "5aedc8a0f2211e64cb75743104f855c7",
+      "level": 4,
+      "content_pack": "BaseGame",
+      "implemented": true,
+      "hidden": false,
+      "spells_bundle": false,
+      "subspells": [],
+      "subspell_parents": [
+        "ConjureMinorElementals"
+      ],
+      "selectable": false,
+      "availability_note": "subspell"
+    },
+    {
+      "name": "ConjureMinorElementalsTwo",
+      "guid": "8854a8865eb35654b99f4800ea65ee01",
+      "level": 4,
+      "content_pack": "BaseGame",
+      "implemented": true,
+      "hidden": false,
+      "spells_bundle": false,
+      "subspells": [],
+      "subspell_parents": [
+        "ConjureMinorElementals"
+      ],
+      "selectable": false,
+      "availability_note": "subspell"
+    },
+    {
+      "name": "DeathWard",
+      "guid": "5791cc9bac327d444bd26ece3c2e150e",
+      "level": 4,
+      "content_pack": "BaseGame",
+      "implemented": true,
+      "hidden": false,
+      "spells_bundle": false,
+      "subspells": [],
+      "subspell_parents": [],
+      "selectable": true
+    },
+    {
+      "name": "DimensionDoor",
+      "guid": "c85120485a4cc914eb81b7b75e9e7bbc",
+      "level": 4,
+      "content_pack": "BaseGame",
+      "implemented": true,
+      "hidden": false,
+      "spells_bundle": false,
+      "subspells": [],
+      "subspell_parents": [],
+      "selectable": true
+    },
+    {
+      "name": "DominateBeast",
+      "guid": "c3d07b9ef913f2d4ab8682c01ce7a3e1",
+      "level": 4,
+      "content_pack": "BaseGame",
+      "implemented": true,
+      "hidden": false,
+      "spells_bundle": false,
+      "subspells": [],
+      "subspell_parents": [],
+      "selectable": true
+    },
+    {
+      "name": "DreadfulOmen",
+      "guid": "a06863ee662908a47a95ca334aa24b99",
+      "level": 4,
+      "content_pack": "BaseGame",
+      "implemented": true,
+      "hidden": false,
+      "spells_bundle": false,
+      "subspells": [],
+      "subspell_parents": [],
+      "selectable": true
+    },
+    {
+      "name": "FireShield",
+      "guid": "bd4acac8d77f8e6459eaf8d5eebae6f3",
+      "level": 4,
+      "content_pack": "BaseGame",
+      "implemented": true,
+      "hidden": false,
+      "spells_bundle": true,
+      "subspells": [
+        "FireShieldCold",
+        "FireShieldWarm"
+      ],
+      "subspell_parents": [],
+      "selectable": true
+    },
+    {
+      "name": "FireShieldCold",
+      "guid": "806fcfbdce4846e46b74920a4e07e0c7",
+      "level": 4,
+      "content_pack": "BaseGame",
+      "implemented": true,
+      "hidden": false,
+      "spells_bundle": false,
+      "subspells": [],
+      "subspell_parents": [
+        "FireShield"
+      ],
+      "selectable": false,
+      "availability_note": "subspell"
+    },
+    {
+      "name": "FireShieldWarm",
+      "guid": "1f5bceed5b876f14eb2be0f6642db628",
+      "level": 4,
+      "content_pack": "BaseGame",
+      "implemented": true,
+      "hidden": false,
+      "spells_bundle": false,
+      "subspells": [],
+      "subspell_parents": [
+        "FireShield"
+      ],
+      "selectable": false,
+      "availability_note": "subspell"
+    },
+    {
+      "name": "FreedomOfMovement",
+      "guid": "7c93b80e19d0f3e47843e96bd06d026c",
+      "level": 4,
+      "content_pack": "BaseGame",
+      "implemented": true,
+      "hidden": false,
+      "spells_bundle": false,
+      "subspells": [],
+      "subspell_parents": [],
+      "selectable": true
+    },
+    {
+      "name": "GiantInsect",
+      "guid": "752353d60e1c84c4cb0955798995a954",
+      "level": 4,
+      "content_pack": "BaseGame",
+      "implemented": true,
+      "hidden": false,
+      "spells_bundle": false,
+      "subspells": [],
+      "subspell_parents": [],
+      "selectable": true
+    },
+    {
+      "name": "GreaterInvisibility",
+      "guid": "463d00efd5590394ab707875f866dfe7",
+      "level": 4,
+      "content_pack": "BaseGame",
+      "implemented": true,
+      "hidden": false,
+      "spells_bundle": false,
+      "subspells": [],
+      "subspell_parents": [],
+      "selectable": true
+    },
+    {
+      "name": "GuardianOfFaith",
+      "guid": "9a2e9a322fd95a94197cfb894349d665",
+      "level": 4,
+      "content_pack": "BaseGame",
+      "implemented": true,
+      "hidden": false,
+      "spells_bundle": false,
+      "subspells": [],
+      "subspell_parents": [],
+      "selectable": true
+    },
+    {
+      "name": "IceStorm",
+      "guid": "433fb934e19f1b5409b89bfa7fed3e3d",
+      "level": 4,
+      "content_pack": "BaseGame",
+      "implemented": true,
+      "hidden": false,
+      "spells_bundle": false,
+      "subspells": [],
+      "subspell_parents": [],
+      "selectable": true
+    },
+    {
+      "name": "IdentifyCreatures",
+      "guid": "8cf2f383cc3d0704e860b4fd6fc7659f",
+      "level": 4,
+      "content_pack": "BaseGame",
+      "implemented": true,
+      "hidden": false,
+      "spells_bundle": false,
+      "subspells": [],
+      "subspell_parents": [],
+      "selectable": true
+    },
+    {
+      "name": "PhantasmalKiller",
+      "guid": "d132436fd5250d34f973848ca4ac985f",
+      "level": 4,
+      "content_pack": "BaseGame",
+      "implemented": true,
+      "hidden": false,
+      "spells_bundle": false,
+      "subspells": [],
+      "subspell_parents": [],
+      "selectable": true
+    },
+    {
+      "name": "Stoneskin",
+      "guid": "9040c4fcd7301184f8772720f716a837",
+      "level": 4,
+      "content_pack": "BaseGame",
+      "implemented": true,
+      "hidden": false,
+      "spells_bundle": false,
+      "subspells": [],
+      "subspell_parents": [],
+      "selectable": true
+    },
+    {
+      "name": "WallOfFire",
+      "guid": "c44e8ec6d1e888e47bbd40981b7a605d",
+      "level": 4,
+      "content_pack": "BaseGame",
+      "implemented": true,
+      "hidden": false,
+      "spells_bundle": true,
+      "subspells": [
+        "WallOfFireLine",
+        "WallOfFireRing_Outer",
+        "WallOfFireRing_Inner"
+      ],
+      "subspell_parents": [],
+      "selectable": true
+    },
+    {
+      "name": "WallOfFireLine",
+      "guid": "7f4dfaa0b473feb40b95cc20093bab72",
+      "level": 4,
+      "content_pack": "BaseGame",
+      "implemented": true,
+      "hidden": false,
+      "spells_bundle": false,
+      "subspells": [],
+      "subspell_parents": [
+        "WallOfFire"
+      ],
+      "selectable": false,
+      "availability_note": "subspell"
+    },
+    {
+      "name": "WallOfFireRing_Inner",
+      "guid": "f83f2173ebdb7a147b1be64fca31b96d",
+      "level": 4,
+      "content_pack": "BaseGame",
+      "implemented": true,
+      "hidden": false,
+      "spells_bundle": false,
+      "subspells": [],
+      "subspell_parents": [
+        "WallOfFire"
+      ],
+      "selectable": false,
+      "availability_note": "subspell"
+    },
+    {
+      "name": "WallOfFireRing_Outer",
+      "guid": "f434773a335e41548b26edc520fc39c4",
+      "level": 4,
+      "content_pack": "BaseGame",
+      "implemented": true,
+      "hidden": false,
+      "spells_bundle": false,
+      "subspells": [],
+      "subspell_parents": [
+        "WallOfFire"
+      ],
+      "selectable": false,
+      "availability_note": "subspell"
+    },
+    {
+      "name": "CloudKill",
+      "guid": "264bc71496ff9db4682be867a130a0a4",
+      "level": 5,
+      "content_pack": "BaseGame",
+      "implemented": true,
+      "hidden": false,
+      "spells_bundle": false,
+      "subspells": [],
+      "subspell_parents": [],
+      "selectable": true
+    },
+    {
+      "name": "ConeOfCold",
+      "guid": "4014172b09c7b0347911d81077d7ba0c",
+      "level": 5,
+      "content_pack": "BaseGame",
+      "implemented": true,
+      "hidden": false,
+      "spells_bundle": false,
+      "subspells": [],
+      "subspell_parents": [],
+      "selectable": true
+    },
+    {
+      "name": "ConjureElemental",
+      "guid": "7b1c584f8e18f6a4194eba7bc80d3643",
+      "level": 5,
+      "content_pack": "BaseGame",
+      "implemented": true,
+      "hidden": false,
+      "spells_bundle": true,
+      "subspells": [
+        "ConjureElementalAir",
+        "ConjureElementalEarth",
+        "ConjureElementalFire"
+      ],
+      "subspell_parents": [],
+      "selectable": true
+    },
+    {
+      "name": "ConjureElementalAir",
+      "guid": "3cd8a362519adfc4c87ddfa32298046d",
+      "level": 5,
+      "content_pack": "BaseGame",
+      "implemented": true,
+      "hidden": false,
+      "spells_bundle": false,
+      "subspells": [],
+      "subspell_parents": [
+        "ConjureElemental"
+      ],
+      "selectable": false,
+      "availability_note": "subspell"
+    },
+    {
+      "name": "ConjureElementalEarth",
+      "guid": "b543056f87b2ce6448bc69d1aa794e62",
+      "level": 5,
+      "content_pack": "BaseGame",
+      "implemented": true,
+      "hidden": false,
+      "spells_bundle": false,
+      "subspells": [],
+      "subspell_parents": [
+        "ConjureElemental"
+      ],
+      "selectable": false,
+      "availability_note": "subspell"
+    },
+    {
+      "name": "ConjureElementalFire",
+      "guid": "1c764a26cb5545040b30e8e059675d61",
+      "level": 5,
+      "content_pack": "BaseGame",
+      "implemented": true,
+      "hidden": false,
+      "spells_bundle": false,
+      "subspells": [],
+      "subspell_parents": [
+        "ConjureElemental"
+      ],
+      "selectable": false,
+      "availability_note": "subspell"
+    },
+    {
+      "name": "Contagion",
+      "guid": "13567fa6f3f984347b5b6c4347fac6e8",
+      "level": 5,
+      "content_pack": "BaseGame",
+      "implemented": true,
+      "hidden": false,
+      "spells_bundle": true,
+      "subspells": [
+        "ContagionBlindingSickness",
+        "ContagionFilthFever",
+        "ContagionFleshRot",
+        "ContagionMindfire",
+        "ContagionSeizure",
+        "ContagionSlimyDoom"
+      ],
+      "subspell_parents": [],
+      "selectable": true
+    },
+    {
+      "name": "ContagionBlindingSickness",
+      "guid": "95ebcecc68b07f74594e9bb612b8af6f",
+      "level": 5,
+      "content_pack": "BaseGame",
+      "implemented": true,
+      "hidden": false,
+      "spells_bundle": false,
+      "subspells": [],
+      "subspell_parents": [
+        "Contagion"
+      ],
+      "selectable": false,
+      "availability_note": "subspell"
+    },
+    {
+      "name": "ContagionFilthFever",
+      "guid": "0859a6d68885ca7449d7fc2041bb5e20",
+      "level": 5,
+      "content_pack": "BaseGame",
+      "implemented": true,
+      "hidden": false,
+      "spells_bundle": false,
+      "subspells": [],
+      "subspell_parents": [
+        "Contagion"
+      ],
+      "selectable": false,
+      "availability_note": "subspell"
+    },
+    {
+      "name": "ContagionFleshRot",
+      "guid": "80e942c3d5df81142b3465cd91a65c9f",
+      "level": 5,
+      "content_pack": "BaseGame",
+      "implemented": true,
+      "hidden": false,
+      "spells_bundle": false,
+      "subspells": [],
+      "subspell_parents": [
+        "Contagion"
+      ],
+      "selectable": false,
+      "availability_note": "subspell"
+    },
+    {
+      "name": "ContagionMindfire",
+      "guid": "6ffd4e8a6c8d9ce46a4a30975fa42d59",
+      "level": 5,
+      "content_pack": "BaseGame",
+      "implemented": true,
+      "hidden": false,
+      "spells_bundle": false,
+      "subspells": [],
+      "subspell_parents": [
+        "Contagion"
+      ],
+      "selectable": false,
+      "availability_note": "subspell"
+    },
+    {
+      "name": "ContagionSeizure",
+      "guid": "1a78279ca24b51e47896fda724d5d0a8",
+      "level": 5,
+      "content_pack": "BaseGame",
+      "implemented": true,
+      "hidden": false,
+      "spells_bundle": false,
+      "subspells": [],
+      "subspell_parents": [
+        "Contagion"
+      ],
+      "selectable": false,
+      "availability_note": "subspell"
+    },
+    {
+      "name": "ContagionSlimyDoom",
+      "guid": "b638a002e8fbad245bc051fa9c7fabc1",
+      "level": 5,
+      "content_pack": "BaseGame",
+      "implemented": true,
+      "hidden": false,
+      "spells_bundle": false,
+      "subspells": [],
+      "subspell_parents": [
+        "Contagion"
+      ],
+      "selectable": false,
+      "availability_note": "subspell"
+    },
+    {
+      "name": "DispelEvilAndGood",
+      "guid": "e901e74132f97ac458cc80e09da39c88",
+      "level": 5,
+      "content_pack": "BaseGame",
+      "implemented": true,
+      "hidden": false,
+      "spells_bundle": false,
+      "subspells": [],
+      "subspell_parents": [],
+      "selectable": true
+    },
+    {
+      "name": "DominatePerson",
+      "guid": "89e34ee9a6361c040abb36971b697031",
+      "level": 5,
+      "content_pack": "BaseGame",
+      "implemented": true,
+      "hidden": false,
+      "spells_bundle": false,
+      "subspells": [],
+      "subspell_parents": [],
+      "selectable": true
+    },
+    {
+      "name": "FlameStrike",
+      "guid": "e165a70c93c4985449e51d32117c2ddf",
+      "level": 5,
+      "content_pack": "BaseGame",
+      "implemented": true,
+      "hidden": false,
+      "spells_bundle": false,
+      "subspells": [],
+      "subspell_parents": [],
+      "selectable": true
+    },
+    {
+      "name": "GreaterRestoration",
+      "guid": "6131d7d4650604b44ad3c74b21cc3eb2",
+      "level": 5,
+      "content_pack": "BaseGame",
+      "implemented": true,
+      "hidden": false,
+      "spells_bundle": false,
+      "subspells": [],
+      "subspell_parents": [],
+      "selectable": true
+    },
+    {
+      "name": "HoldMonster",
+      "guid": "1c8a63324f25814408ca250ba5ec2d16",
+      "level": 5,
+      "content_pack": "BaseGame",
+      "implemented": true,
+      "hidden": false,
+      "spells_bundle": false,
+      "subspells": [],
+      "subspell_parents": [],
+      "selectable": true
+    },
+    {
+      "name": "HoldMonsterInvocationChainsCarceri",
+      "guid": "d15b334e08fce8b41aa841025b48b976",
+      "level": 5,
+      "content_pack": "BaseGame",
+      "implemented": true,
+      "hidden": false,
+      "spells_bundle": false,
+      "subspells": [],
+      "subspell_parents": [],
+      "selectable": true
+    },
+    {
+      "name": "InsectPlague",
+      "guid": "f74938dd8dd25294b97663330c8e293e",
+      "level": 5,
+      "content_pack": "BaseGame",
+      "implemented": true,
+      "hidden": false,
+      "spells_bundle": false,
+      "subspells": [],
+      "subspell_parents": [],
+      "selectable": true
+    },
+    {
+      "name": "MassCureWounds",
+      "guid": "31c98fc81cea919499357f8b2cc26bee",
+      "level": 5,
+      "content_pack": "BaseGame",
+      "implemented": true,
+      "hidden": false,
+      "spells_bundle": false,
+      "subspells": [],
+      "subspell_parents": [],
+      "selectable": true
+    },
+    {
+      "name": "MindTwist",
+      "guid": "88c5c5e07eb13684998c75c11492fdd5",
+      "level": 5,
+      "content_pack": "BaseGame",
+      "implemented": true,
+      "hidden": false,
+      "spells_bundle": false,
+      "subspells": [],
+      "subspell_parents": [],
+      "selectable": true
+    },
+    {
+      "name": "RaiseDead",
+      "guid": "d35f9eee1baf295468f1dd7c696a15ba",
+      "level": 5,
+      "content_pack": "BaseGame",
+      "implemented": true,
+      "hidden": false,
+      "spells_bundle": false,
+      "subspells": [],
+      "subspell_parents": [],
+      "selectable": true
+    },
+    {
+      "name": "WallOfForce",
+      "guid": "6caa05c5d18ae2e46bdee90964638865",
+      "level": 5,
+      "content_pack": "BaseGame",
+      "implemented": false,
+      "hidden": false,
+      "spells_bundle": false,
+      "subspells": [],
+      "subspell_parents": [],
+      "selectable": false,
+      "availability_note": "unimplemented"
+    },
+    {
+      "name": "BladeBarrier",
+      "guid": "829110987c5e6614a9e59acfdaa3ceba",
+      "level": 6,
+      "content_pack": "BaseGame",
+      "implemented": true,
+      "hidden": false,
+      "spells_bundle": true,
+      "subspells": [
+        "BladeBarrierWallLine",
+        "BladeBarrierWallRing"
+      ],
+      "subspell_parents": [],
+      "selectable": true
+    },
+    {
+      "name": "BladeBarrierWallLine",
+      "guid": "fa31d9c4f5b43d449a2d811e6ab3038d",
+      "level": 6,
+      "content_pack": "BaseGame",
+      "implemented": true,
+      "hidden": false,
+      "spells_bundle": false,
+      "subspells": [],
+      "subspell_parents": [
+        "BladeBarrier"
+      ],
+      "selectable": false,
+      "availability_note": "subspell"
+    },
+    {
+      "name": "BladeBarrierWallRing",
+      "guid": "d2283110490a1aa489cd31d8683790fe",
+      "level": 6,
+      "content_pack": "BaseGame",
+      "implemented": true,
+      "hidden": false,
+      "spells_bundle": false,
+      "subspells": [],
+      "subspell_parents": [
+        "BladeBarrier"
+      ],
+      "selectable": false,
+      "availability_note": "subspell"
+    },
+    {
+      "name": "ChainLightning",
+      "guid": "1f64e610644230f4fa5054960f9eda8c",
+      "level": 6,
+      "content_pack": "BaseGame",
+      "implemented": true,
+      "hidden": false,
+      "spells_bundle": false,
+      "subspells": [],
+      "subspell_parents": [],
+      "selectable": true
+    },
+    {
+      "name": "CircleOfDeath",
+      "guid": "0fd4c89f6c07713499242fe6529aa816",
+      "level": 6,
+      "content_pack": "BaseGame",
+      "implemented": true,
+      "hidden": false,
+      "spells_bundle": false,
+      "subspells": [],
+      "subspell_parents": [],
+      "selectable": true
+    },
+    {
+      "name": "ConjureFey",
+      "guid": "83cdb7051d75bfe4c9a09008b28b1a91",
+      "level": 6,
+      "content_pack": "LostValley",
+      "implemented": true,
+      "hidden": false,
+      "spells_bundle": true,
+      "subspells": [
+        "ConjureFey_Dryad",
+        "ConjureFey_Wolf",
+        "ConjureFey_GreenHag",
+        "ConjureFey_Bear",
+        "ConjureFey_Eagle",
+        "ConjureFey_Ape"
+      ],
+      "subspell_parents": [],
+      "selectable": true
+    },
+    {
+      "name": "ConjureFey_Ape",
+      "guid": "72148c7d3939afd4b86b31cecdef5cda",
+      "level": 6,
+      "content_pack": "LostValley",
+      "implemented": true,
+      "hidden": false,
+      "spells_bundle": false,
+      "subspells": [],
+      "subspell_parents": [
+        "ConjureFey"
+      ],
+      "selectable": false,
+      "availability_note": "subspell"
+    },
+    {
+      "name": "ConjureFey_Bear",
+      "guid": "7fcb503f71552e84ca04a0ad0e7db9ed",
+      "level": 6,
+      "content_pack": "LostValley",
+      "implemented": true,
+      "hidden": false,
+      "spells_bundle": false,
+      "subspells": [],
+      "subspell_parents": [
+        "ConjureFey"
+      ],
+      "selectable": false,
+      "availability_note": "subspell"
+    },
+    {
+      "name": "ConjureFey_Dryad",
+      "guid": "78126d481d7f8c3498e1c715db7fe6d5",
+      "level": 6,
+      "content_pack": "LostValley",
+      "implemented": true,
+      "hidden": false,
+      "spells_bundle": false,
+      "subspells": [],
+      "subspell_parents": [
+        "ConjureFey"
+      ],
+      "selectable": false,
+      "availability_note": "subspell"
+    },
+    {
+      "name": "ConjureFey_Eagle",
+      "guid": "63ebe85712cafd841acedfe09bb0d9d7",
+      "level": 6,
+      "content_pack": "LostValley",
+      "implemented": true,
+      "hidden": false,
+      "spells_bundle": false,
+      "subspells": [],
+      "subspell_parents": [
+        "ConjureFey"
+      ],
+      "selectable": false,
+      "availability_note": "subspell"
+    },
+    {
+      "name": "ConjureFey_GreenHag",
+      "guid": "a39004b9398c9e948bc838e08608382c",
+      "level": 6,
+      "content_pack": "LostValley",
+      "implemented": true,
+      "hidden": false,
+      "spells_bundle": false,
+      "subspells": [],
+      "subspell_parents": [
+        "ConjureFey"
+      ],
+      "selectable": false,
+      "availability_note": "subspell"
+    },
+    {
+      "name": "ConjureFey_Wolf",
+      "guid": "c433c02ef3f884e44845ec38d74cdb5f",
+      "level": 6,
+      "content_pack": "LostValley",
+      "implemented": true,
+      "hidden": false,
+      "spells_bundle": false,
+      "subspells": [],
+      "subspell_parents": [
+        "ConjureFey"
+      ],
+      "selectable": false,
+      "availability_note": "subspell"
+    },
+    {
+      "name": "Disintegrate",
+      "guid": "d57e7732a47d3fa4791776a5b99733a1",
+      "level": 6,
+      "content_pack": "BaseGame",
+      "implemented": true,
+      "hidden": false,
+      "spells_bundle": false,
+      "subspells": [],
+      "subspell_parents": [],
+      "selectable": true
+    },
+    {
+      "name": "Eyebite",
+      "guid": "ea9050011d6bef2419be7b2d59750659",
+      "level": 6,
+      "content_pack": "BaseGame",
+      "implemented": true,
+      "hidden": false,
+      "spells_bundle": true,
+      "subspells": [
+        "EyebiteAsleep",
+        "EyebitePanicked",
+        "EyebiteSickened"
+      ],
+      "subspell_parents": [],
+      "selectable": true
+    },
+    {
+      "name": "EyebiteAsleep",
+      "guid": "8f0b6cd785cb391428956ef35dcce8e2",
+      "level": 6,
+      "content_pack": "BaseGame",
+      "implemented": true,
+      "hidden": false,
+      "spells_bundle": false,
+      "subspells": [],
+      "subspell_parents": [
+        "Eyebite"
+      ],
+      "selectable": false,
+      "availability_note": "subspell"
+    },
+    {
+      "name": "EyebitePanicked",
+      "guid": "8da3371ad40d8ef40a077c8cdb448e5e",
+      "level": 6,
+      "content_pack": "BaseGame",
+      "implemented": true,
+      "hidden": false,
+      "spells_bundle": false,
+      "subspells": [],
+      "subspell_parents": [
+        "Eyebite"
+      ],
+      "selectable": false,
+      "availability_note": "subspell"
+    },
+    {
+      "name": "EyebiteSickened",
+      "guid": "fa295cfa9708f2f4f83b38e8e917e2c5",
+      "level": 6,
+      "content_pack": "BaseGame",
+      "implemented": true,
+      "hidden": false,
+      "spells_bundle": false,
+      "subspells": [],
+      "subspell_parents": [
+        "Eyebite"
+      ],
+      "selectable": false,
+      "availability_note": "subspell"
+    },
+    {
+      "name": "FreezingSphere",
+      "guid": "981aa235259bf274da28bd3e913902ad",
+      "level": 6,
+      "content_pack": "BaseGame",
+      "implemented": true,
+      "hidden": false,
+      "spells_bundle": false,
+      "subspells": [],
+      "subspell_parents": [],
+      "selectable": true
+    },
+    {
+      "name": "GlobeOfInvulnerability",
+      "guid": "eb567aec38beff84d87040cb9a006177",
+      "level": 6,
+      "content_pack": "BaseGame",
+      "implemented": true,
+      "hidden": false,
+      "spells_bundle": false,
+      "subspells": [],
+      "subspell_parents": [],
+      "selectable": true
+    },
+    {
+      "name": "Harm",
+      "guid": "78d4369a08495d74f9a681f5f508c477",
+      "level": 6,
+      "content_pack": "BaseGame",
+      "implemented": true,
+      "hidden": false,
+      "spells_bundle": false,
+      "subspells": [],
+      "subspell_parents": [],
+      "selectable": true
+    },
+    {
+      "name": "Heal",
+      "guid": "daa623d899a2bed43963b3bf60f731eb",
+      "level": 6,
+      "content_pack": "BaseGame",
+      "implemented": true,
+      "hidden": false,
+      "spells_bundle": false,
+      "subspells": [],
+      "subspell_parents": [],
+      "selectable": true
+    },
+    {
+      "name": "HeroesFeast",
+      "guid": "2df9af96f1ce6ee4aa3d1b9ecdb67b1f",
+      "level": 6,
+      "content_pack": "BaseGame",
+      "implemented": true,
+      "hidden": false,
+      "spells_bundle": false,
+      "subspells": [],
+      "subspell_parents": [],
+      "selectable": true
+    },
+    {
+      "name": "Hilarity",
+      "guid": "dfb34454b35fbaf4b817c2188ae34fd1",
+      "level": 6,
+      "content_pack": "BaseGame",
+      "implemented": true,
+      "hidden": false,
+      "spells_bundle": false,
+      "subspells": [],
+      "subspell_parents": [],
+      "selectable": true
+    },
+    {
+      "name": "Sunbeam",
+      "guid": "ec547e11445032d4f9519982399724a6",
+      "level": 6,
+      "content_pack": "BaseGame",
+      "implemented": true,
+      "hidden": false,
+      "spells_bundle": false,
+      "subspells": [],
+      "subspell_parents": [],
+      "selectable": true
+    },
+    {
+      "name": "TrueSeeing",
+      "guid": "16c9f67d4a89cbf47baad67ecadafaa5",
+      "level": 6,
+      "content_pack": "BaseGame",
+      "implemented": true,
+      "hidden": false,
+      "spells_bundle": false,
+      "subspells": [],
+      "subspell_parents": [],
+      "selectable": true
+    },
+    {
+      "name": "WallOfThorns",
+      "guid": "1ce3e76ff87b4d84ab97b8d2b8357c75",
+      "level": 6,
+      "content_pack": "BaseGame",
+      "implemented": true,
+      "hidden": false,
+      "spells_bundle": true,
+      "subspells": [
+        "WallOfThornsWallLine",
+        "WallOfThornsWallRing"
+      ],
+      "subspell_parents": [],
+      "selectable": true
+    },
+    {
+      "name": "WallOfThornsWallLine",
+      "guid": "da0042cf422378a4e8ebd4413be5312d",
+      "level": 6,
+      "content_pack": "BaseGame",
+      "implemented": true,
+      "hidden": false,
+      "spells_bundle": false,
+      "subspells": [],
+      "subspell_parents": [
+        "WallOfThorns"
+      ],
+      "selectable": false,
+      "availability_note": "subspell"
+    },
+    {
+      "name": "WallOfThornsWallRing",
+      "guid": "1ffc32b6eca12f743aab74154b06440d",
+      "level": 6,
+      "content_pack": "BaseGame",
+      "implemented": true,
+      "hidden": false,
+      "spells_bundle": false,
+      "subspells": [],
+      "subspell_parents": [
+        "WallOfThorns"
+      ],
+      "selectable": false,
+      "availability_note": "subspell"
+    },
+    {
+      "name": "ArcaneSword",
+      "guid": "5ce0ab0f961bee24fbf38fe9d45f8def",
+      "level": 7,
+      "content_pack": "BaseGame",
+      "implemented": true,
+      "hidden": false,
+      "spells_bundle": false,
+      "subspells": [],
+      "subspell_parents": [],
+      "selectable": true
+    },
+    {
+      "name": "ConjureCelestial",
+      "guid": "2e51ca6269386154a8d8ed0db63f866b",
+      "level": 7,
+      "content_pack": "BaseGame",
+      "implemented": true,
+      "hidden": false,
+      "spells_bundle": true,
+      "subspells": [
+        "ConjureCelestialCouatl",
+        "ConjureCelestialKutkartal",
+        "ConjureCelestialMelek"
+      ],
+      "subspell_parents": [],
+      "selectable": true
+    },
+    {
+      "name": "ConjureCelestialCouatl",
+      "guid": "cd2afe7411feff6489836fe7b31f5b9a",
+      "level": 7,
+      "content_pack": "BaseGame",
+      "implemented": true,
+      "hidden": false,
+      "spells_bundle": false,
+      "subspells": [],
+      "subspell_parents": [
+        "ConjureCelestial"
+      ],
+      "selectable": false,
+      "availability_note": "subspell"
+    },
+    {
+      "name": "ConjureCelestialKutkartal",
+      "guid": "f7f9fe49c34dd9e4b83f21eef73408f9",
+      "level": 7,
+      "content_pack": "BaseGame",
+      "implemented": true,
+      "hidden": false,
+      "spells_bundle": false,
+      "subspells": [],
+      "subspell_parents": [
+        "ConjureCelestial"
+      ],
+      "selectable": false,
+      "availability_note": "subspell"
+    },
+    {
+      "name": "ConjureCelestialMelek",
+      "guid": "dae912d063ca7ca4daebcdbef7a4dc9e",
+      "level": 7,
+      "content_pack": "BaseGame",
+      "implemented": true,
+      "hidden": false,
+      "spells_bundle": false,
+      "subspells": [],
+      "subspell_parents": [
+        "ConjureCelestial"
+      ],
+      "selectable": false,
+      "availability_note": "subspell"
+    },
+    {
+      "name": "DelayedBlastFireball",
+      "guid": "2a6be6d6587508546a64e174134a37eb",
+      "level": 7,
+      "content_pack": "BaseGame",
+      "implemented": true,
+      "hidden": false,
+      "spells_bundle": false,
+      "subspells": [],
+      "subspell_parents": [],
+      "selectable": true
+    },
+    {
+      "name": "DivineWord",
+      "guid": "c9f85f76897179c4baabdc7c45f1930d",
+      "level": 7,
+      "content_pack": "BaseGame",
+      "implemented": true,
+      "hidden": false,
+      "spells_bundle": false,
+      "subspells": [],
+      "subspell_parents": [],
+      "selectable": true
+    },
+    {
+      "name": "FingerOfDeath",
+      "guid": "facc856c4a4e5d54090b481bef1441a4",
+      "level": 7,
+      "content_pack": "BaseGame",
+      "implemented": true,
+      "hidden": false,
+      "spells_bundle": false,
+      "subspells": [],
+      "subspell_parents": [],
+      "selectable": true
+    },
+    {
+      "name": "FireStorm",
+      "guid": "6d8d659df5d60734d8c276777fba855a",
+      "level": 7,
+      "content_pack": "BaseGame",
+      "implemented": true,
+      "hidden": false,
+      "spells_bundle": false,
+      "subspells": [],
+      "subspell_parents": [],
+      "selectable": true
+    },
+    {
+      "name": "GravitySlam",
+      "guid": "265ad14a4c626d840bb1fb3be0ec4706",
+      "level": 7,
+      "content_pack": "BaseGame",
+      "implemented": true,
+      "hidden": false,
+      "spells_bundle": false,
+      "subspells": [],
+      "subspell_parents": [],
+      "selectable": true
+    },
+    {
+      "name": "PrismaticSpray",
+      "guid": "322f68bf5c12ce94291974479425c1cd",
+      "level": 7,
+      "content_pack": "BaseGame",
+      "implemented": true,
+      "hidden": false,
+      "spells_bundle": false,
+      "subspells": [],
+      "subspell_parents": [],
+      "selectable": true
+    },
+    {
+      "name": "Regenerate",
+      "guid": "11ce287bdf5b59d46bc8a992186ed349",
+      "level": 7,
+      "content_pack": "BaseGame",
+      "implemented": true,
+      "hidden": false,
+      "spells_bundle": false,
+      "subspells": [],
+      "subspell_parents": [],
+      "selectable": true
+    },
+    {
+      "name": "Resurrection",
+      "guid": "f796a243f664c73409cca137f137f5f3",
+      "level": 7,
+      "content_pack": "BaseGame",
+      "implemented": true,
+      "hidden": false,
+      "spells_bundle": false,
+      "subspells": [],
+      "subspell_parents": [],
+      "selectable": true
+    },
+    {
+      "name": "Symbol",
+      "guid": "8c8ce37ddf59f72449ac2a6f384d34ea",
+      "level": 7,
+      "content_pack": "BaseGame",
+      "implemented": true,
+      "hidden": false,
+      "spells_bundle": true,
+      "subspells": [
+        "SymbolOfDeath",
+        "SymbolOfFear",
+        "SymbolOfHopelessness",
+        "SymbolOfInsanity",
+        "SymbolOfPain",
+        "SymbolOfSleep",
+        "SymbolOfStun"
+      ],
+      "subspell_parents": [],
+      "selectable": true
+    },
+    {
+      "name": "SymbolOfDeath",
+      "guid": "24b5d8fdfbad1534790499341831524d",
+      "level": 7,
+      "content_pack": "BaseGame",
+      "implemented": true,
+      "hidden": false,
+      "spells_bundle": false,
+      "subspells": [],
+      "subspell_parents": [
+        "Symbol"
+      ],
+      "selectable": false,
+      "availability_note": "subspell"
+    },
+    {
+      "name": "SymbolOfFear",
+      "guid": "90df72434d699d5409a8c8ee08373039",
+      "level": 7,
+      "content_pack": "BaseGame",
+      "implemented": true,
+      "hidden": false,
+      "spells_bundle": false,
+      "subspells": [],
+      "subspell_parents": [
+        "Symbol"
+      ],
+      "selectable": false,
+      "availability_note": "subspell"
+    },
+    {
+      "name": "SymbolOfHopelessness",
+      "guid": "26b4e72f215338240bc999aa2c22a49d",
+      "level": 7,
+      "content_pack": "BaseGame",
+      "implemented": true,
+      "hidden": false,
+      "spells_bundle": false,
+      "subspells": [],
+      "subspell_parents": [
+        "Symbol"
+      ],
+      "selectable": false,
+      "availability_note": "subspell"
+    },
+    {
+      "name": "SymbolOfInsanity",
+      "guid": "0cf19963fa814cf4580de16b81a9104c",
+      "level": 7,
+      "content_pack": "BaseGame",
+      "implemented": true,
+      "hidden": false,
+      "spells_bundle": false,
+      "subspells": [],
+      "subspell_parents": [
+        "Symbol"
+      ],
+      "selectable": false,
+      "availability_note": "subspell"
+    },
+    {
+      "name": "SymbolOfPain",
+      "guid": "3d18479b15819fa48b20409e56916045",
+      "level": 7,
+      "content_pack": "BaseGame",
+      "implemented": true,
+      "hidden": false,
+      "spells_bundle": false,
+      "subspells": [],
+      "subspell_parents": [
+        "Symbol"
+      ],
+      "selectable": false,
+      "availability_note": "subspell"
+    },
+    {
+      "name": "SymbolOfSleep",
+      "guid": "ffdbff0fe0cf027419bda05435356858",
+      "level": 7,
+      "content_pack": "BaseGame",
+      "implemented": true,
+      "hidden": false,
+      "spells_bundle": false,
+      "subspells": [],
+      "subspell_parents": [
+        "Symbol"
+      ],
+      "selectable": false,
+      "availability_note": "subspell"
+    },
+    {
+      "name": "SymbolOfStun",
+      "guid": "d7c7ab38ff4e0624ab9633eb208f6766",
+      "level": 7,
+      "content_pack": "BaseGame",
+      "implemented": true,
+      "hidden": false,
+      "spells_bundle": false,
+      "subspells": [],
+      "subspell_parents": [
+        "Symbol"
+      ],
+      "selectable": false,
+      "availability_note": "subspell"
+    },
+    {
+      "name": "AnimalShapes",
+      "guid": "051a53135d0389945b925865baf6d14e",
+      "level": 8,
+      "content_pack": "BaseGame",
+      "implemented": true,
+      "hidden": false,
+      "spells_bundle": false,
+      "subspells": [],
+      "subspell_parents": [],
+      "selectable": true
+    },
+    {
+      "name": "DivineBlade",
+      "guid": "3a3cc601892613e4b8eac2d3c168efc9",
+      "level": 8,
+      "content_pack": "BaseGame",
+      "implemented": true,
+      "hidden": false,
+      "spells_bundle": false,
+      "subspells": [],
+      "subspell_parents": [],
+      "selectable": true
+    },
+    {
+      "name": "DominateMonster",
+      "guid": "eaa4d8645ff6ec547b75ab43d06111db",
+      "level": 8,
+      "content_pack": "BaseGame",
+      "implemented": true,
+      "hidden": false,
+      "spells_bundle": false,
+      "subspells": [],
+      "subspell_parents": [],
+      "selectable": true
+    },
+    {
+      "name": "Earthquake",
+      "guid": "6d56eb08908625f4bac4b98fd7ddc60d",
+      "level": 8,
+      "content_pack": "BaseGame",
+      "implemented": true,
+      "hidden": false,
+      "spells_bundle": false,
+      "subspells": [],
+      "subspell_parents": [],
+      "selectable": true
+    },
+    {
+      "name": "Feeblemind",
+      "guid": "d116a54565935514a9437c1a79397182",
+      "level": 8,
+      "content_pack": "BaseGame",
+      "implemented": true,
+      "hidden": false,
+      "spells_bundle": false,
+      "subspells": [],
+      "subspell_parents": [],
+      "selectable": true
+    },
+    {
+      "name": "HolyAura",
+      "guid": "164c25acb1cabd242b98b7974abfb7a0",
+      "level": 8,
+      "content_pack": "BaseGame",
+      "implemented": true,
+      "hidden": false,
+      "spells_bundle": false,
+      "subspells": [],
+      "subspell_parents": [],
+      "selectable": true
+    },
+    {
+      "name": "IncendiaryCloud",
+      "guid": "d7ff1dbd52e71e948b4e6b2d686e04fd",
+      "level": 8,
+      "content_pack": "BaseGame",
+      "implemented": true,
+      "hidden": false,
+      "spells_bundle": false,
+      "subspells": [],
+      "subspell_parents": [],
+      "selectable": true
+    },
+    {
+      "name": "Maze",
+      "guid": "dd6e34fdb0acb334fa90be75576f7818",
+      "level": 8,
+      "content_pack": "BaseGame",
+      "implemented": true,
+      "hidden": false,
+      "spells_bundle": false,
+      "subspells": [],
+      "subspell_parents": [],
+      "selectable": true
+    },
+    {
+      "name": "PowerWordStun",
+      "guid": "6c2a33f146b955a4a8f16ecf21d1f73f",
+      "level": 8,
+      "content_pack": "BaseGame",
+      "implemented": true,
+      "hidden": false,
+      "spells_bundle": false,
+      "subspells": [],
+      "subspell_parents": [],
+      "selectable": true
+    },
+    {
+      "name": "SpellWard",
+      "guid": "bf6cbb4f462c5fe4db090980b9126a43",
+      "level": 8,
+      "content_pack": "BaseGame",
+      "implemented": true,
+      "hidden": false,
+      "spells_bundle": false,
+      "subspells": [],
+      "subspell_parents": [],
+      "selectable": true
+    },
+    {
+      "name": "Sunburst",
+      "guid": "ae5f8354abadb0d448df8951b9488354",
+      "level": 8,
+      "content_pack": "BaseGame",
+      "implemented": true,
+      "hidden": false,
+      "spells_bundle": false,
+      "subspells": [],
+      "subspell_parents": [],
+      "selectable": true
+    },
+    {
+      "name": "Thunderstorm",
+      "guid": "a1f409e76434597449d0379d6d36539e",
+      "level": 8,
+      "content_pack": "BaseGame",
+      "implemented": true,
+      "hidden": false,
+      "spells_bundle": false,
+      "subspells": [],
+      "subspell_parents": [],
+      "selectable": true
+    }
+  ],
+  "metadata_source": {
+    "repository": "EnderWiggin/SolastaUnfinishedBusiness",
+    "commit": "dad98f5b107c66760e8cb6d58ac3d0916a80c6b0",
+    "path": "Diagnostics/OfficialBlueprints/SpellDefinition",
+    "fields": [
+      "implemented",
+      "guiPresentation.hidden",
+      "spellsBundle",
+      "subspellsList"
+    ]
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "schema_version": 2,
+  "source": {
+    "game_version": "Solasta 1.5.46.4",
+    "basis": "Synthetic empty repertoires. Each class or race reference is resolved through the bundled definition catalogs. No character or campaign data."
+  },
+  "templates": {
+    "CastSpellElfHigh": {
+      "SpellCastingClass": "",
+      "SpellCastingRace": "ElfHigh"
+    },
+    "CastSpellTiefling": {
+      "SpellCastingClass": "",
+      "SpellCastingRace": "Tiefling"
+    },
+    "CastSpellDruid": {
+      "SpellCastingClass": "Druid",
+      "SpellCastingRace": ""
+    }
+  }
+}

@@ -32,6 +32,26 @@ def tag(s):
     return bytes([len(x)]) + x
 
 
+def _permanent_ability_bonus(data, start, end):
+    """Read the sources that stay on the hero after changing equipment."""
+    while start < end:
+        # Early local builds wrote Count as a child of Tags.
+        if eq(data, start, tag("Count")):
+            _, start = chunk(data, start, "Count", end)
+            continue
+        a, start = chunk(data, start, "TagsItem", end)
+        value = data[a:start]
+        if value in (tag("02Race"), tag("16Feat")):
+            return True
+        if (
+            value
+            and value[0] == len(value) - 1
+            and re.fullmatch(rb"03Class[A-Za-z_]+[0-9]+", value[1:])
+        ):
+            return True
+    return False
+
+
 def u(b, p):
     return struct.unpack_from("<I", b, p)[0]
 
@@ -269,7 +289,7 @@ class Save:
         self.coin_values = [i(b, k) for k in self.coins]
 
     def ability_plan(self, a, target, advanced=False, natural_cap=None):
-        """Natural target, including racial bonuses, excluding temporary gear effects.
+        """Natural target including race, feats and increases from leveling.
         Never infer a negative bonus from a previously capped current value.
         Raise caps in the same direction as the in-game manuals; never lower existing caps.
         """
@@ -305,13 +325,14 @@ class Save:
                 ma, me = chunk(b, x, "ActiveModifiersItem", z)
                 mh = x + len(tag("ActiveModifiersItem")) + 8
                 ta, te = chunk(b, ma, "Tags", me)
-                # Racial additive modifiers are permanent; equipment and temporary effects stay intact.
-                if tag("02Race") in b[ta:te]:
+                # The game reapplies these records to BaseValue on load, even
+                # if CurrentValue was previously limited by the character cap.
+                if _permanent_ability_bonus(b, ta, te):
                     _, _, operation = string_field(b, mh, ma, "Operation")
                     value = struct.unpack_from("<f", b, field(b, mh, ma, "Value", 4))[0]
                     need(
                         operation == "Additive" and value.is_integer(),
-                        "Modificador racial não suportado.",
+                        "Modificador permanente não suportado.",
                     )
                     bonus += int(value)
                 x = me
@@ -321,7 +342,7 @@ class Save:
         base = target - bonus
         need(
             a["min"] <= base <= min(cap, maximum),
-            "Valor-base fora dos limites após considerar os bônus raciais.",
+            "Valor-base fora dos limites após considerar os bônus permanentes.",
         )
         return base, cap, maximum
 

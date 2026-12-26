@@ -1,5 +1,15 @@
 # Changelog
 
+## 1.0.0
+
+- Open and edit a save in the [browser editor](https://andersonmary13-wq.github.io/solasta-save-editor/). A Web Worker runs the Python editor through Pyodide on your device. Export downloads a separate copy.
+- Choose from 11 spellcasting profiles and 32 additional subclass lists. Add cantrips separately, pick individual spells or add a batch. The editor tracks known spells, prepared spells, spellbook pages, pact slots and Mystic Arcanum uses.
+- Remove a repertoire granted by the editor while preserving native repertoires. New warnings cover level-up choices and missing buttons in **Cast Spell** when a character has several repertoires.
+- Select an XP target up to the limit recorded in the save, with support through level 16. Solasta still handles the level-up.
+- Correct armor proficiency grants and the handling of overlapping racial bonuses. Add checks for racial spellcasting and the effects of existing ability modifiers.
+- Build spellbooks and empty repertoires from readable field definitions. The Windows package includes nine JSON files, and the build checks each one against the source.
+- Expand the desktop build checks to 39 tests that need no saves. The browser tests generate their own synthetic input. See [Testing](TESTING.md) and [in-game findings](docs/VALIDATION.md).
+
 ## 0.5.5 (2026-12-22)
 - Format all 35 tracked Python files with Black and resolve all 77 Ruff (`E4,E7,E9,F`) lint findings without changing approved save-editing behavior.
 - Add fixture-free save input and export safety regression tests (`test_safety.py`), covering non-GZIP/truncated GZIP inputs, 128 MiB decompression safety limit, invalid save structures, exclusive export guards, and `.original.bak` preservation on write failure.

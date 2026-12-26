@@ -1,0 +1,89 @@
+{
+  "schema_version": 1,
+  "kind": "LanguageDefinition",
+  "source": {
+    "repository": "EnderWiggin/SolastaUnfinishedBusiness",
+    "commit": "dad98f5b107c66760e8cb6d58ac3d0916a80c6b0",
+    "path": "Diagnostics/OfficialBlueprints",
+    "game_version": "Solasta 1.5.46.4",
+    "note": "Identifier/mechanics metadata only; no localized descriptions or artwork."
+  },
+  "count": 15,
+  "definitions": [
+    {
+      "name": "Language_Abyssal",
+      "guid": "bcb748e7133fd5b4fb4db5671d9bd35c",
+      "content_pack": "PalaceOfIce"
+    },
+    {
+      "name": "Language_Common",
+      "guid": "72ba845f64817e54182eb43f0bafbaae",
+      "content_pack": "BaseGame"
+    },
+    {
+      "name": "Language_Draconic",
+      "guid": "fa6330be7d12e5d49aff6c9d6a969ba5",
+      "content_pack": "BaseGame"
+    },
+    {
+      "name": "Language_Druidic",
+      "guid": "064e28ae6fab4cf4aa65630b80c09625",
+      "content_pack": "BaseGame"
+    },
+    {
+      "name": "Language_Dwarvish",
+      "guid": "04cf8f0f6a3003643bb3ecc3fbae74c5",
+      "content_pack": "BaseGame"
+    },
+    {
+      "name": "Language_Elvish",
+      "guid": "cf39ea896db82294e85e99b5c9ea39dd",
+      "content_pack": "BaseGame"
+    },
+    {
+      "name": "Language_Giant",
+      "guid": "d8efe0da3b93e714fb9f52f865fbd7ec",
+      "content_pack": "BaseGame"
+    },
+    {
+      "name": "Language_Gnomish",
+      "guid": "750133f4caf696240a9847c42427340b",
+      "content_pack": "BaseGame"
+    },
+    {
+      "name": "Language_Goblin",
+      "guid": "f717796561f635547b2d4db129ea269d",
+      "content_pack": "BaseGame"
+    },
+    {
+      "name": "Language_Halfling",
+      "guid": "06ab6d940d5f73e4c8d4d65033de860e",
+      "content_pack": "BaseGame"
+    },
+    {
+      "name": "Language_Infernal",
+      "guid": "aab78a38dbf69fc44ad923f9388e22b6",
+      "content_pack": "BaseGame"
+    },
+    {
+      "name": "Language_Orc",
+      "guid": "0f626b4c877f5a742b0505cce2f67d0b",
+      "content_pack": "BaseGame"
+    },
+    {
+      "name": "Language_SpyCode",
+      "guid": "5bfc5686eae8b9e4e9bc33148d588ebe",
+      "content_pack": "BaseGame"
+    },
+    {
+      "name": "Language_Terran",
+      "guid": "4b8d21e2592f5cf4ebb0e9b8d08faeaa",
+      "content_pack": "BaseGame"
+    },
+    {
+      "name": "Language_Tirmarian",
+      "guid": "ce85c5290c6af314fb63ca5a48047233",
+      "content_pack": "BaseGame"
+    }
+  ]
+}

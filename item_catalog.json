@@ -1,0 +1,3516 @@
+{
+  "schema_version": 1,
+  "kind": "ItemDefinition",
+  "source": {
+    "game_version": "Solasta 1.5.46.4",
+    "basis": "Reference-only ItemDefinition name/GUID pairs structurally found in local regression saves and backups; no item instances or save content shipped.",
+    "save_files_scanned": 91,
+    "limitations": "Presence is not proof of instantiability, current content-pack availability, or a safe item template.",
+    "repository": "EnderWiggin/SolastaUnfinishedBusiness",
+    "commit": "dad98f5b107c66760e8cb6d58ac3d0916a80c6b0",
+    "path": "Diagnostics/OfficialBlueprints/ItemDefinition"
+  },
+  "count": 700,
+  "definitions": [
+    {
+      "name": "1000_GP_Diamond",
+      "guid": "b6dcb2b305ede8440bf70c35e774e736",
+      "availability": "Reference only"
+    },
+    {
+      "name": "100_GP_Emerald",
+      "guid": "6443e653f20e0164bac3c82feeec49ae",
+      "availability": "Reference only"
+    },
+    {
+      "name": "100_GP_Pearl",
+      "guid": "c3663c5d326ae1747aa410838f075c83",
+      "availability": "Reference only"
+    },
+    {
+      "name": "10D6_Copper_Coins",
+      "guid": "5ca16b606fd330c44b1ce6e4f6279245",
+      "availability": "Reference only"
+    },
+    {
+      "name": "10D6_Gold_Coins",
+      "guid": "60c9aadda115a89458a471f81a96895e",
+      "availability": "Reference only"
+    },
+    {
+      "name": "10D6_Silver_Coins",
+      "guid": "798433c2988a51c429cb71451cd69731",
+      "availability": "Reference only"
+    },
+    {
+      "name": "1_Gold_Coin",
+      "guid": "57c20fc9e4b72724da48c916f89925c6",
+      "availability": "Reference only"
+    },
+    {
+      "name": "1D6_Copper_Coins",
+      "guid": "294c5f98752753b4c905c3992c1d6431",
+      "availability": "Reference only"
+    },
+    {
+      "name": "1D6_Gold_Coins",
+      "guid": "2bdca0eb1bf4b8344917184db67273ba",
+      "availability": "Reference only"
+    },
+    {
+      "name": "1D6_Silver_Coins",
+      "guid": "e85db9af5ca820f439fd455e1aa2fc83",
+      "availability": "Reference only"
+    },
+    {
+      "name": "20_GP_Amethyst",
+      "guid": "8f7795d6772e6584c856e1240ce99fdb",
+      "availability": "Reference only"
+    },
+    {
+      "name": "20D6_Gold_Coins",
+      "guid": "f91f157ced2a47b44a57cf720de39099",
+      "availability": "Reference only"
+    },
+    {
+      "name": "20D6_Silver_Coins",
+      "guid": "b58cb19f1dae157489235df0264abe4d",
+      "availability": "Reference only"
+    },
+    {
+      "name": "300_GP_Opal",
+      "guid": "bc757d124d8a9044fb2f6206ba1b2163",
+      "availability": "Reference only"
+    },
+    {
+      "name": "30D6_Silver_Coins",
+      "guid": "9da9992aa9b611841aaa07d46419a671",
+      "availability": "Reference only"
+    },
+    {
+      "name": "500_GP_Black_Pearl_Powder",
+      "guid": "9a301225fb86c7f4aa99439fa2465c68",
+      "availability": "Reference only"
+    },
+    {
+      "name": "500_GP_Ruby",
+      "guid": "6edbb4ac30b262d4baba7949d0595158",
+      "availability": "Reference only"
+    },
+    {
+      "name": "50_GP_Sapphire",
+      "guid": "94593fce05b78ec4aa7d55125259126e",
+      "availability": "Reference only"
+    },
+    {
+      "name": "5D6_Gold_Coins",
+      "guid": "c7ef4dc502217ae498b72232aaf308e4",
+      "availability": "Reference only"
+    },
+    {
+      "name": "5D6_Silver_Coins",
+      "guid": "020980cc4e72a9844ba977663091a68c",
+      "availability": "Reference only"
+    },
+    {
+      "name": "6D6_Copper_Coins",
+      "guid": "40e84944944a7ce43b5c907053cf580f",
+      "availability": "Reference only"
+    },
+    {
+      "name": "AdamantinePlateArmor",
+      "guid": "b41bb06ce6c50e541bd663d17186eba2",
+      "availability": "Reference only"
+    },
+    {
+      "name": "AmuletOfHealth",
+      "guid": "9e078ea9c920ae345bb2f1651a8c63fb",
+      "availability": "Reference only"
+    },
+    {
+      "name": "ArcaneFocusOrb",
+      "guid": "9ea374b3079d52a4d882e271157e040b",
+      "availability": "Reference only"
+    },
+    {
+      "name": "ArcaneFocusWand",
+      "guid": "7a4868b5808e0e54b9ad9ce4c5418215",
+      "availability": "Reference only"
+    },
+    {
+      "name": "Arrow",
+      "guid": "0b2e8c437ac65034b8055735aa5da873",
+      "availability": "Reference only"
+    },
+    {
+      "name": "Arrow+1",
+      "guid": "00e9f1acc34f18649ac6588f6b5877f3",
+      "availability": "Reference only"
+    },
+    {
+      "name": "Arrow+2",
+      "guid": "9fa49acfa5becca468df85ef769a5598",
+      "availability": "Reference only"
+    },
+    {
+      "name": "Art_Item_25_GP_SilverBrooch",
+      "guid": "b0ae9ad3c2268434da513d75bf340628",
+      "availability": "Reference only"
+    },
+    {
+      "name": "Art_Item_25_GP_VelvetMask",
+      "guid": "dc6b48e28ceb98f48b3a9225a3fcc61d",
+      "availability": "Reference only"
+    },
+    {
+      "name": "ArtisanToolSmithTools",
+      "guid": "46c6058109cc8c8419c546419a74281b",
+      "availability": "Reference only"
+    },
+    {
+      "name": "Backer_Document_04",
+      "guid": "75cfdaa61465ef847803e79625e9fe5e",
+      "availability": "Reference only"
+    },
+    {
+      "name": "Backer_Document_07",
+      "guid": "0ebfc02dab476f74088d2c3e6a3019f2",
+      "availability": "Reference only"
+    },
+    {
+      "name": "Background_Academic_Notebook",
+      "guid": "843236a5cb4aa8a4884d28d36197da14",
+      "availability": "Reference only"
+    },
+    {
+      "name": "Background_Aristocrat_Ring",
+      "guid": "5286512267ea5264fa66b16be0f349ba",
+      "availability": "Reference only"
+    },
+    {
+      "name": "Backpack",
+      "guid": "9548f1e58e784c34aaee1a179c7ff3d5",
+      "availability": "Reference only"
+    },
+    {
+      "name": "Backpack_Bag_Of_Holding",
+      "guid": "54f669dd16ccccd49b9e272f0de207ce",
+      "availability": "Reference only"
+    },
+    {
+      "name": "Backpack_Handy_Haversack",
+      "guid": "9ec2d5fa8a78a6540aec55cbaa2e30f1",
+      "availability": "Reference only"
+    },
+    {
+      "name": "BallOfLightning",
+      "guid": "9941e4a02c560bc4c873766b53eadc0b",
+      "availability": "Reference only"
+    },
+    {
+      "name": "BarbarianClothes",
+      "guid": "0b281af7fd6fe0f418cd108449a31d67",
+      "availability": "Reference only"
+    },
+    {
+      "name": "Bard_Armor",
+      "guid": "d041a8030f0a2f34abc7df69f32bd8c5",
+      "availability": "Reference only"
+    },
+    {
+      "name": "Battleaxe",
+      "guid": "40695efa6b4f77e47beab08ec4cbef91",
+      "availability": "Reference only"
+    },
+    {
+      "name": "Battleaxe+1",
+      "guid": "0fe8f3cf78829934bb69ffcff7719f99",
+      "availability": "Reference only"
+    },
+    {
+      "name": "Battleaxe+2",
+      "guid": "29a41a0ce64d30947ac078a9bf345f91",
+      "availability": "Reference only"
+    },
+    {
+      "name": "BeltOfDwarvenKind",
+      "guid": "4a19f3a11c406c34388be5b64a98ba0e",
+      "availability": "Reference only"
+    },
+    {
+      "name": "BeltOfGiantFire",
+      "guid": "e6dd2f41f855c844aa86121f0a4b8c78",
+      "availability": "Reference only"
+    },
+    {
+      "name": "BeltOfGiantHillStrength",
+      "guid": "fa8187390fa44c445a93a7fcd8a13087",
+      "availability": "Reference only"
+    },
+    {
+      "name": "BeltOfGiantStone",
+      "guid": "3d2cfce8a01be0149b8567afd582a7e7",
+      "availability": "Reference only"
+    },
+    {
+      "name": "Bolt",
+      "guid": "ad0fe02755fdb754193b60214585d74e",
+      "availability": "Reference only"
+    },
+    {
+      "name": "Bolt+1",
+      "guid": "3c28f3fa7d8f93b44bec91488bf52ac3",
+      "availability": "Reference only"
+    },
+    {
+      "name": "Bolt+2",
+      "guid": "68e49c5240dfa2e45afeb41adb2ede87",
+      "availability": "Reference only"
+    },
+    {
+      "name": "Bolt_Alchemy_Corrosive",
+      "guid": "e8c098a009ec5d846b56f72bf3296b26",
+      "availability": "Reference only"
+    },
+    {
+      "name": "Bongo",
+      "guid": "f0faa497d25de694abfe70f8828d8903",
+      "availability": "Reference only"
+    },
+    {
+      "name": "Boots_SixLeagues",
+      "guid": "fa8622b18bf206e49893ba5445b36abc",
+      "availability": "Reference only"
+    },
+    {
+      "name": "BootsLevitation",
+      "guid": "3a2ac0f9a2c3d434d84dfba88d1f0599",
+      "availability": "Reference only"
+    },
+    {
+      "name": "BootsOfElvenKind",
+      "guid": "c199d046ce1a3c047bdc3ef8ba37b1df",
+      "availability": "Reference only"
+    },
+    {
+      "name": "BootsOfStridingAndSpringing",
+      "guid": "bf4f59bf7c019e4418abc9ad152554bb",
+      "availability": "Reference only"
+    },
+    {
+      "name": "BootsOfTheWinterland",
+      "guid": "9fbe7fabdd30bdf4aa1575faad11256a",
+      "availability": "Reference only"
+    },
+    {
+      "name": "BootsWinged",
+      "guid": "4b292e5e2fb1e3947942dec23f3cfb2b",
+      "availability": "Reference only"
+    },
+    {
+      "name": "Bracers_Of_Archery",
+      "guid": "ff1a6086be4ee804b922cb6418c96cef",
+      "availability": "Reference only"
+    },
+    {
+      "name": "Bracers_Of_Defense",
+      "guid": "3acacf2a7d9302242b33de2b70baa5ac",
+      "availability": "Reference only"
+    },
+    {
+      "name": "Bracers_Of_StunningStrike",
+      "guid": "b43a625a3b5fe4f498a5756618ab0c0a",
+      "availability": "Reference only"
+    },
+    {
+      "name": "BracersOfSparkles",
+      "guid": "357f4d75b20973140a51856b8163d14c",
+      "availability": "Reference only"
+    },
+    {
+      "name": "Breastplate",
+      "guid": "8e317e5414a4f134093731c2ec923580",
+      "availability": "Reference only"
+    },
+    {
+      "name": "Breastplate+1",
+      "guid": "b6764b18b00ef9b43891ecc781243574",
+      "availability": "Reference only"
+    },
+    {
+      "name": "Breastplate+2",
+      "guid": "83b57b5ea8cbbe243b5323f11d388fb3",
+      "availability": "Reference only"
+    },
+    {
+      "name": "BroochOfShielding",
+      "guid": "6ff04fc0f970e724dbcecbe73c965641",
+      "availability": "Reference only"
+    },
+    {
+      "name": "CaerLem_Gate_Plaque",
+      "guid": "bedfde5a8fec8d447a72a2a0a07a867c",
+      "availability": "Reference only"
+    },
+    {
+      "name": "CAERLEM_Inquisitor_Document",
+      "guid": "88f5332ac37321a4e8fc1e595d2a1195",
+      "availability": "Reference only"
+    },
+    {
+      "name": "CAERLEM_Notebook_Henrik",
+      "guid": "002e12f0b29119448849a28edb5cb6d2",
+      "availability": "Reference only"
+    },
+    {
+      "name": "CAERLEM_TirmarianHolySymbol",
+      "guid": "78fdea671943ffc4b87a535a9bb46210",
+      "availability": "Reference only"
+    },
+    {
+      "name": "Candle",
+      "guid": "f32994a2227137f4684c54cb148faff5",
+      "availability": "Reference only"
+    },
+    {
+      "name": "ChainMail",
+      "guid": "80f0c1abf6973fe4fa5e2fc9ecb26ff0",
+      "availability": "Reference only"
+    },
+    {
+      "name": "Chainmail+1",
+      "guid": "bbccde2bca56be94e80f60e992eeca73",
+      "availability": "Reference only"
+    },
+    {
+      "name": "Chainmail+2",
+      "guid": "a19b201923f3e76449d6715625a9e953",
+      "availability": "Reference only"
+    },
+    {
+      "name": "ChainShirt",
+      "guid": "36e9c6a0603101942b552730618f1b41",
+      "availability": "Reference only"
+    },
+    {
+      "name": "ChainShirt+1",
+      "guid": "5aa84bf040600be419a2cde1c72c2dc6",
+      "availability": "Reference only"
+    },
+    {
+      "name": "ChainShirt+2",
+      "guid": "c0afe075b8761be48a3cd979c35a207a",
+      "availability": "Reference only"
+    },
+    {
+      "name": "ChargedBlueSapphire",
+      "guid": "a54c8c582a8a5cf4a8c908196e190c1d",
+      "availability": "Reference only"
+    },
+    {
+      "name": "ChargedRedCorundum",
+      "guid": "b75abfba69f9c634fb85eb968328a0cc",
+      "availability": "Reference only"
+    },
+    {
+      "name": "ChargedYellowDiamond",
+      "guid": "1cd6e35747e3f2241934e09ca43e394c",
+      "availability": "Reference only"
+    },
+    {
+      "name": "ChimeOfOpening",
+      "guid": "51cb6dc3bd9131f48ab0191557b73c59",
+      "availability": "Reference only"
+    },
+    {
+      "name": "ChitinousBoon",
+      "guid": "b18880011cfb58e41b2b175f30ee3d2f",
+      "availability": "Reference only"
+    },
+    {
+      "name": "CircletOfBlasting",
+      "guid": "93e1557ae41483b419a16bf6c9c2f08c",
+      "availability": "Reference only"
+    },
+    {
+      "name": "CloakOfArachnida",
+      "guid": "02a83d86a8afc68489b9a04f2bd485b7",
+      "availability": "Reference only"
+    },
+    {
+      "name": "CloakOfDisplacement",
+      "guid": "67cf5f89b9df69a4abf6dfe5ff67ca3f",
+      "availability": "Reference only"
+    },
+    {
+      "name": "CloakOfElvenkind",
+      "guid": "b92ab0211a8e8594a85b52d7abaa05f1",
+      "availability": "Reference only"
+    },
+    {
+      "name": "CloakOfProtection",
+      "guid": "6e294008b7bef06419834fbbba188b8f",
+      "availability": "Reference only"
+    },
+    {
+      "name": "CloakOfUbiquity",
+      "guid": "3df70ea368fa5fd4d9d34c49c3ee601d",
+      "availability": "Reference only"
+    },
+    {
+      "name": "ClothesCommon",
+      "guid": "2d37f478395d1014ebcb56b9f4fb3003",
+      "availability": "Reference only"
+    },
+    {
+      "name": "ClothesNoble",
+      "guid": "45dc7b5b15f5bbe41ad1e84e9e9b83bc",
+      "availability": "Reference only"
+    },
+    {
+      "name": "ClothesWizard",
+      "guid": "b4665400531663847b34d9df971d3e78",
+      "availability": "Reference only"
+    },
+    {
+      "name": "Club",
+      "guid": "09527ada1527cf94b830ccf53335d1e5",
+      "availability": "Reference only"
+    },
+    {
+      "name": "ComponentPouch",
+      "guid": "792f520ab845d5e4e99248603ab0ffd8",
+      "availability": "Reference only"
+    },
+    {
+      "name": "ComponentPouch_ArcaneAmulet",
+      "guid": "4ad08ea4bfa795f49b90f7cc3f483c4b",
+      "availability": "Reference only"
+    },
+    {
+      "name": "ComponentPouch_Belt",
+      "guid": "435cd1abb9c57514c975f7c8ea93447a",
+      "availability": "Reference only"
+    },
+    {
+      "name": "ComponentPouch_Bracers",
+      "guid": "affcfdfae885bed49a92c35cd09071cc",
+      "availability": "Reference only"
+    },
+    {
+      "name": "ComponentPouch_Circlet",
+      "guid": "f1b8e2103cb049c4184ed178b2b57a23",
+      "availability": "Reference only"
+    },
+    {
+      "name": "Conch",
+      "guid": "19130550f8db2a74e95cdeb4e4ca6210",
+      "availability": "Reference only"
+    },
+    {
+      "name": "CraftingManual_Alchemy_Corrosive_Arrows",
+      "guid": "6d4f9435eaa87f44ea2bbce45536926d",
+      "availability": "Reference only"
+    },
+    {
+      "name": "CraftingManual_Alchemy_Corrosive_Bolts",
+      "guid": "7d629699e4fb6bc46a06303ed3bc1b45",
+      "availability": "Reference only"
+    },
+    {
+      "name": "CraftingManual_Alchemy_Flaming_Arrows",
+      "guid": "5bada4aa93f3861499732fd1a77dd53e",
+      "availability": "Reference only"
+    },
+    {
+      "name": "CraftingManual_Alchemy_Flaming_Bolts",
+      "guid": "3231d542e2396e04c8114351093b3404",
+      "availability": "Reference only"
+    },
+    {
+      "name": "CraftingManual_Alchemy_Flash_Arrows",
+      "guid": "6de992291f0ce564595efdb93a3f21c9",
+      "availability": "Reference only"
+    },
+    {
+      "name": "CraftingManual_Alchemy_Flash_Bolts",
+      "guid": "64cfa1856894011439160e6f908e6c6c",
+      "availability": "Reference only"
+    },
+    {
+      "name": "CraftingManual_BasicPoison_Arrows",
+      "guid": "8f9a0ecb82073974c96f4c74b2ee1317",
+      "availability": "Reference only"
+    },
+    {
+      "name": "CraftingManual_BasicPoison_Bolts",
+      "guid": "1a69693e281fe544692fa5ad94267b42",
+      "availability": "Reference only"
+    },
+    {
+      "name": "CraftingManual_DLC1_Enchant_AmuletOfPureSouls",
+      "guid": "5616bca269eb99c4e899880010710e3e",
+      "availability": "Reference only"
+    },
+    {
+      "name": "CraftingManual_DLC1_Enchant_BallOfLightning",
+      "guid": "1d0eed2ca072a034eb1eb9896456a421",
+      "availability": "Reference only"
+    },
+    {
+      "name": "CraftingManual_DLC1_Enchant_BeltOfRegeneration",
+      "guid": "a9e65776ab790c745904b0317f7f7308",
+      "availability": "Reference only"
+    },
+    {
+      "name": "CraftingManual_DLC1_Enchant_BeltOfTheBarbarianKing",
+      "guid": "07ed3fc35f168c1498abc6ea3b004d3a",
+      "availability": "Reference only"
+    },
+    {
+      "name": "CraftingManual_DLC1_Enchant_BootsOfFireWalking",
+      "guid": "8e77fd7b03fdae54d80d80100c54efa8",
+      "availability": "Reference only"
+    },
+    {
+      "name": "CraftingManual_DLC1_Enchant_BootsOfFirstStrike",
+      "guid": "f9c846ba8dbcc364fbb30660dff73ac5",
+      "availability": "Reference only"
+    },
+    {
+      "name": "CraftingManual_DLC1_Enchant_BootsOfTheWinterland",
+      "guid": "9b20489a8e78e804fbe27dba9f2c82a2",
+      "availability": "Reference only"
+    },
+    {
+      "name": "CraftingManual_DLC1_Enchant_BracersOfStorms",
+      "guid": "298751aaccf967449aff01d70e3a8ee2",
+      "availability": "Reference only"
+    },
+    {
+      "name": "CraftingManual_DLC1_Enchant_CloakOfTheAncientKing",
+      "guid": "36ea4ea2b67d0b64d97cd7439c3a2225",
+      "availability": "Reference only"
+    },
+    {
+      "name": "CraftingManual_DLC1_Enchant_CloakOfTheDandy",
+      "guid": "ea98e4586b2f4fc4bbaaa8b6fb6fa289",
+      "availability": "Reference only"
+    },
+    {
+      "name": "CraftingManual_DLC1_Enchant_CrossbowSouldrinker",
+      "guid": "576389bd57077f949be07a41d5bee37c",
+      "availability": "Reference only"
+    },
+    {
+      "name": "CraftingManual_DLC1_Enchant_HeavyCrossbowWhiteburn",
+      "guid": "068546852249d2d489e79d01b4dca033",
+      "availability": "Reference only"
+    },
+    {
+      "name": "CraftingManual_DLC1_Enchant_MaulOfTheDestroyer",
+      "guid": "0ace77b4aee02054ba38286aa8eb8182",
+      "availability": "Reference only"
+    },
+    {
+      "name": "CraftingManual_DLC1_Enchant_PendantOfTheHealer",
+      "guid": "7ff9ad870674c9d47a7d8dcfdfedf48e",
+      "availability": "Reference only"
+    },
+    {
+      "name": "CraftingManual_DLC1_Enchant_PeriaptOfTheMasterEnchanter",
+      "guid": "d695322161fbf3f4f897c94040f8b842",
+      "availability": "Reference only"
+    },
+    {
+      "name": "CraftingManual_DLC1_Enchant_RingOfTheAmbassador",
+      "guid": "1b7ff24562d981348a5a1e9c334c234d",
+      "availability": "Reference only"
+    },
+    {
+      "name": "CraftingManual_DLC1_Enchant_ScimitarOfTheAnfarels",
+      "guid": "a03624d32dd426047b725338bc1dd8ce",
+      "availability": "Reference only"
+    },
+    {
+      "name": "CraftingManual_DLC1_Enchant_SpearDoomSpear",
+      "guid": "574469c3fec46ba4cadc5fe778e939d2",
+      "availability": "Reference only"
+    },
+    {
+      "name": "CraftingManual_DLC1_Enchant_StuddedOfSurvival",
+      "guid": "58201c1f430a284478b78a9a1cf2529b",
+      "availability": "Reference only"
+    },
+    {
+      "name": "CraftingManual_DLC1_Enchant_VestmentOfThePrimalOak",
+      "guid": "ef10d243a88f9654badb307606cab64c",
+      "availability": "Reference only"
+    },
+    {
+      "name": "CraftingManual_DLC1_Enchant_WandOfBlight",
+      "guid": "cf36f64c00fbe5d4e8faa0ac4ef102e9",
+      "availability": "Reference only"
+    },
+    {
+      "name": "CraftingManual_DLC1_Enchant_WandOfThorns",
+      "guid": "ffad79210258ffa498d0dbf499c24945",
+      "availability": "Reference only"
+    },
+    {
+      "name": "CraftingManual_DLC1_Enchant_WandOfWinter",
+      "guid": "e9c362e0774dda3479a20c0ccd55f2c0",
+      "availability": "Reference only"
+    },
+    {
+      "name": "CraftingManual_DLC1_Enchant_WarhammerStormbinder",
+      "guid": "9fab6cf994d81ee43803ed180bffb32f",
+      "availability": "Reference only"
+    },
+    {
+      "name": "CraftingManual_DLC2.5_Enchant_WandOfWarMage+2",
+      "guid": "909e72b02909c6e4597af137312a96d2",
+      "availability": "Reference only"
+    },
+    {
+      "name": "CraftingManual_DLC2.5_Item_RestorativeOintment",
+      "guid": "2e685b93a8e898040a2939e061c640b1",
+      "availability": "Reference only"
+    },
+    {
+      "name": "CraftingManual_Enchant_BattleAxe_of_Acuteness",
+      "guid": "0acf50bc5c1cb2a438e7652aab5fb38c",
+      "availability": "Reference only"
+    },
+    {
+      "name": "CraftingManual_Enchant_Dagger_Frostburn",
+      "guid": "d00ecec4c56e84a40920fc421a97cf3e",
+      "availability": "Reference only"
+    },
+    {
+      "name": "CraftingManual_Enchant_Dagger_Souldrinker",
+      "guid": "13a5b88ec3e9ef94d9f23464f7a3493f",
+      "availability": "Reference only"
+    },
+    {
+      "name": "CraftingManual_Enchant_EmpressGarb",
+      "guid": "27a97f91f88a9234c991ff284cde4fe4",
+      "availability": "Reference only"
+    },
+    {
+      "name": "CraftingManual_Enchant_Greataxe_Stormblade",
+      "guid": "c1046d0310169bd4e85f5d6b66aea16d",
+      "availability": "Reference only"
+    },
+    {
+      "name": "CraftingManual_Enchant_Greatsword_Doomblade",
+      "guid": "c321698223bdc254bb5882bf854ebb72",
+      "availability": "Reference only"
+    },
+    {
+      "name": "CraftingManual_Enchant_Greatsword_Lightbringer",
+      "guid": "9925baa9a729fc44a97357d809f9a86d",
+      "availability": "Reference only"
+    },
+    {
+      "name": "CraftingManual_Enchant_Leather_Armor_Of_Survival",
+      "guid": "3eb97cea06d15a34f95e10a96ecf1e8c",
+      "availability": "Reference only"
+    },
+    {
+      "name": "CraftingManual_Enchant_Longbow_Lightbringer",
+      "guid": "ae66bbfd024f020479d1ec09eadf69ea",
+      "availability": "Reference only"
+    },
+    {
+      "name": "CraftingManual_Enchant_Longbow_Stormbow",
+      "guid": "97a7552ad186c26428fb16b20f98588c",
+      "availability": "Reference only"
+    },
+    {
+      "name": "CraftingManual_Enchant_Longsword_Frostburn",
+      "guid": "92be8edd0c7c3414cac196c0da0e7436",
+      "availability": "Reference only"
+    },
+    {
+      "name": "CraftingManual_Enchant_Longsword_Stormblade",
+      "guid": "afa8e0bb0db746a4a8c9e40587325b91",
+      "availability": "Reference only"
+    },
+    {
+      "name": "CraftingManual_Enchant_Longsword_Warden",
+      "guid": "0e43455e6461f104da9e9f1359e68f92",
+      "availability": "Reference only"
+    },
+    {
+      "name": "CraftingManual_Enchant_Mace_Of_Smashing",
+      "guid": "92767c44f56d8b942bc056b61b1d9ba5",
+      "availability": "Reference only"
+    },
+    {
+      "name": "CraftingManual_Enchant_Morningstar_Of_Power",
+      "guid": "796051a825daf69419e42006af27c391",
+      "availability": "Reference only"
+    },
+    {
+      "name": "CraftingManual_Enchant_Rapier_Doomblade",
+      "guid": "d2464972d63c4b94ca327c8d9b098227",
+      "availability": "Reference only"
+    },
+    {
+      "name": "CraftingManual_Enchant_RapierOfHarmony",
+      "guid": "273a8678b734bde479f70c377a6680d2",
+      "availability": "Reference only"
+    },
+    {
+      "name": "CraftingManual_Enchant_Scale_Of_IceDancing",
+      "guid": "427edf1b83ef6444c9893c853561aa1e",
+      "availability": "Reference only"
+    },
+    {
+      "name": "CraftingManual_Enchant_Shortbow_Medusa",
+      "guid": "ff347c322f647714a813f57f0208b567",
+      "availability": "Reference only"
+    },
+    {
+      "name": "CraftingManual_Enchant_Shortbow_Of_Accuracy",
+      "guid": "cf26cc74eddb5ee478bb7927bc7227f0",
+      "availability": "Reference only"
+    },
+    {
+      "name": "CraftingManual_Enchant_Shortsword_Lightbringer",
+      "guid": "4c11c4f01fe361e4ba44e7a82dbe0814",
+      "availability": "Reference only"
+    },
+    {
+      "name": "CraftingManual_Enchant_Shortsword_Of_Acuteness",
+      "guid": "d41dfdd7e51196a418d401325f339682",
+      "availability": "Reference only"
+    },
+    {
+      "name": "CraftingManual_Enchant_Shortsword_Whiteburn",
+      "guid": "c00937edd04c7bd42a6c1357ef2638f0",
+      "availability": "Reference only"
+    },
+    {
+      "name": "CraftingManual_Poison_ArivadsKiss",
+      "guid": "d3e8e3009558aa2489cefc8d529057ce",
+      "availability": "Reference only"
+    },
+    {
+      "name": "CraftingManual_Poison_ArivadsKiss_Bolts",
+      "guid": "61f5a59c6474d144c9ba8b072e34742e",
+      "availability": "Reference only"
+    },
+    {
+      "name": "CraftingManual_Poison_ArivadsKissArrows",
+      "guid": "7c25579debc798e45a2fc46066d5c684",
+      "availability": "Reference only"
+    },
+    {
+      "name": "CraftingManual_Poison_ArunsLight",
+      "guid": "c6ae8629657ac0a49a7b8dd355d183de",
+      "availability": "Reference only"
+    },
+    {
+      "name": "CraftingManual_Poison_ArunsLight_Arrows",
+      "guid": "5d340293431dab44cb50ce20606644d9",
+      "availability": "Reference only"
+    },
+    {
+      "name": "CraftingManual_Poison_ArunsLight_Bolts",
+      "guid": "1eae830c0a051d04cb45c7619357e787",
+      "availability": "Reference only"
+    },
+    {
+      "name": "CraftingManual_Poison_BrimstoneFang",
+      "guid": "e57bc581694f8c144a36fa079939cb5e",
+      "availability": "Reference only"
+    },
+    {
+      "name": "CraftingManual_Poison_BrimstoneFang_Arrows",
+      "guid": "fc81d5cc7be07a64bb180c7e5bd8c40c",
+      "availability": "Reference only"
+    },
+    {
+      "name": "CraftingManual_Poison_BrimstoneFang_Bolts",
+      "guid": "b482e74fc1765044c87cd16bdee985b6",
+      "availability": "Reference only"
+    },
+    {
+      "name": "CraftingManual_Poison_DarkStab",
+      "guid": "efc0af1b30bf8064ebfa8d9641f639f3",
+      "availability": "Reference only"
+    },
+    {
+      "name": "CraftingManual_Poison_DarkStab_Arrows",
+      "guid": "0eae3f1482130e8499a489829ea67255",
+      "availability": "Reference only"
+    },
+    {
+      "name": "CraftingManual_Poison_DarkStab_Bolts",
+      "guid": "2bb702bebfbb0f749a672c14f37b654f",
+      "availability": "Reference only"
+    },
+    {
+      "name": "CraftingManual_Poison_DeepPain",
+      "guid": "f17d6b41cc9dde04ba777a65d8c242ca",
+      "availability": "Reference only"
+    },
+    {
+      "name": "CraftingManual_Poison_DeepPain_Arrows",
+      "guid": "443509c26209db0409a76b3b8de8ec80",
+      "availability": "Reference only"
+    },
+    {
+      "name": "CraftingManual_Poison_DeepPain_Bolts",
+      "guid": "d15dbffe33b67174d9c9ffc08c1c1137",
+      "availability": "Reference only"
+    },
+    {
+      "name": "CraftingManual_Poison_GhoulsCaress",
+      "guid": "5c3cabaa63ec09641bad48c7004c7d5a",
+      "availability": "Reference only"
+    },
+    {
+      "name": "CraftingManual_Poison_GhoulsCaress_Arrows",
+      "guid": "3273aa28aa4e4e047bc9212dbfa8a4ac",
+      "availability": "Reference only"
+    },
+    {
+      "name": "CraftingManual_Poison_GhoulsCaress_Bolts",
+      "guid": "6bc023aa983ff0447ba2b72144bcd0a4",
+      "availability": "Reference only"
+    },
+    {
+      "name": "CraftingManual_Poison_MaraikesTorpor",
+      "guid": "da9038b1a882b954cb7120712c8743b0",
+      "availability": "Reference only"
+    },
+    {
+      "name": "CraftingManual_Poison_MaraikesTorpor_Arrows",
+      "guid": "4f547ac1cc08ef14ebc3e11c5e540e70",
+      "availability": "Reference only"
+    },
+    {
+      "name": "CraftingManual_Poison_MaraikesTorpor_Bolts",
+      "guid": "f686e37d960510c47a94d423917a806c",
+      "availability": "Reference only"
+    },
+    {
+      "name": "CraftingManual_Poison_SpiderQueensBlood",
+      "guid": "deb3476c60bd0c94fb5bdb67281be17c",
+      "availability": "Reference only"
+    },
+    {
+      "name": "CraftingManual_Poison_SpiderQueensBlood_Arrows",
+      "guid": "9292d8e2e8d250a418f59d7398abb285",
+      "availability": "Reference only"
+    },
+    {
+      "name": "CraftingManual_Poison_SpiderQueensBlood_Bolts",
+      "guid": "b4952cc83491a614fbb55ec05bac88c3",
+      "availability": "Reference only"
+    },
+    {
+      "name": "CraftingManual_Poison_TheBurden",
+      "guid": "8dfa15e7274d5724e95ea1e5df52f96b",
+      "availability": "Reference only"
+    },
+    {
+      "name": "CraftingManual_Poison_TheBurden_Arrows",
+      "guid": "3efaaf47fbcbb7640acaf5670f47a10f",
+      "availability": "Reference only"
+    },
+    {
+      "name": "CraftingManual_Poison_TheBurden_Bolts",
+      "guid": "b8a00ed4a2b116f4b9c7f962603a8a0c",
+      "availability": "Reference only"
+    },
+    {
+      "name": "CraftingManual_Poison_TheLongNight",
+      "guid": "f0c69b350d552b64b91c3c9d10409ab1",
+      "availability": "Reference only"
+    },
+    {
+      "name": "CraftingManual_Poison_TheLongNight_Arrows",
+      "guid": "520b6db6c4088034484fd58e0ae0716a",
+      "availability": "Reference only"
+    },
+    {
+      "name": "CraftingManual_Poison_TheLongNight_Bolts",
+      "guid": "9c234122799a7584a849917e5c7daf87",
+      "availability": "Reference only"
+    },
+    {
+      "name": "CraftingManual_Poison_TigerFang",
+      "guid": "a451bd7aab13d81478704d27a26fcb38",
+      "availability": "Reference only"
+    },
+    {
+      "name": "CraftingManual_Poison_TigerFang_Arrows",
+      "guid": "81ee5eb265d0fa04db912ea857ad8a9b",
+      "availability": "Reference only"
+    },
+    {
+      "name": "CraftingManual_Poison_TigerFang_Bolts",
+      "guid": "c6580e699ccb20f4185ceea71497c079",
+      "availability": "Reference only"
+    },
+    {
+      "name": "CraftingManualBasicPoison",
+      "guid": "91e80fbd5f8088f4b9ddc13290f4c0cb",
+      "availability": "Reference only"
+    },
+    {
+      "name": "CraftingManualPotionOfGreaterHealing",
+      "guid": "a31ae8afa0d48a5448115c293bdaab25",
+      "availability": "Reference only"
+    },
+    {
+      "name": "CraftingManualPotionOfHealing",
+      "guid": "31c1b0ec52018ee408dd3afe0029683b",
+      "availability": "Reference only"
+    },
+    {
+      "name": "CraftingManualPotionOfHeroism",
+      "guid": "249f2ec792ed843428669e46ce32fafa",
+      "availability": "Reference only"
+    },
+    {
+      "name": "CraftingManualPotionOfSuperiorHealing",
+      "guid": "cd736c02439fb374e8ee323574d0e231",
+      "availability": "Reference only"
+    },
+    {
+      "name": "CraftingManualRemedy",
+      "guid": "a4bf9acfadc336147ad3caad1cf1a7cd",
+      "availability": "Reference only"
+    },
+    {
+      "name": "CraftingManualScrollOfAcidArrow",
+      "guid": "87032b30c51fdf64e9c2c061f31575e2",
+      "availability": "Reference only"
+    },
+    {
+      "name": "CraftingManualScrollOfBane",
+      "guid": "261426dea2291e747be3ae5a6749471a",
+      "availability": "Reference only"
+    },
+    {
+      "name": "CraftingManualScrollOfBanishment",
+      "guid": "dbf52110894f00340a38f4b86b4ce5a3",
+      "availability": "Reference only"
+    },
+    {
+      "name": "CraftingManualScrollOfBarkskin",
+      "guid": "a9d865b8d7aca874cbafafaa9a7fb4f9",
+      "availability": "Reference only"
+    },
+    {
+      "name": "CraftingManualScrollOfBlackTentacles",
+      "guid": "7c0cf232968ff244bbd659ed82146555",
+      "availability": "Reference only"
+    },
+    {
+      "name": "CraftingManualScrollOfBladeBarrier",
+      "guid": "0ab21b9f558a55c409e9bef111531177",
+      "availability": "Reference only"
+    },
+    {
+      "name": "CraftingManualScrollOfBless",
+      "guid": "1896e4709e6be564a881cf9eb936b863",
+      "availability": "Reference only"
+    },
+    {
+      "name": "CraftingManualScrollOfBlight",
+      "guid": "7a4d813a050439448ad3fbc23b4613fa",
+      "availability": "Reference only"
+    },
+    {
+      "name": "CraftingManualScrollOfBlindness",
+      "guid": "f4421ebea4b60c04f8a4e497875dd022",
+      "availability": "Reference only"
+    },
+    {
+      "name": "CraftingManualScrollOfBlur",
+      "guid": "c9c88aef1f7e3c64eb5acf8431f1711e",
+      "availability": "Reference only"
+    },
+    {
+      "name": "CraftingManualScrollOfBurningHands",
+      "guid": "929b3e7e738d92645830e97a2480824b",
+      "availability": "Reference only"
+    },
+    {
+      "name": "CraftingManualScrollOfChainLightning",
+      "guid": "f441d7d331a20634bbd86a195afa31fc",
+      "availability": "Reference only"
+    },
+    {
+      "name": "CraftingManualScrollOfCharmPerson",
+      "guid": "5a414cb79b132cb46a78409377cfb656",
+      "availability": "Reference only"
+    },
+    {
+      "name": "CraftingManualScrollOfCircleOfDeath",
+      "guid": "476989d1c9ebc524983d260ab71b70b1",
+      "availability": "Reference only"
+    },
+    {
+      "name": "CraftingManualScrollOfCloudKill",
+      "guid": "d71caee454f3a0f4695c986c81289645",
+      "availability": "Reference only"
+    },
+    {
+      "name": "CraftingManualScrollOfColorSpray",
+      "guid": "c485251dbfe93714db451e7f1d5ee914",
+      "availability": "Reference only"
+    },
+    {
+      "name": "CraftingManualScrollOfComprehendLanguages",
+      "guid": "0117fd27ab5c6734587cca863356d1cd",
+      "availability": "Reference only"
+    },
+    {
+      "name": "CraftingManualScrollOfConeOfCold",
+      "guid": "e31450a9524fb7340af390f8e20e7755",
+      "availability": "Reference only"
+    },
+    {
+      "name": "CraftingManualScrollOfConfusion",
+      "guid": "8ccf1ad4448db5f46a04d65df49a1da1",
+      "availability": "Reference only"
+    },
+    {
+      "name": "CraftingManualScrollOfConjureAnimals",
+      "guid": "a368c44f9b378874eae000c7a2af913a",
+      "availability": "Reference only"
+    },
+    {
+      "name": "CraftingManualScrollOfConjureElemental",
+      "guid": "4aa325439e95c4142a925e0999bae632",
+      "availability": "Reference only"
+    },
+    {
+      "name": "CraftingManualScrollOfConjureFey",
+      "guid": "17e3649997415d54cabe730395ef3246",
+      "availability": "Reference only"
+    },
+    {
+      "name": "CraftingManualScrollOfConjureMinorElemental",
+      "guid": "57002b63c0a71e648870f8b6df0ef295",
+      "availability": "Reference only"
+    },
+    {
+      "name": "CraftingManualScrollOfContagion",
+      "guid": "5fdd1c1ce8586084a98bdb899a0c0c60",
+      "availability": "Reference only"
+    },
+    {
+      "name": "CraftingManualScrollOfCounterSpell",
+      "guid": "5fc756b96a029ea418829b728350cda3",
+      "availability": "Reference only"
+    },
+    {
+      "name": "CraftingManualScrollOfCureWounds",
+      "guid": "db4bd5121557c8e489b65e5621693d77",
+      "availability": "Reference only"
+    },
+    {
+      "name": "CraftingManualScrollOfDarkness",
+      "guid": "57b374b229a71784791c21d601ba7a87",
+      "availability": "Reference only"
+    },
+    {
+      "name": "CraftingManualScrollOfDarkvision",
+      "guid": "a2f0ecbd9c9759e4fab37ee4b7da48b2",
+      "availability": "Reference only"
+    },
+    {
+      "name": "CraftingManualScrollOfDaylight",
+      "guid": "f5bc7ed6d50384940acd12316f2be73a",
+      "availability": "Reference only"
+    },
+    {
+      "name": "CraftingManualScrollOfDeathWard",
+      "guid": "4fae265dfa5ff9d41b22ffefbc2a6784",
+      "availability": "Reference only"
+    },
+    {
+      "name": "CraftingManualScrollOfDetectEvilAndGood",
+      "guid": "b002f36cbd06ae9449c03b3b19cf00f3",
+      "availability": "Reference only"
+    },
+    {
+      "name": "CraftingManualScrollOfDetectMagic",
+      "guid": "c3186370ca4b5a540a26b1b62474d9f7",
+      "availability": "Reference only"
+    },
+    {
+      "name": "CraftingManualScrollOfDetectPoisonAndDisease",
+      "guid": "4015a8b83becee64e8091497c2a96e63",
+      "availability": "Reference only"
+    },
+    {
+      "name": "CraftingManualScrollOfDimensionDoor",
+      "guid": "d38697852b42eb243a2ba4164eac9ace",
+      "availability": "Reference only"
+    },
+    {
+      "name": "CraftingManualScrollOfDisintegrate",
+      "guid": "3134dfcc82440784192f05ef7423c132",
+      "availability": "Reference only"
+    },
+    {
+      "name": "CraftingManualScrollOfDispelEvilAndGood",
+      "guid": "7942e7609efe4c941a32ae81e0c82013",
+      "availability": "Reference only"
+    },
+    {
+      "name": "CraftingManualScrollOfDominatePerson",
+      "guid": "f053753a8a256154592ac7bc88e14c2a",
+      "availability": "Reference only"
+    },
+    {
+      "name": "CraftingManualScrollOfEntangle",
+      "guid": "3954427575c5035489afb5697d9a5658",
+      "availability": "Reference only"
+    },
+    {
+      "name": "CraftingManualScrollOfExpeditiousRetreat",
+      "guid": "ef9f2b621c16cd04da3f93e94c209fbd",
+      "availability": "Reference only"
+    },
+    {
+      "name": "CraftingManualScrollOfEyeBite",
+      "guid": "ab857d8ab91d08b4ea46771a0ba39fb3",
+      "availability": "Reference only"
+    },
+    {
+      "name": "CraftingManualScrollOfFaerieFire",
+      "guid": "47f9569a34ff6de4fbb4c3bf856930f0",
+      "availability": "Reference only"
+    },
+    {
+      "name": "CraftingManualScrollOfFear",
+      "guid": "65026b171aa6c0c4499a0f326eab0153",
+      "availability": "Reference only"
+    },
+    {
+      "name": "CraftingManualScrollOfFindTraps",
+      "guid": "9226f026812c4a7449c8bf7311218bad",
+      "availability": "Reference only"
+    },
+    {
+      "name": "CraftingManualScrollOfFireball",
+      "guid": "fa525c2457de85447a0185884db14bfc",
+      "availability": "Reference only"
+    },
+    {
+      "name": "CraftingManualScrollOfFireShield",
+      "guid": "5619583ca1f37264c9a46f3585e7142f",
+      "availability": "Reference only"
+    },
+    {
+      "name": "CraftingManualScrollOfFlameBlade",
+      "guid": "ea079b24c50f6684f8a585eb0ea17ebf",
+      "availability": "Reference only"
+    },
+    {
+      "name": "CraftingManualScrollOfFlameStrike",
+      "guid": "26d1c3ef937da9a47913f859b2ec1614",
+      "availability": "Reference only"
+    },
+    {
+      "name": "CraftingManualScrollOfFlamingSphere",
+      "guid": "3e14df3f0388d3741bd1150296cee205",
+      "availability": "Reference only"
+    },
+    {
+      "name": "CraftingManualScrollOfFly",
+      "guid": "83ccc20edf64a8b4ab7280a19a588ddf",
+      "availability": "Reference only"
+    },
+    {
+      "name": "CraftingManualScrollOfFogCloud",
+      "guid": "541e0cb450d6dcc409cd78670a0d9790",
+      "availability": "Reference only"
+    },
+    {
+      "name": "CraftingManualScrollOfFreedomOfMovement",
+      "guid": "c777ee7d1f0563948aa3e79a7f21e89f",
+      "availability": "Reference only"
+    },
+    {
+      "name": "CraftingManualScrollOfFreezingSphere",
+      "guid": "e637786bcdd487848b39fd37a8da98f9",
+      "availability": "Reference only"
+    },
+    {
+      "name": "CraftingManualScrollOfGlobeOfInvulnerability",
+      "guid": "ce902ce5b99c00749a90c8cc8e736f78",
+      "availability": "Reference only"
+    },
+    {
+      "name": "CraftingManualScrollOfGrease",
+      "guid": "33f5cd1bd839b0541b2c3a1b49555ee1",
+      "availability": "Reference only"
+    },
+    {
+      "name": "CraftingManualScrollOfGreaterInvisibility",
+      "guid": "7828806f4efd622408268ce363daaf13",
+      "availability": "Reference only"
+    },
+    {
+      "name": "CraftingManualScrollOfGreaterRestoration",
+      "guid": "256fea3619d25fc4e85d1b7651e8c2a3",
+      "availability": "Reference only"
+    },
+    {
+      "name": "CraftingManualScrollOfGuardianOfFaith",
+      "guid": "b1bb7885acd39074695ee55cf6e3885f",
+      "availability": "Reference only"
+    },
+    {
+      "name": "CraftingManualScrollOfGuidingBolt",
+      "guid": "5f75bc47029f6bd4a82121423d945bba",
+      "availability": "Reference only"
+    },
+    {
+      "name": "CraftingManualScrollOfHarm",
+      "guid": "a9629c18a5ce4764a8baae392757581f",
+      "availability": "Reference only"
+    },
+    {
+      "name": "CraftingManualScrollOfHaste",
+      "guid": "0feaef2531490384ca3cee1f5aecb823",
+      "availability": "Reference only"
+    },
+    {
+      "name": "CraftingManualScrollOfHeal",
+      "guid": "d1309428f2ab0704b998e2540ccdd7db",
+      "availability": "Reference only"
+    },
+    {
+      "name": "CraftingManualScrollOfHeroesFeast",
+      "guid": "0a22026cca91f92429ed03dde991d45b",
+      "availability": "Reference only"
+    },
+    {
+      "name": "CraftingManualScrollOfHilarity",
+      "guid": "088cfb20f715a334ca4c3cd1a0ec14d9",
+      "availability": "Reference only"
+    },
+    {
+      "name": "CraftingManualScrollOfHoldMonster",
+      "guid": "bacd24a35afc5d84bba9e8010331c777",
+      "availability": "Reference only"
+    },
+    {
+      "name": "CraftingManualScrollOfHoldPerson",
+      "guid": "11ca8f660c6e10d438f262f3b3610c34",
+      "availability": "Reference only"
+    },
+    {
+      "name": "CraftingManualScrollOfHypnoticPattern",
+      "guid": "b9adc28da29a4054e82bdfcadbd0880f",
+      "availability": "Reference only"
+    },
+    {
+      "name": "CraftingManualScrollOfIceStorm",
+      "guid": "8d68fcf9239552e4eba69033525bbebe",
+      "availability": "Reference only"
+    },
+    {
+      "name": "CraftingManualScrollOfInflictWounds",
+      "guid": "a685dc807c716334f985fc375f2ab1d9",
+      "availability": "Reference only"
+    },
+    {
+      "name": "CraftingManualScrollOfInsectPlague",
+      "guid": "4e006db75fb5ce642a3470148819cbe5",
+      "availability": "Reference only"
+    },
+    {
+      "name": "CraftingManualScrollOfInvisibility",
+      "guid": "4146453b1eaed7b468b0753c3fdb9825",
+      "availability": "Reference only"
+    },
+    {
+      "name": "CraftingManualScrollOfJump",
+      "guid": "b7bc1969a03e72f4f9657387b43a5e6c",
+      "availability": "Reference only"
+    },
+    {
+      "name": "CraftingManualScrollOfKnock",
+      "guid": "6caf4e50a08fdb44a956a93506eb2eaf",
+      "availability": "Reference only"
+    },
+    {
+      "name": "CraftingManualScrollOfLesserRestoration",
+      "guid": "352a78b35694e0946a2afbdfe83d58a6",
+      "availability": "Reference only"
+    },
+    {
+      "name": "CraftingManualScrollOfLevitate",
+      "guid": "2cdc4e63aca9c02448be527bc51a1efd",
+      "availability": "Reference only"
+    },
+    {
+      "name": "CraftingManualScrollOfLightningBolt",
+      "guid": "b197eaf427a3f734094248425ca614ea",
+      "availability": "Reference only"
+    },
+    {
+      "name": "CraftingManualScrollOfMageArmor",
+      "guid": "cc890119820f3c94b8282b2ecac63352",
+      "availability": "Reference only"
+    },
+    {
+      "name": "CraftingManualScrollOfMagicMissile",
+      "guid": "a58983c31cfac704190c87ce5f18f833",
+      "availability": "Reference only"
+    },
+    {
+      "name": "CraftingManualScrollOfMagicWeapon",
+      "guid": "1f72411d0d8432f48b0bf68564875cbf",
+      "availability": "Reference only"
+    },
+    {
+      "name": "CraftingManualScrollOfMassCureWounds",
+      "guid": "18d02912ce8b37f47962ef4154b00f36",
+      "availability": "Reference only"
+    },
+    {
+      "name": "CraftingManualScrollOfMassHealingWord",
+      "guid": "78ab688d24084b34eacba41859108780",
+      "availability": "Reference only"
+    },
+    {
+      "name": "CraftingManualScrollOfMindTwist",
+      "guid": "9f86c5005baa6594fba7323072451600",
+      "availability": "Reference only"
+    },
+    {
+      "name": "CraftingManualScrollOfMistyStep",
+      "guid": "71491cab21fce1c4ca6d7dcd06388e87",
+      "availability": "Reference only"
+    },
+    {
+      "name": "CraftingManualScrollOfPassWithoutTrace",
+      "guid": "bebe642fce51a5d4e8560319c40e9e2f",
+      "availability": "Reference only"
+    },
+    {
+      "name": "CraftingManualScrollOfPhantasmalKiller",
+      "guid": "e02e4f69bddf06f44987140e672e3383",
+      "availability": "Reference only"
+    },
+    {
+      "name": "CraftingManualScrollOfProtectionFromEnergy",
+      "guid": "f802f12cc1a02824d8a8403b38147857",
+      "availability": "Reference only"
+    },
+    {
+      "name": "CraftingManualScrollOfProtectionFromEvilAndGood",
+      "guid": "858d77173201ddf4a8bd15b960b5ef4f",
+      "availability": "Reference only"
+    },
+    {
+      "name": "CraftingManualScrollOfRaiseDead",
+      "guid": "ba00a328b959b90409fb395384c527ce",
+      "availability": "Reference only"
+    },
+    {
+      "name": "CraftingManualScrollOfRayOfEnfeeblement",
+      "guid": "28aaaaa2651ec0b449370f9d72c81e6d",
+      "availability": "Reference only"
+    },
+    {
+      "name": "CraftingManualScrollOfRemoveCurse",
+      "guid": "62c725d820e24104cb8c62c1a9d9da23",
+      "availability": "Reference only"
+    },
+    {
+      "name": "CraftingManualScrollOfRevivify",
+      "guid": "a5fb0f8bed567ff4183f5b26b4c43b4c",
+      "availability": "Reference only"
+    },
+    {
+      "name": "CraftingManualScrollOfScorchingRay",
+      "guid": "e95f0db340da36642b36e208ba91d7e5",
+      "availability": "Reference only"
+    },
+    {
+      "name": "CraftingManualScrollOfSeeInvisibility",
+      "guid": "4935d4bff3e2c6744864c02218b4ee65",
+      "availability": "Reference only"
+    },
+    {
+      "name": "CraftingManualScrollOfShatter",
+      "guid": "956e54a2e924c2143a0ebe442f285e20",
+      "availability": "Reference only"
+    },
+    {
+      "name": "CraftingManualScrollOfShield",
+      "guid": "86f4c94a0cb9ef04ea388eb0f475f291",
+      "availability": "Reference only"
+    },
+    {
+      "name": "CraftingManualScrollOfShieldOfFaith",
+      "guid": "e2c1633dfb30d7c48aab1633ce2c360e",
+      "availability": "Reference only"
+    },
+    {
+      "name": "CraftingManualScrollOfSilence",
+      "guid": "22a4475f3a7f7c0489491daad18cf825",
+      "availability": "Reference only"
+    },
+    {
+      "name": "CraftingManualScrollOfSleep",
+      "guid": "c0538c978aad11b488665912a1ba2fae",
+      "availability": "Reference only"
+    },
+    {
+      "name": "CraftingManualScrollOfSleetStorm",
+      "guid": "8a0f2081f4eea7e429b55e0a1eaf5f38",
+      "availability": "Reference only"
+    },
+    {
+      "name": "CraftingManualScrollOfSlow",
+      "guid": "db48ca4eff41bf24b83c36e1f920ff88",
+      "availability": "Reference only"
+    },
+    {
+      "name": "CraftingManualScrollOfSpiderClimb",
+      "guid": "dd8b7010a07b0d4488ea530a0db45f7b",
+      "availability": "Reference only"
+    },
+    {
+      "name": "CraftingManualScrollOfSpiritGuardians",
+      "guid": "0af0d942aee171048b6ee56924140c0f",
+      "availability": "Reference only"
+    },
+    {
+      "name": "CraftingManualScrollOfSpiritualWeapon",
+      "guid": "5fc24aecbbfc6f74a8868b23934db376",
+      "availability": "Reference only"
+    },
+    {
+      "name": "CraftingManualScrollOfStinkingCloud",
+      "guid": "5c43372cd564e794a824dcbf9898a49f",
+      "availability": "Reference only"
+    },
+    {
+      "name": "CraftingManualScrollOfStoneSkin",
+      "guid": "deb48a7a30d5b994ab11ccbd1bfd3e58",
+      "availability": "Reference only"
+    },
+    {
+      "name": "CraftingManualScrollOfSunbeam",
+      "guid": "14b9b0c477e68834f88691fbd13588da",
+      "availability": "Reference only"
+    },
+    {
+      "name": "CraftingManualScrollOfThunderwave",
+      "guid": "230f41a151c50104fa7db903ae4aa000",
+      "availability": "Reference only"
+    },
+    {
+      "name": "CraftingManualScrollOfTongues",
+      "guid": "43e4993a79354a848a6b9139ba05b3b1",
+      "availability": "Reference only"
+    },
+    {
+      "name": "CraftingManualScrollOfTrueSeeing",
+      "guid": "10036ffcc5574ef44abb6d594ca62d68",
+      "availability": "Reference only"
+    },
+    {
+      "name": "CraftingManualScrollOfVampiricTouch",
+      "guid": "19246d0fb27877a47aec06f67e9fcfce",
+      "availability": "Reference only"
+    },
+    {
+      "name": "CraftingManualScrollOfWallOfFire",
+      "guid": "e626340d1a32a1749afba427916b3fcf",
+      "availability": "Reference only"
+    },
+    {
+      "name": "CraftingManualScrollOfWallOfThorns",
+      "guid": "11e6ce043498ba948a4dcb961521c9a0",
+      "availability": "Reference only"
+    },
+    {
+      "name": "CrownOfTheMagister",
+      "guid": "5b701e13b67aba848b4a18a94dfa1d50",
+      "availability": "Reference only"
+    },
+    {
+      "name": "CYFLEN_MertonsJournal",
+      "guid": "0119325548beb304f83e3cc6b63eb844",
+      "availability": "Reference only"
+    },
+    {
+      "name": "Dagger",
+      "guid": "a6eba377e5a35ad43a0e27441766735e",
+      "availability": "Reference only"
+    },
+    {
+      "name": "Dagger+1",
+      "guid": "10998149ce70f0849a5853659eee4467",
+      "availability": "Reference only"
+    },
+    {
+      "name": "Dagger+2",
+      "guid": "c224470945ddf4d49a191456303c3dc7",
+      "availability": "Reference only"
+    },
+    {
+      "name": "Dart",
+      "guid": "4fd5b12327964f74eae8cd62910dd518",
+      "availability": "Reference only"
+    },
+    {
+      "name": "DruidicFocus",
+      "guid": "518483ab9093af04d97387aefd0bad2a",
+      "availability": "Reference only"
+    },
+    {
+      "name": "Drum",
+      "guid": "f6b79ccc298573e4caea720500413ba9",
+      "availability": "Reference only"
+    },
+    {
+      "name": "Dulcimer",
+      "guid": "ad8eb86975799194484f155efe32b455",
+      "availability": "Reference only"
+    },
+    {
+      "name": "DustOfDisappearance",
+      "guid": "eb28b598f420f504ca3363c916043cda",
+      "availability": "Reference only"
+    },
+    {
+      "name": "DwarfBread",
+      "guid": "8a1ff2ecc9ea2b24dbdcc40d9ab80c1b",
+      "availability": "Reference only"
+    },
+    {
+      "name": "Dwarven_Plate",
+      "guid": "0565960734f09e1479e7de29d8149d64",
+      "availability": "Reference only"
+    },
+    {
+      "name": "DwarvenWarDrums",
+      "guid": "d23b9ed52419d604f855f5ddee638600",
+      "availability": "Reference only"
+    },
+    {
+      "name": "EarlyBird",
+      "guid": "462a11cca90999441bdbad68758d30a2",
+      "availability": "Reference only"
+    },
+    {
+      "name": "ElvenChain",
+      "guid": "0f07e4fa0b5cd3a44a97424255da2fb2",
+      "availability": "Reference only"
+    },
+    {
+      "name": "ElvenThinblade+1",
+      "guid": "09bb019a164529746b55c444c590d3d9",
+      "availability": "Reference only"
+    },
+    {
+      "name": "EnchantingTool",
+      "guid": "2c890151b586b0146a0296be9b1dd5de",
+      "availability": "Reference only"
+    },
+    {
+      "name": "EndlessQuiver",
+      "guid": "bfaf8284a5eb39546867582e0a180c04",
+      "availability": "Reference only"
+    },
+    {
+      "name": "EverlastingTorch",
+      "guid": "9054bda7174a1944194f8569463cf2df",
+      "availability": "Reference only"
+    },
+    {
+      "name": "Flute",
+      "guid": "66eb201b0e459134d8ce4050a53d5393",
+      "availability": "Reference only"
+    },
+    {
+      "name": "FluteOfRespite",
+      "guid": "e59c364d36281434b94e7b4cce6690ce",
+      "availability": "Reference only"
+    },
+    {
+      "name": "Food_Ration",
+      "guid": "59973b7c0f7bd2f4089ec4406628b941",
+      "availability": "Reference only"
+    },
+    {
+      "name": "Food_Ration_Foraged",
+      "guid": "034951c885e2a014dbed58e334d27967",
+      "availability": "Reference only"
+    },
+    {
+      "name": "GauntletsOfOgrePower",
+      "guid": "0dd547fef0b32a84690f5a3d52d371bd",
+      "availability": "Reference only"
+    },
+    {
+      "name": "GemOfSeeing",
+      "guid": "ecfe9a823c1f93b40ad9246d83f92f70",
+      "availability": "Reference only"
+    },
+    {
+      "name": "GlovesOfMissileSnaring",
+      "guid": "48e7d3bc52b6b744987ee26d0107f558",
+      "availability": "Reference only"
+    },
+    {
+      "name": "Greataxe",
+      "guid": "f5f24f61e9777684d8507f438660300a",
+      "availability": "Reference only"
+    },
+    {
+      "name": "Greataxe+1",
+      "guid": "8e3a563008ed3dc47af4aec9b79c6aff",
+      "availability": "Reference only"
+    },
+    {
+      "name": "Greataxe+2",
+      "guid": "0477c4bebe9d44f4d91fec239e4fd371",
+      "availability": "Reference only"
+    },
+    {
+      "name": "Greatsword",
+      "guid": "f8a7ceac8de8c1a4497b55c8b8bd1de6",
+      "availability": "Reference only"
+    },
+    {
+      "name": "Greatsword+1",
+      "guid": "625562662a9dfed498a5409a3be8f149",
+      "availability": "Reference only"
+    },
+    {
+      "name": "Greatsword+2",
+      "guid": "d1e00a59d6ca0b34ea796736caad7035",
+      "availability": "Reference only"
+    },
+    {
+      "name": "GreenmageArmor",
+      "guid": "af66d467009328349a9a407b1666d19b",
+      "availability": "Reference only"
+    },
+    {
+      "name": "HalfPlate",
+      "guid": "f9e3efa11a2605b418144ca32808ca44",
+      "availability": "Reference only"
+    },
+    {
+      "name": "HalfPlate+1",
+      "guid": "04465d122ec83904fbf030c8fb8abfda",
+      "availability": "Reference only"
+    },
+    {
+      "name": "HalfPlate+2",
+      "guid": "a3d51e9a27651724ea964b2923826587",
+      "availability": "Reference only"
+    },
+    {
+      "name": "Handaxe",
+      "guid": "cc2d5d4cf149d5e40b13533e43dc193e",
+      "availability": "Reference only"
+    },
+    {
+      "name": "Handaxe+1",
+      "guid": "d9db32041dd4e25419695d267636e3e0",
+      "availability": "Reference only"
+    },
+    {
+      "name": "Handaxe+2",
+      "guid": "f272497ea8bf2464c8dc081ed0df1952",
+      "availability": "Reference only"
+    },
+    {
+      "name": "HeadbandOfIntellect",
+      "guid": "a6c0768bc63a0594eb27092429949f5e",
+      "availability": "Reference only"
+    },
+    {
+      "name": "HeavyCrossbow",
+      "guid": "8de3995cbb4970243bee6a479f8d67cd",
+      "availability": "Reference only"
+    },
+    {
+      "name": "HeavyCrossbow+1",
+      "guid": "af56508cb78de574daf0671fb6c820d4",
+      "availability": "Reference only"
+    },
+    {
+      "name": "HeavyCrossbow+2",
+      "guid": "95230786dda0a654c97871ea4ae6f8df",
+      "availability": "Reference only"
+    },
+    {
+      "name": "HelmOfComprehendingLanguages",
+      "guid": "1aded96fb777fe74bbeddda213dd3bc2",
+      "availability": "Reference only"
+    },
+    {
+      "name": "HerbalismKit",
+      "guid": "074f1654b516bab49b8cf7bd96ecfe9e",
+      "availability": "Reference only"
+    },
+    {
+      "name": "HideArmor",
+      "guid": "616ebbff412a0374bbacfd9bf7f87317",
+      "availability": "Reference only"
+    },
+    {
+      "name": "HideArmor_plus_one",
+      "guid": "446598b467a412b42a78b1ab2a083551",
+      "availability": "Reference only"
+    },
+    {
+      "name": "HideArmor_plus_two",
+      "guid": "1d8f516b18668d849a398bdb2d49f2ac",
+      "availability": "Reference only"
+    },
+    {
+      "name": "HolySymbolAmulet",
+      "guid": "8c3c56e926a899447abdff0c6fee3ff3",
+      "availability": "Reference only"
+    },
+    {
+      "name": "HolySymbolBelt",
+      "guid": "e596afb7cb62cf049a9ecc2f171233a8",
+      "availability": "Reference only"
+    },
+    {
+      "name": "HolySymbolCape",
+      "guid": "cf6a4d4d0f153704ca4168641322da9f",
+      "availability": "Reference only"
+    },
+    {
+      "name": "HolySymbolCrown",
+      "guid": "81ab33a4033da5b4dbb93991e4a4e555",
+      "availability": "Reference only"
+    },
+    {
+      "name": "Horn",
+      "guid": "db4461c9e2b5f1a438ed8ab910a9bc83",
+      "availability": "Reference only"
+    },
+    {
+      "name": "HornOfBlasting",
+      "guid": "c78c577570a72964e8ecb4668b6e5d22",
+      "availability": "Reference only"
+    },
+    {
+      "name": "Ingredient_AbyssMoss",
+      "guid": "b066ff3c236988e4a9520cf44b555395",
+      "availability": "Reference only"
+    },
+    {
+      "name": "Ingredient_Acid",
+      "guid": "bd7e07506aad3a244807052e95004020",
+      "availability": "Reference only"
+    },
+    {
+      "name": "Ingredient_AngryViolet",
+      "guid": "0ea316a14e9d7d344a648184b7b09af0",
+      "availability": "Reference only"
+    },
+    {
+      "name": "Ingredient_BloodDaffodil",
+      "guid": "7d3fe4ee8c57f7f45bbc5be4e279b115",
+      "availability": "Reference only"
+    },
+    {
+      "name": "Ingredient_BrimstoneViperPoisonGland",
+      "guid": "e8a3fe9dafdb018488a800baac4304f7",
+      "availability": "Reference only"
+    },
+    {
+      "name": "Ingredient_BrimstoneViperScales",
+      "guid": "9c0c994974528ee4c8a0c3d55ebb26fb",
+      "availability": "Reference only"
+    },
+    {
+      "name": "Ingredient_DeepRootLichen",
+      "guid": "95b954de7fac7c94b8a5888e53c3097b",
+      "availability": "Reference only"
+    },
+    {
+      "name": "Ingredient_DireWolf_Pelt",
+      "guid": "b11fb659733a86d4389b6fab47e5c90f",
+      "availability": "Reference only"
+    },
+    {
+      "name": "Ingredient_Dragonrose",
+      "guid": "e6aefc7519b006e489091c77fbca530c",
+      "availability": "Reference only"
+    },
+    {
+      "name": "Ingredient_DwarvenPrimrose",
+      "guid": "48e03ca4a5f3b8a47bcb385a8d6e3b22",
+      "availability": "Reference only"
+    },
+    {
+      "name": "Ingredient_Emperorseye",
+      "guid": "83578c84a3ecf00499e4aae6d314961e",
+      "availability": "Reference only"
+    },
+    {
+      "name": "Ingredient_Enchant_Blood_Gem",
+      "guid": "0f27a196381f80b488b8858d26415704",
+      "availability": "Reference only"
+    },
+    {
+      "name": "Ingredient_Enchant_Blood_Of_Solasta",
+      "guid": "f139a17731fb4a94b9405e1869606d86",
+      "availability": "Reference only"
+    },
+    {
+      "name": "Ingredient_Enchant_Cloud_Diamond",
+      "guid": "0628b557ed40b7c448824b81c07a93bc",
+      "availability": "Reference only"
+    },
+    {
+      "name": "Ingredient_Enchant_Crystal_Of_Winter",
+      "guid": "349532dfea26d5a42b43427baab99160",
+      "availability": "Reference only"
+    },
+    {
+      "name": "Ingredient_Enchant_Diamond_Of_Elai",
+      "guid": "9257ab496a5d1394890a9b142eb89397",
+      "availability": "Reference only"
+    },
+    {
+      "name": "Ingredient_Enchant_Doom_Gem",
+      "guid": "be248d03cbf6a8b4c9fee004c058e9f6",
+      "availability": "Reference only"
+    },
+    {
+      "name": "Ingredient_Enchant_Heartstone",
+      "guid": "c7e4bf02a2980cc40b824c07c82abe2b",
+      "availability": "Reference only"
+    },
+    {
+      "name": "Ingredient_Enchant_LifeStone",
+      "guid": "fe44147b00fe32445bdc2bb69579a39b",
+      "availability": "Reference only"
+    },
+    {
+      "name": "Ingredient_Enchant_Medusa_Coral",
+      "guid": "938f014028419994d8f33964bcb6d9fa",
+      "availability": "Reference only"
+    },
+    {
+      "name": "Ingredient_Enchant_MithralStone",
+      "guid": "e0d9029154ac2a14c89ad240597b4ac0",
+      "availability": "Reference only"
+    },
+    {
+      "name": "Ingredient_Enchant_Oil_Of_Acuteness",
+      "guid": "ad0a6236d6ce53344b534dd9c1cdcc00",
+      "availability": "Reference only"
+    },
+    {
+      "name": "Ingredient_Enchant_PrimordialCrystal",
+      "guid": "5273cd5f02392004c952d7b7bd6257db",
+      "availability": "Reference only"
+    },
+    {
+      "name": "Ingredient_Enchant_PurpleAmber",
+      "guid": "5e85e553c21339546b360ac82961dfab",
+      "availability": "Reference only"
+    },
+    {
+      "name": "Ingredient_Enchant_RiverEmerald",
+      "guid": "7858849b8df8d5d438f06743ab205622",
+      "availability": "Reference only"
+    },
+    {
+      "name": "Ingredient_Enchant_Shard_Of_Fire",
+      "guid": "0d3bff297f3e0264ebad85cd3bdfaf65",
+      "availability": "Reference only"
+    },
+    {
+      "name": "Ingredient_Enchant_Shard_Of_Ice",
+      "guid": "75fae984d7b2a05419c5681b5c4a7415",
+      "availability": "Reference only"
+    },
+    {
+      "name": "Ingredient_Enchant_Shard_Of_Ice_Minor",
+      "guid": "1dfa744ba030c744c92e60d6d9576dfa",
+      "availability": "Reference only"
+    },
+    {
+      "name": "Ingredient_Enchant_Slavestone",
+      "guid": "b9c2c46851e33f04184235fed2db6dc3",
+      "availability": "Reference only"
+    },
+    {
+      "name": "Ingredient_Enchant_Soul_Gem",
+      "guid": "21ac94fc3ec649b4ba9b6a8bc46b4c77",
+      "availability": "Reference only"
+    },
+    {
+      "name": "Ingredient_Enchant_SpiderQueen_Venom",
+      "guid": "d4837cc6a3c181142b498c3011ae5e8b",
+      "availability": "Reference only"
+    },
+    {
+      "name": "Ingredient_Enchant_Stardust",
+      "guid": "663984af5fefd934c990dd856d28fda2",
+      "availability": "Reference only"
+    },
+    {
+      "name": "Ingredient_Enchant_SwampOpal",
+      "guid": "ae4b9f7455cfe3c42add07fe46334d16",
+      "availability": "Reference only"
+    },
+    {
+      "name": "Ingredient_Enchant_TearOfTirmar",
+      "guid": "0bc1f451ed2b00642b6027dc212fddd4",
+      "availability": "Reference only"
+    },
+    {
+      "name": "Ingredient_Enchant_TrollHeart",
+      "guid": "81af6b3ca1292564a8e9138572b44b81",
+      "availability": "Reference only"
+    },
+    {
+      "name": "Ingredient_GallivanAmaranth",
+      "guid": "be5e78503dbad8d488b327ca8cd342ba",
+      "availability": "Reference only"
+    },
+    {
+      "name": "Ingredient_GoblinHairFungus",
+      "guid": "80cf95eb060947a4eadc3aa64dcd59c2",
+      "availability": "Reference only"
+    },
+    {
+      "name": "Ingredient_Magnesium",
+      "guid": "d1429eb37322a9141b93c6d4aef14376",
+      "availability": "Reference only"
+    },
+    {
+      "name": "Ingredient_Moonflower",
+      "guid": "11b9d6eabd26bbd46a5c027c009fa2fa",
+      "availability": "Reference only"
+    },
+    {
+      "name": "Ingredient_Projectile_Parts",
+      "guid": "1d2354616922cfd4484960a2ab0affc1",
+      "availability": "Reference only"
+    },
+    {
+      "name": "Ingredient_QueenIvy",
+      "guid": "01f1fc63a54edfb489a833466920c266",
+      "availability": "Reference only"
+    },
+    {
+      "name": "Ingredient_RefinedOil",
+      "guid": "cd3fc4d6eb31a454d8e213653c4970d7",
+      "availability": "Reference only"
+    },
+    {
+      "name": "Ingredient_Serpentinite",
+      "guid": "6704bce3d2425b24ebe65ce9c668748a",
+      "availability": "Reference only"
+    },
+    {
+      "name": "Ingredient_Skarn",
+      "guid": "e97f0c5417a96c3439e8aaf66a58d342",
+      "availability": "Reference only"
+    },
+    {
+      "name": "Ingredient_Sorak_Poison_Spine",
+      "guid": "722f1d60a6f3c7c4b981471769b15721",
+      "availability": "Reference only"
+    },
+    {
+      "name": "Ingredient_StormHeather",
+      "guid": "a2365d0b9d4abfd4aba0f048b78c15ff",
+      "availability": "Reference only"
+    },
+    {
+      "name": "Ingredient_TrollAcanthus",
+      "guid": "0e10275170f3d184eb54ff094f889077",
+      "availability": "Reference only"
+    },
+    {
+      "name": "Javelin",
+      "guid": "b4580025f1f488a489f151cc9ae45118",
+      "availability": "Reference only"
+    },
+    {
+      "name": "Javelin+1",
+      "guid": "d7c29d60c61bf9141902e53f9149c6a5",
+      "availability": "Reference only"
+    },
+    {
+      "name": "Javelin+2",
+      "guid": "161cf70707a38974689298e8c47cfdba",
+      "availability": "Reference only"
+    },
+    {
+      "name": "Leather",
+      "guid": "3eb1973bc4b1dac46b8814ab902e523a",
+      "availability": "Reference only"
+    },
+    {
+      "name": "LeatherArmor+1",
+      "guid": "12dbe40621f03d4409d59a514b1189dd",
+      "availability": "Reference only"
+    },
+    {
+      "name": "LeatherArmor+2",
+      "guid": "09861a204fe78b7478aece43977b5500",
+      "availability": "Reference only"
+    },
+    {
+      "name": "LeatherDruid",
+      "guid": "35cc1b0e7bc264d42a1ab5eb4329166a",
+      "availability": "Reference only"
+    },
+    {
+      "name": "LightCrossbow",
+      "guid": "84f6376eb9753124298bb9cceafe3da7",
+      "availability": "Reference only"
+    },
+    {
+      "name": "LightCrossbow+1",
+      "guid": "ef98241fbd8386f4e836a5639ad69067",
+      "availability": "Reference only"
+    },
+    {
+      "name": "LightCrossbow+2",
+      "guid": "92d8db7672b7ce14f917ac55e93c78e6",
+      "availability": "Reference only"
+    },
+    {
+      "name": "LoadedDice",
+      "guid": "10b7fb176aed83845a00ba58e2da82a9",
+      "availability": "Reference only"
+    },
+    {
+      "name": "Longbow",
+      "guid": "8e188e12f1f0daa40a78a6cd72b030e4",
+      "availability": "Reference only"
+    },
+    {
+      "name": "Longbow+1",
+      "guid": "4920e9b8158ff4f40af0c8328490aa98",
+      "availability": "Reference only"
+    },
+    {
+      "name": "Longbow+2",
+      "guid": "6a0ed1279b18f7641bcc98a4b275b237",
+      "availability": "Reference only"
+    },
+    {
+      "name": "Longsword",
+      "guid": "3f0e49932d0ebf444a5039c5df05a02d",
+      "availability": "Reference only"
+    },
+    {
+      "name": "Longsword+1",
+      "guid": "b666bb2f12d1f15439fa61f3cfd9cc31",
+      "availability": "Reference only"
+    },
+    {
+      "name": "Longsword+2",
+      "guid": "d579aefc31c24434e9d53e702276e8fd",
+      "availability": "Reference only"
+    },
+    {
+      "name": "Lute",
+      "guid": "bf3245124743f6340804f14ffb022fa1",
+      "availability": "Reference only"
+    },
+    {
+      "name": "Mace",
+      "guid": "639725eb1a28ef242851668eb3d5b2e7",
+      "availability": "Reference only"
+    },
+    {
+      "name": "Mace+1",
+      "guid": "7da2be9a039070f4da81f9bc07dbd387",
+      "availability": "Reference only"
+    },
+    {
+      "name": "Mace+2",
+      "guid": "82aea6e6379ee7744bce8200281727f2",
+      "availability": "Reference only"
+    },
+    {
+      "name": "MantleOfSpellResistance",
+      "guid": "7b7085e21b0ebfc40887480b8b57040f",
+      "availability": "Reference only"
+    },
+    {
+      "name": "Manual_Of_Bodily_Health",
+      "guid": "5513b23d1ad926e439a6104306637750",
+      "availability": "Reference only"
+    },
+    {
+      "name": "Manual_Of_Gainful_Exercise",
+      "guid": "4b7141621a7307343be1e7e52bab107c",
+      "availability": "Reference only"
+    },
+    {
+      "name": "Manual_Of_Quickness_of_Action",
+      "guid": "7d55a8d368982d045b492a83a71d82d2",
+      "availability": "Reference only"
+    },
+    {
+      "name": "Maul",
+      "guid": "0b6e83a1958b06e46a5c5159a82aea9a",
+      "availability": "Reference only"
+    },
+    {
+      "name": "Maul+1",
+      "guid": "f23ce5573eb58154d846365ca68df002",
+      "availability": "Reference only"
+    },
+    {
+      "name": "Maul+2",
+      "guid": "6524a590f9927a344b7ce0826e2f32f1",
+      "availability": "Reference only"
+    },
+    {
+      "name": "MonkGauntlet+1",
+      "guid": "ada62b8f68d16b446b76c4761f7e584f",
+      "availability": "Reference only"
+    },
+    {
+      "name": "MonkGauntlet+2",
+      "guid": "ec5fa30f98734654c86d61c85d193fb3",
+      "availability": "Reference only"
+    },
+    {
+      "name": "Morningstar",
+      "guid": "d99766c4fc8941f4fb0c26038895fdea",
+      "availability": "Reference only"
+    },
+    {
+      "name": "Morningstar+1",
+      "guid": "765d5d65a4025534a8877141b7710242",
+      "availability": "Reference only"
+    },
+    {
+      "name": "Morningstar+2",
+      "guid": "b427333d9aefffd4ea5f682e378e43b8",
+      "availability": "Reference only"
+    },
+    {
+      "name": "NecklaceOfFireballs",
+      "guid": "2532888b20611b3489a4bc5ce3873bff",
+      "availability": "Reference only"
+    },
+    {
+      "name": "NecklaceOfGrounding",
+      "guid": "c4bf8382f61ef72479d9e7f986debaa4",
+      "availability": "Reference only"
+    },
+    {
+      "name": "OilOfSharpness",
+      "guid": "69383205ae73dc545b5e899f688c7ea5",
+      "availability": "Reference only"
+    },
+    {
+      "name": "OneRing",
+      "guid": "58893a93f1a2cbd438038debb015fc75",
+      "availability": "Reference only"
+    },
+    {
+      "name": "PenitentBelt",
+      "guid": "86163b5b43f3a2e4795f67259a0cce8d",
+      "availability": "Reference only"
+    },
+    {
+      "name": "PeriaptOfHealth",
+      "guid": "74c91de0ae70da148b8cf14f04c39fd3",
+      "availability": "Reference only"
+    },
+    {
+      "name": "PeriaptOfProofAgainstPoison",
+      "guid": "35987d701982a9e489860dad739a4eed",
+      "availability": "Reference only"
+    },
+    {
+      "name": "PeriaptOfTheMasterEnchanter",
+      "guid": "d666948e1ef633144a0d089a7c53bdfa",
+      "availability": "Reference only"
+    },
+    {
+      "name": "PickupQuest_Item_MagisterAmulet",
+      "guid": "1096be3101057384d875222fe36ffafa",
+      "availability": "Reference only"
+    },
+    {
+      "name": "PipesOfHaunting",
+      "guid": "8a003329450dd824fb3b3788389c31d8",
+      "availability": "Reference only"
+    },
+    {
+      "name": "Plate",
+      "guid": "c235e621241816a4e8648d5fad95ad68",
+      "availability": "Reference only"
+    },
+    {
+      "name": "Plate+1",
+      "guid": "0a008a6a0492c404c9ba07d8cbcf8815",
+      "availability": "Reference only"
+    },
+    {
+      "name": "Plate+2",
+      "guid": "b6184eeb73a87be4ab9a876b9526c017",
+      "availability": "Reference only"
+    },
+    {
+      "name": "Poison_Basic",
+      "guid": "b5b96717da1f5114abfa3b097bc1db7d",
+      "availability": "Reference only"
+    },
+    {
+      "name": "Poison_DarkStab",
+      "guid": "95fcc2bc8e27b504d956e668caf7a330",
+      "availability": "Reference only"
+    },
+    {
+      "name": "PoisonersKit",
+      "guid": "baf065854a7ae414fbb415d7b3d88fec",
+      "availability": "Reference only"
+    },
+    {
+      "name": "Potion_Antitoxin",
+      "guid": "dec4d1e55662531448c0ce56861e0fa3",
+      "availability": "Reference only"
+    },
+    {
+      "name": "PotionOfClimbing",
+      "guid": "8c1d285b1b0cb7a49bd41fe193d54620",
+      "availability": "Reference only"
+    },
+    {
+      "name": "PotionOfComprehendLanguages",
+      "guid": "383788b95771f2a429d5265af012fc99",
+      "availability": "Reference only"
+    },
+    {
+      "name": "PotionOfFlying",
+      "guid": "326edcb0b7d62c945a6b019a51e74b42",
+      "availability": "Reference only"
+    },
+    {
+      "name": "PotionOfGiantStrengthCloud",
+      "guid": "2468a7c703c47f442925579c5ef8de83",
+      "availability": "Reference only"
+    },
+    {
+      "name": "PotionOfGiantStrengthFire",
+      "guid": "b25e1731ffb23954b947429ffe909020",
+      "availability": "Reference only"
+    },
+    {
+      "name": "PotionOfGiantStrengthFrost",
+      "guid": "b820244810c0a874b9164282133c69eb",
+      "availability": "Reference only"
+    },
+    {
+      "name": "PotionOfGiantStrengthHill",
+      "guid": "a6d6ad10a14b9504bb684d0bfe1f4b13",
+      "availability": "Reference only"
+    },
+    {
+      "name": "PotionOfGreaterHealing",
+      "guid": "cf9b569943609d048a6a0d1843e861d0",
+      "availability": "Reference only"
+    },
+    {
+      "name": "PotionOfHealing",
+      "guid": "5afaa2c317ec2374fab78be504014255",
+      "availability": "Reference only"
+    },
+    {
+      "name": "PotionOfHeroism",
+      "guid": "607d6eb133deaf842b3addf6c289340c",
+      "availability": "Reference only"
+    },
+    {
+      "name": "PotionOfInvisibility",
+      "guid": "9f3974b2b1468d242af51b8bd8a28420",
+      "availability": "Reference only"
+    },
+    {
+      "name": "PotionOfSpeed",
+      "guid": "d835c99336e337b49b4f9ea802553012",
+      "availability": "Reference only"
+    },
+    {
+      "name": "PotionOfSuperiorHealing",
+      "guid": "0b66baca2c0c01441a65465be8179ee2",
+      "availability": "Reference only"
+    },
+    {
+      "name": "PotionRemedy",
+      "guid": "1ac685f6f87c5c247ad4332f6b4d08b7",
+      "availability": "Reference only"
+    },
+    {
+      "name": "Primed Battleaxe",
+      "guid": "f97fdb4e5c2b1f043bc1f465e8a0b4a0",
+      "availability": "Reference only"
+    },
+    {
+      "name": "Primed Breastplate",
+      "guid": "1f94fb24c81d1c5449ef6aedeacbea84",
+      "availability": "Reference only"
+    },
+    {
+      "name": "Primed ChainMail",
+      "guid": "520c9799bbf64c04ab98408d8e14ff32",
+      "availability": "Reference only"
+    },
+    {
+      "name": "Primed ChainShirt",
+      "guid": "b0fb4b95b6cb56b4688f4e1f9aac72f9",
+      "availability": "Reference only"
+    },
+    {
+      "name": "Primed Dagger",
+      "guid": "6b3401851b033f74088e7977f516d55b",
+      "availability": "Reference only"
+    },
+    {
+      "name": "Primed Gauntlet",
+      "guid": "51acb92856627d6409c7da52009bdb2d",
+      "availability": "Reference only"
+    },
+    {
+      "name": "Primed Greataxe",
+      "guid": "533cb019e7b95e04eb6612feb99d9fb0",
+      "availability": "Reference only"
+    },
+    {
+      "name": "Primed Greatsword",
+      "guid": "95fd3320cac9907409e3b52ac4b2e0c7",
+      "availability": "Reference only"
+    },
+    {
+      "name": "Primed HalfPlate",
+      "guid": "d118f62359ad9fe45a127151a35a9a0f",
+      "availability": "Reference only"
+    },
+    {
+      "name": "Primed Leather Armor",
+      "guid": "1c84d3c251d7ff04e901b0450dabaab8",
+      "availability": "Reference only"
+    },
+    {
+      "name": "Primed Longbow",
+      "guid": "839150e1152e05b419f3af108aa9fcd7",
+      "availability": "Reference only"
+    },
+    {
+      "name": "Primed Mace",
+      "guid": "ec264d1ff88a6454bb25187ee2e77a54",
+      "availability": "Reference only"
+    },
+    {
+      "name": "Primed Morningstar",
+      "guid": "023e71e4f8fb4284da68a6fd6d011bcc",
+      "availability": "Reference only"
+    },
+    {
+      "name": "Primed Plate",
+      "guid": "52acc8997c4a38f438d2b87af0ec6872",
+      "availability": "Reference only"
+    },
+    {
+      "name": "Primed Rapier",
+      "guid": "94ee848dc03df8f48a7e2dbe41bc419e",
+      "availability": "Reference only"
+    },
+    {
+      "name": "Primed ScaleMail",
+      "guid": "0e6f613ab318293469a43b8310e5021a",
+      "availability": "Reference only"
+    },
+    {
+      "name": "Primed Scimitar",
+      "guid": "f905b0c4355525d44a49c9af95b3ba76",
+      "availability": "Reference only"
+    },
+    {
+      "name": "Primed Shield",
+      "guid": "305cd075cb8e6564d9d7d35455a0fe2f",
+      "availability": "Reference only"
+    },
+    {
+      "name": "Primed Shortbow",
+      "guid": "f1cfe01f030799e43b4c096dc16635d8",
+      "availability": "Reference only"
+    },
+    {
+      "name": "Primed Shortsword",
+      "guid": "1ebe57945830a054d81b17695baff2e6",
+      "availability": "Reference only"
+    },
+    {
+      "name": "Primed_Handaxe",
+      "guid": "aa632c96ee8568742989383ac9c5780f",
+      "availability": "Reference only"
+    },
+    {
+      "name": "Primed_HeavyCrossbow",
+      "guid": "388c95a2bb017954a87c2085695a9092",
+      "availability": "Reference only"
+    },
+    {
+      "name": "Primed_HideArmor",
+      "guid": "26f096e4569de0043a8981dc55b816cb",
+      "availability": "Reference only"
+    },
+    {
+      "name": "Primed_Javelin",
+      "guid": "0c359f123e79a9449a6c4aef0124201a",
+      "availability": "Reference only"
+    },
+    {
+      "name": "Primed_LeatherDruid",
+      "guid": "7cb9c20796c527243b1d5f4d01090124",
+      "availability": "Reference only"
+    },
+    {
+      "name": "Primed_LightCrossbow",
+      "guid": "e5c25c691d4b13e479dc84f3833edc6f",
+      "availability": "Reference only"
+    },
+    {
+      "name": "Primed_Longsword",
+      "guid": "fedb8a0303ddee5418483cd9eaa8fb3f",
+      "availability": "Reference only"
+    },
+    {
+      "name": "Primed_Maul",
+      "guid": "5042ab5ffb17bc84cb37cca3bbfd107d",
+      "availability": "Reference only"
+    },
+    {
+      "name": "Primed_Quarterstaff",
+      "guid": "6df3f1589e4164b489c28b0f50c1ae9d",
+      "availability": "Reference only"
+    },
+    {
+      "name": "Primed_Spear",
+      "guid": "8037e153bcdba5b438868c0e86b2628a",
+      "availability": "Reference only"
+    },
+    {
+      "name": "Primed_StuddedLeather",
+      "guid": "ebfd5336909706d40885f64f8a22aa87",
+      "availability": "Reference only"
+    },
+    {
+      "name": "Primed_Warhammer",
+      "guid": "e492559642e89ae43a31931a27ff2ce1",
+      "availability": "Reference only"
+    },
+    {
+      "name": "PrimedRing",
+      "guid": "50e54915f8a5a3341ac5d7b6f7fbbb5c",
+      "availability": "Reference only"
+    },
+    {
+      "name": "PrimedScepter",
+      "guid": "c6b12f54a9190a249ae7ea49c18fbc5a",
+      "availability": "Reference only"
+    },
+    {
+      "name": "PrimedWand",
+      "guid": "ee80029f12ca82b4b8da1bf97994681c",
+      "availability": "Reference only"
+    },
+    {
+      "name": "Quarterstaff",
+      "guid": "e02fa6fe6682b034ea74a6c48c9ee134",
+      "availability": "Reference only"
+    },
+    {
+      "name": "Quarterstaff+1",
+      "guid": "a5d5caa1f56066e49970b83429c11e94",
+      "availability": "Reference only"
+    },
+    {
+      "name": "Quarterstaff+2",
+      "guid": "08badee677dcee24cab3aff4fccba39e",
+      "availability": "Reference only"
+    },
+    {
+      "name": "Rapier",
+      "guid": "ed13ff01b4757f148b8d5d23840cf4b8",
+      "availability": "Reference only"
+    },
+    {
+      "name": "Rapier+1",
+      "guid": "8d13d881b59466e46bbceb0ec5611358",
+      "availability": "Reference only"
+    },
+    {
+      "name": "Rapier+2",
+      "guid": "638cee328977a7c4b93233f23986a278",
+      "availability": "Reference only"
+    },
+    {
+      "name": "RestorativeOintment",
+      "guid": "97987a31b6e74b94b8dbd6f9d59f9716",
+      "availability": "Reference only"
+    },
+    {
+      "name": "RingDarkvision",
+      "guid": "fc4039e5726aaec4eae60b774c327ce7",
+      "availability": "Reference only"
+    },
+    {
+      "name": "RingDetectInvisible",
+      "guid": "2d1635ce30ec18043b71e8d6e77ad8bf",
+      "availability": "Reference only"
+    },
+    {
+      "name": "RingFeatherFalling",
+      "guid": "f50ad35d23fe20948a31a82c9aa724af",
+      "availability": "Reference only"
+    },
+    {
+      "name": "RingOfColdResistance",
+      "guid": "6cda8f7b8aa44014c99d34c79ccce9e1",
+      "availability": "Reference only"
+    },
+    {
+      "name": "RingOfFireResistance",
+      "guid": "66dbfd87ba28fa34a828a225eb29a19c",
+      "availability": "Reference only"
+    },
+    {
+      "name": "RingOfLanguages",
+      "guid": "419b27d2ddc93524f88f3e94176e4021",
+      "availability": "Reference only"
+    },
+    {
+      "name": "RingOfNecroticResistance",
+      "guid": "b1774858b44d79842942cf96ea3bd5be",
+      "availability": "Reference only"
+    },
+    {
+      "name": "RingOfPoisonResistance",
+      "guid": "595d93ba45ae672469317bf4f8417317",
+      "availability": "Reference only"
+    },
+    {
+      "name": "RingOfTheLightbringers",
+      "guid": "c225782501eb8514e963a3149158d568",
+      "availability": "Reference only"
+    },
+    {
+      "name": "RingProtection+1",
+      "guid": "4a51b5654f7506d48818645f3024d4ea",
+      "availability": "Reference only"
+    },
+    {
+      "name": "RingRegeneration",
+      "guid": "d2f0888d99622f04e82531172328e7b2",
+      "availability": "Reference only"
+    },
+    {
+      "name": "ScaleMail",
+      "guid": "c0c731016e162ca449b006881935a1cf",
+      "availability": "Reference only"
+    },
+    {
+      "name": "ScaleMail+1",
+      "guid": "c82d600fa7f58e0448d2c9237f45901b",
+      "availability": "Reference only"
+    },
+    {
+      "name": "ScaleMail+2",
+      "guid": "4a890fa775657be468fcccf7bed866e0",
+      "availability": "Reference only"
+    },
+    {
+      "name": "Scimitar",
+      "guid": "12289d60dd3a4144fa8308ffc2a6e80d",
+      "availability": "Reference only"
+    },
+    {
+      "name": "Scimitar+1",
+      "guid": "2dab06fc44d8e5147a5f89aef08ec8d0",
+      "availability": "Reference only"
+    },
+    {
+      "name": "Scimitar+2",
+      "guid": "6d7d555b1417e884a83c8a8d9c528741",
+      "availability": "Reference only"
+    },
+    {
+      "name": "ScrollAcidArrow",
+      "guid": "be13a35f728489e42950d5e1f211207f",
+      "availability": "Reference only"
+    },
+    {
+      "name": "ScrollAnimalFriendship",
+      "guid": "39b3bfd274fe6f048be647c2f6e292ea",
+      "availability": "Reference only"
+    },
+    {
+      "name": "ScrollBane",
+      "guid": "12caf2714e571e2429b429340f3db433",
+      "availability": "Reference only"
+    },
+    {
+      "name": "ScrollBanishment",
+      "guid": "a3fa37d897097e3499d04b3522d8b9af",
+      "availability": "Reference only"
+    },
+    {
+      "name": "ScrollBarkskin",
+      "guid": "ec270d0dfe3b62643a165735479b9cc4",
+      "availability": "Reference only"
+    },
+    {
+      "name": "ScrollBlackTentacles",
+      "guid": "2d1a43b3cff1dea41a9ed2023de35372",
+      "availability": "Reference only"
+    },
+    {
+      "name": "ScrollBladeBarrier",
+      "guid": "de0e4af73c6034f46a19c52a3aaf3c5b",
+      "availability": "Reference only"
+    },
+    {
+      "name": "ScrollBless",
+      "guid": "e53758827b2062f4d9a298d74256d7ab",
+      "availability": "Reference only"
+    },
+    {
+      "name": "ScrollBlight",
+      "guid": "5746509a01507354883efc86deeb71f4",
+      "availability": "Reference only"
+    },
+    {
+      "name": "ScrollBlindness",
+      "guid": "dc7d9fa04dbaa2e49b958bc35ec509db",
+      "availability": "Reference only"
+    },
+    {
+      "name": "ScrollBlur",
+      "guid": "42dce9d9c3789a54f964774d803a6630",
+      "availability": "Reference only"
+    },
+    {
+      "name": "ScrollBurningHands",
+      "guid": "5113cba42c953f64790aec094024c87e",
+      "availability": "Reference only"
+    },
+    {
+      "name": "ScrollChainLightning",
+      "guid": "3dee2a43c01021146ae40da8fe01d5a2",
+      "availability": "Reference only"
+    },
+    {
+      "name": "ScrollCharmPerson",
+      "guid": "604ad4231c86c9c4e9dc5775d9f58815",
+      "availability": "Reference only"
+    },
+    {
+      "name": "ScrollCircleOfDeath",
+      "guid": "e8c31ddcbe8bcb2439e336f7aaf46546",
+      "availability": "Reference only"
+    },
+    {
+      "name": "ScrollCloudKill",
+      "guid": "1e34c0c1d0ddff443834c3c4addd701c",
+      "availability": "Reference only"
+    },
+    {
+      "name": "ScrollColorSpray",
+      "guid": "72445827e6580b0489a60cf3d7fed593",
+      "availability": "Reference only"
+    },
+    {
+      "name": "ScrollComprehendLanguages",
+      "guid": "0554b2cd7e104534c891bf46126c9b3b",
+      "availability": "Reference only"
+    },
+    {
+      "name": "ScrollConeOfCold",
+      "guid": "42160397a78a2e346be44bbd8aee1114",
+      "availability": "Reference only"
+    },
+    {
+      "name": "ScrollConfusion",
+      "guid": "0cf6dc87c3278304eb76b4b43152b993",
+      "availability": "Reference only"
+    },
+    {
+      "name": "ScrollConjureAnimals",
+      "guid": "89306badba788b74da2dd2284521aaec",
+      "availability": "Reference only"
+    },
+    {
+      "name": "ScrollConjureElemental",
+      "guid": "0642940473c4baa4bb38f268f2c2e956",
+      "availability": "Reference only"
+    },
+    {
+      "name": "ScrollConjureFey",
+      "guid": "623a179a3091d4446aebc5d1a7f9f705",
+      "availability": "Reference only"
+    },
+    {
+      "name": "ScrollConjureMinorElementals",
+      "guid": "524614b193969d841a7cc8d577a26caa",
+      "availability": "Reference only"
+    },
+    {
+      "name": "ScrollContagion",
+      "guid": "5906dbaa44ac16c47954f28425a847c4",
+      "availability": "Reference only"
+    },
+    {
+      "name": "ScrollCounterspell",
+      "guid": "dc527f2042df22a4e95caa97af02175d",
+      "availability": "Reference only"
+    },
+    {
+      "name": "ScrollCureWounds",
+      "guid": "c11582501e7be5c4aae745008bf0b4e8",
+      "availability": "Reference only"
+    },
+    {
+      "name": "ScrollDarkness",
+      "guid": "a0d6d7e9f77a1f140bf132324946f28a",
+      "availability": "Reference only"
+    },
+    {
+      "name": "ScrollDarkvision",
+      "guid": "b075fac0bb75aa94e996fcd5868b370a",
+      "availability": "Reference only"
+    },
+    {
+      "name": "ScrollDaylight",
+      "guid": "46d51e89751fc0f4f9b6c49fe33c6c2b",
+      "availability": "Reference only"
+    },
+    {
+      "name": "ScrollDeathward",
+      "guid": "fcef4caefef98fd40b07fbc09c031f91",
+      "availability": "Reference only"
+    },
+    {
+      "name": "ScrollDetectEvilandGood",
+      "guid": "1ddf82044d7121c48b775cbbc7a7b116",
+      "availability": "Reference only"
+    },
+    {
+      "name": "ScrollDetectMagic",
+      "guid": "310603be831f9f54ab7e4ece1dcf2ea7",
+      "availability": "Reference only"
+    },
+    {
+      "name": "ScrollDetectPoisonAndDisease",
+      "guid": "222ea3efc185fc441a6c69af53a8b207",
+      "availability": "Reference only"
+    },
+    {
+      "name": "ScrollDimensionDoor",
+      "guid": "4588ebb6f67702648b12927f654dffaf",
+      "availability": "Reference only"
+    },
+    {
+      "name": "ScrollDisintegrate",
+      "guid": "706b3d6e1d649504194a00ef4fb256a5",
+      "availability": "Reference only"
+    },
+    {
+      "name": "ScrollDispelEvilAndGood",
+      "guid": "068a1117e91fcc748b2bc6d898978b03",
+      "availability": "Reference only"
+    },
+    {
+      "name": "ScrollDispelMagic",
+      "guid": "b4c6f0dea717fd84789f154f772cc540",
+      "availability": "Reference only"
+    },
+    {
+      "name": "ScrollDominatePerson",
+      "guid": "36396f3ea44e4564a9482101e128610e",
+      "availability": "Reference only"
+    },
+    {
+      "name": "ScrollDreadfulOmen",
+      "guid": "63029cf07c786ca4a8a107f0263e82c8",
+      "availability": "Reference only"
+    },
+    {
+      "name": "ScrollEntangle",
+      "guid": "d0c665135dc928843816ee66f3a9256e",
+      "availability": "Reference only"
+    },
+    {
+      "name": "ScrollExpeditiousRetreat",
+      "guid": "71bff2e464044c844803e7f865ac8ca7",
+      "availability": "Reference only"
+    },
+    {
+      "name": "ScrollEyeBite_Asleep",
+      "guid": "21eede55a8d7bbc4781b35389be73e30",
+      "availability": "Reference only"
+    },
+    {
+      "name": "ScrollFaerieFire",
+      "guid": "0b3c20e4cc222454583cad2267415099",
+      "availability": "Reference only"
+    },
+    {
+      "name": "ScrollFear",
+      "guid": "c8986f734ae38004da62ad47bc16bdb1",
+      "availability": "Reference only"
+    },
+    {
+      "name": "ScrollFeatherFall",
+      "guid": "a314624d43dc7cf4882098d7e7334597",
+      "availability": "Reference only"
+    },
+    {
+      "name": "ScrollFindTraps",
+      "guid": "ef7c5d0766d90d84c9136dfc4c290f3b",
+      "availability": "Reference only"
+    },
+    {
+      "name": "ScrollFireball",
+      "guid": "2ad557deb8c93284eac3916e7b808f84",
+      "availability": "Reference only"
+    },
+    {
+      "name": "ScrollFireShield",
+      "guid": "39202e73c96eb924990f2329f74d0098",
+      "availability": "Reference only"
+    },
+    {
+      "name": "ScrollFlameblade",
+      "guid": "d33d113d83dbf474a8caf4af62d7465b",
+      "availability": "Reference only"
+    },
+    {
+      "name": "ScrollFlameStrike",
+      "guid": "b55bd50cdabd66d4e9650a50a64f059f",
+      "availability": "Reference only"
+    },
+    {
+      "name": "ScrollFlamingSphere",
+      "guid": "358e4cf3fbaeb7747868a679f8b2433b",
+      "availability": "Reference only"
+    },
+    {
+      "name": "ScrollFly",
+      "guid": "ee195999a17fbeb499cc04a1b3218b53",
+      "availability": "Reference only"
+    },
+    {
+      "name": "ScrollFogCloud",
+      "guid": "bf14134eeccc22246bef874ec7771e00",
+      "availability": "Reference only"
+    },
+    {
+      "name": "ScrollFreedomOfMovement",
+      "guid": "aed2c2b18669262469531db3afe60cb6",
+      "availability": "Reference only"
+    },
+    {
+      "name": "ScrollFreezingSphere",
+      "guid": "7fbed3633971b0f4db1be7c232b5e1a4",
+      "availability": "Reference only"
+    },
+    {
+      "name": "ScrollGiantInsect",
+      "guid": "c889c4c55caca8047994ac70af57a289",
+      "availability": "Reference only"
+    },
+    {
+      "name": "ScrollGlobeOfInvulnerability",
+      "guid": "d511df2b9a0699c48b07f300cf8afd2f",
+      "availability": "Reference only"
+    },
+    {
+      "name": "ScrollGrease",
+      "guid": "e796f6bb2dfce474e870211bf2bc2e6d",
+      "availability": "Reference only"
+    },
+    {
+      "name": "ScrollGreaterInvisibility",
+      "guid": "229b37743e866bb49a35ddc68958768f",
+      "availability": "Reference only"
+    },
+    {
+      "name": "ScrollGreaterRestoration",
+      "guid": "ddaf136902e301d4a808d6425df6eab0",
+      "availability": "Reference only"
+    },
+    {
+      "name": "ScrollGuardianOfFaith",
+      "guid": "eda40120a1db9934489d9e6dd7f883b2",
+      "availability": "Reference only"
+    },
+    {
+      "name": "ScrollGuidingBolt",
+      "guid": "6c3c2030fca246b4fafa352154f136ac",
+      "availability": "Reference only"
+    },
+    {
+      "name": "ScrollHarm",
+      "guid": "ba3c79cc19a894b428b8e1665f6f266e",
+      "availability": "Reference only"
+    },
+    {
+      "name": "ScrollHaste",
+      "guid": "86282f21c767a9743be81fe51d2f72ba",
+      "availability": "Reference only"
+    },
+    {
+      "name": "ScrollHeal",
+      "guid": "c481b39a6fa15a04b9732c983d3239bd",
+      "availability": "Reference only"
+    },
+    {
+      "name": "ScrollHeroesFeast",
+      "guid": "ba69cec85e011804a80e990ffc364962",
+      "availability": "Reference only"
+    },
+    {
+      "name": "ScrollHideousLaughter",
+      "guid": "512dcbb67c4a4e6429e03a7e47b5d2fc",
+      "availability": "Reference only"
+    },
+    {
+      "name": "ScrollHilarity",
+      "guid": "d1cea12626763d647961f65e65feb5f2",
+      "availability": "Reference only"
+    },
+    {
+      "name": "ScrollHoldMonster",
+      "guid": "4543151359c3cb646a667238e4787aa0",
+      "availability": "Reference only"
+    },
+    {
+      "name": "ScrollHoldPerson",
+      "guid": "5d0414e5cba03d94e8579216d981087a",
+      "availability": "Reference only"
+    },
+    {
+      "name": "ScrollHypnoticPattern",
+      "guid": "408f96d7bdab7bd4a9e06705011d05c6",
+      "availability": "Reference only"
+    },
+    {
+      "name": "ScrollIceStorm",
+      "guid": "7269eea763f5a4d44951a17e8ae1e821",
+      "availability": "Reference only"
+    },
+    {
+      "name": "ScrollIdentify",
+      "guid": "0d401a88655da224193b17adeae3cd0a",
+      "availability": "Reference only"
+    },
+    {
+      "name": "ScrollInflictWounds",
+      "guid": "96ce1b2fdc288af4e89e1c5c893c4cbe",
+      "availability": "Reference only"
+    },
+    {
+      "name": "ScrollInsectPlague",
+      "guid": "97f8a21032f7c5044a4bf3a2aa50adbd",
+      "availability": "Reference only"
+    },
+    {
+      "name": "ScrollInvisibility",
+      "guid": "c4dd442dba7d9cd4fa9f781cb1093e25",
+      "availability": "Reference only"
+    },
+    {
+      "name": "ScrollJump",
+      "guid": "aa5fd0a402884c9409a2aa4a22e29d25",
+      "availability": "Reference only"
+    },
+    {
+      "name": "ScrollKit",
+      "guid": "64fe9d27d3e780844ba98ac656ec98a1",
+      "availability": "Reference only"
+    },
+    {
+      "name": "ScrollKnock",
+      "guid": "b1bd7cd1d7f3f5d45984586c794b7559",
+      "availability": "Reference only"
+    },
+    {
+      "name": "ScrollLesserRestoration",
+      "guid": "6303af2ee40a6c74ca25c490f9e2cacf",
+      "availability": "Reference only"
+    },
+    {
+      "name": "ScrollLevitate",
+      "guid": "9447a3c555b918942991a81e74cad739",
+      "availability": "Reference only"
+    },
+    {
+      "name": "ScrollLightningBolt",
+      "guid": "e39e752f283d2184bb33a569decab2dd",
+      "availability": "Reference only"
+    },
+    {
+      "name": "ScrollMageArmor",
+      "guid": "8f66ccb0c86021240a05b9bec3722dd5",
+      "availability": "Reference only"
+    },
+    {
+      "name": "ScrollMagicMissile",
+      "guid": "c26a0bda100bc9c4ba29026b06e827c5",
+      "availability": "Reference only"
+    },
+    {
+      "name": "ScrollMagicWeapon",
+      "guid": "0ec9c048d4685794b81f83edf83a34d7",
+      "availability": "Reference only"
+    },
+    {
+      "name": "ScrollMalediction",
+      "guid": "634a57df525d9ad4abe0792fee476e61",
+      "availability": "Reference only"
+    },
+    {
+      "name": "ScrollMassCureWounds",
+      "guid": "4e6cc51cff1b7d74285a644a73481576",
+      "availability": "Reference only"
+    },
+    {
+      "name": "ScrollMassHealingWord",
+      "guid": "fb208f365ffb72748aed6c3331a0d00f",
+      "availability": "Reference only"
+    },
+    {
+      "name": "ScrollMindTwist",
+      "guid": "0f4e3ed37b784ce409e2972537239537",
+      "availability": "Reference only"
+    },
+    {
+      "name": "ScrollMistyStep",
+      "guid": "86a30551d7f5c63409559cc772ac75f5",
+      "availability": "Reference only"
+    },
+    {
+      "name": "ScrollPassWithoutTrace",
+      "guid": "db1b29390db8649459190075e7df9bca",
+      "availability": "Reference only"
+    },
+    {
+      "name": "ScrollPhantasmalKiller",
+      "guid": "b4b06974a68cfbe4e9bd420e2894b979",
+      "availability": "Reference only"
+    },
+    {
+      "name": "ScrollProtectionFromEnergy",
+      "guid": "acb4366f1672908499a1d6051c32963a",
+      "availability": "Reference only"
+    },
+    {
+      "name": "ScrollProtectionFromEvilandGood",
+      "guid": "ad398ab03eb39054781ef037d5c37a45",
+      "availability": "Reference only"
+    },
+    {
+      "name": "ScrollRaiseDead",
+      "guid": "c1d6f26b1782eed42aee7f4168d2c73e",
+      "availability": "Reference only"
+    },
+    {
+      "name": "ScrollRayOfEnfeeblement",
+      "guid": "0fa445a0ded924343962cf0267ab5583",
+      "availability": "Reference only"
+    },
+    {
+      "name": "ScrollRemoveCurse",
+      "guid": "68d401c459c112e4bb38991888d43f22",
+      "availability": "Reference only"
+    },
+    {
+      "name": "ScrollRevivify",
+      "guid": "67a2c72f62b599946923a0a95a85e45c",
+      "availability": "Reference only"
+    },
+    {
+      "name": "ScrollScorchingRay",
+      "guid": "654b42178137da54a8d1a4b18406dd4f",
+      "availability": "Reference only"
+    },
+    {
+      "name": "ScrollSeeInvisibility",
+      "guid": "c603a2b3647b85945b63710db4c01db4",
+      "availability": "Reference only"
+    },
+    {
+      "name": "ScrollShatter",
+      "guid": "d5069cb90cda81b439f2ed38330d2c19",
+      "availability": "Reference only"
+    },
+    {
+      "name": "ScrollShield",
+      "guid": "310ab8ae572891f428a4313a458bdd46",
+      "availability": "Reference only"
+    },
+    {
+      "name": "ScrollShieldOfFaith",
+      "guid": "52faa9db26b072a4798615134e146286",
+      "availability": "Reference only"
+    },
+    {
+      "name": "ScrollSilence",
+      "guid": "66d35d473aabd4e42a9042afaa01d20a",
+      "availability": "Reference only"
+    },
+    {
+      "name": "ScrollSleep",
+      "guid": "a452b6b70e570864a81253674739d2b5",
+      "availability": "Reference only"
+    },
+    {
+      "name": "ScrollSleetStorm",
+      "guid": "ba307f901deb3864e968e3ac5a7df7b7",
+      "availability": "Reference only"
+    },
+    {
+      "name": "ScrollSlow",
+      "guid": "55c0feebd98906146a026bb01f7377aa",
+      "availability": "Reference only"
+    },
+    {
+      "name": "ScrollSpiderClimb",
+      "guid": "519a7222fc1c8b045bfdf7a147576c04",
+      "availability": "Reference only"
+    },
+    {
+      "name": "ScrollSpiritGuardians",
+      "guid": "eacc2939b0e5d61428f421c3580c18a4",
+      "availability": "Reference only"
+    },
+    {
+      "name": "ScrollSpiritualWeapon",
+      "guid": "56d54a08ceea76147b124f5536e10a21",
+      "availability": "Reference only"
+    },
+    {
+      "name": "ScrollStinkingCloud",
+      "guid": "6bc577f54ee8e2d489b6bb3089bdcc98",
+      "availability": "Reference only"
+    },
+    {
+      "name": "ScrollStoneskin",
+      "guid": "afa37f31ba1f43a48adc14c13978006a",
+      "availability": "Reference only"
+    },
+    {
+      "name": "ScrollSunbeam",
+      "guid": "5baa925fa35173b4d8b2c0397beb4731",
+      "availability": "Reference only"
+    },
+    {
+      "name": "ScrollThunderWave",
+      "guid": "033edb0536ab4d14d9007d5cff96232a",
+      "availability": "Reference only"
+    },
+    {
+      "name": "ScrollTongues",
+      "guid": "dba183b613100194f9b308eea722771b",
+      "availability": "Reference only"
+    },
+    {
+      "name": "ScrollTrueSeeing",
+      "guid": "71a8734317ac7254b9b4b68ce1c4753b",
+      "availability": "Reference only"
+    },
+    {
+      "name": "ScrollVampiricTouch",
+      "guid": "b9939dac5d8bbeb4da657c9c20e9614c",
+      "availability": "Reference only"
+    },
+    {
+      "name": "ScrollWallOfFire",
+      "guid": "b5ac49e6f64cb68489acb86ff105e8b5",
+      "availability": "Reference only"
+    },
+    {
+      "name": "ScrollWallOfThorns",
+      "guid": "c0c4c8bcbefe2514ebccbbde7c7b02c1",
+      "availability": "Reference only"
+    },
+    {
+      "name": "Shawm",
+      "guid": "bf7ed2ca2e6ecc2469547300bacea7f6",
+      "availability": "Reference only"
+    },
+    {
+      "name": "Shield",
+      "guid": "28e1f623fc28c7242a89072ee116a1dc",
+      "availability": "Reference only"
+    },
+    {
+      "name": "Shield+1",
+      "guid": "e2e3b47343efdf645979617d2a692864",
+      "availability": "Reference only"
+    },
+    {
+      "name": "Shield+2",
+      "guid": "6bf62399e308acf42a0191b635f61297",
+      "availability": "Reference only"
+    },
+    {
+      "name": "Shield_Wooden",
+      "guid": "3630e54c4b26db945a804382ea120406",
+      "availability": "Reference only"
+    },
+    {
+      "name": "Shortbow",
+      "guid": "127ccd4869d66bb48aa8e800a6f1d9d8",
+      "availability": "Reference only"
+    },
+    {
+      "name": "Shortbow+1",
+      "guid": "c52a97903379e0e44b08d3373d8e972d",
+      "availability": "Reference only"
+    },
+    {
+      "name": "Shortbow+2",
+      "guid": "9338b72302e858b4ba9309b3399ab992",
+      "availability": "Reference only"
+    },
+    {
+      "name": "Shortsword",
+      "guid": "5d0f8d61d53786448920cad0485b77b7",
+      "availability": "Reference only"
+    },
+    {
+      "name": "Shortsword+1",
+      "guid": "3ac23b0b74ed4134e95ed5960ca32567",
+      "availability": "Reference only"
+    },
+    {
+      "name": "Shortsword+2",
+      "guid": "4b7c88961abf8434a9ef5ae5ec11bb4b",
+      "availability": "Reference only"
+    },
+    {
+      "name": "SlippersOfSpiderClimbing",
+      "guid": "63ae1df35f54dfa49bfca2709b23abd4",
+      "availability": "Reference only"
+    },
+    {
+      "name": "Sorak_Head",
+      "guid": "4d2e699e3ada7204585f11cc7956e44e",
+      "availability": "Reference only"
+    },
+    {
+      "name": "SorcererArmor",
+      "guid": "47654cd8e260fcf419effb71f8d5c64e",
+      "availability": "Reference only"
+    },
+    {
+      "name": "Spear",
+      "guid": "f188e2e2e3e6ab04ba786bcaca6e8bd9",
+      "availability": "Reference only"
+    },
+    {
+      "name": "Spear+1",
+      "guid": "bbf2a17886b21cb49b66ec825f32834b",
+      "availability": "Reference only"
+    },
+    {
+      "name": "Spear+2",
+      "guid": "3c82792673f261f4b946496ca5999373",
+      "availability": "Reference only"
+    },
+    {
+      "name": "Spellbook",
+      "guid": "8fba4fb82a318ea4ab1076b0b607c9a9",
+      "availability": "Reference only"
+    },
+    {
+      "name": "SpoonOfDiscord",
+      "guid": "6dffd17af9e69cb43a89f773d28d268c",
+      "availability": "Reference only"
+    },
+    {
+      "name": "StaffOfFire",
+      "guid": "e1b08f5199cc7bd4ea614e42b7aec067",
+      "availability": "Reference only"
+    },
+    {
+      "name": "StaffOfHealing",
+      "guid": "040870100e615394fb6795c61214de3b",
+      "availability": "Reference only"
+    },
+    {
+      "name": "StaffOfSwarmingInsects",
+      "guid": "d0222a200f3f05a40a8ebbbb3a9e7bed",
+      "availability": "Reference only"
+    },
+    {
+      "name": "StartingWealth_10GP",
+      "guid": "1e47663441f2b71469c67e49b32966bc",
+      "availability": "Reference only"
+    },
+    {
+      "name": "StoneOfGoodLuck",
+      "guid": "415887c8ed389cc4e85b86a56377b147",
+      "availability": "Reference only"
+    },
+    {
+      "name": "StuddedLeather",
+      "guid": "d5ecaa9b5baa3e94f96107c280f33c0c",
+      "availability": "Reference only"
+    },
+    {
+      "name": "StuddedLeather_plus_one",
+      "guid": "f18a5174f27723942b56813e96762510",
+      "availability": "Reference only"
+    },
+    {
+      "name": "StuddedLeather_plus_two",
+      "guid": "be102df2cfc0aa84f809a7c2c3a30edf",
+      "availability": "Reference only"
+    },
+    {
+      "name": "TheAmendment",
+      "guid": "62a69ff62ddd16a46aa6c67454418f4f",
+      "availability": "Reference only"
+    },
+    {
+      "name": "ThievesTool",
+      "guid": "91bc47b45dfb1f540a7c0672d95af251",
+      "availability": "Reference only"
+    },
+    {
+      "name": "Tome_Of_LeadershipAndInfluence",
+      "guid": "a74e89b383af6b242af50323a1fe0013",
+      "availability": "Reference only"
+    },
+    {
+      "name": "Tome_Of_QuickThought",
+      "guid": "90ce7ceb1a9937d4fa47283bf503ea71",
+      "availability": "Reference only"
+    },
+    {
+      "name": "Tome_Of_Understanding",
+      "guid": "93c1970027905014b9c5d5ecb2f35027",
+      "availability": "Reference only"
+    },
+    {
+      "name": "Torch",
+      "guid": "ad7795cea7a7fe44ebdb9b577c137994",
+      "availability": "Reference only"
+    },
+    {
+      "name": "TOWEROFMAGIC_ArcheologicalNotes01",
+      "guid": "428b755322155aa49a26a70a7243a98c",
+      "availability": "Reference only"
+    },
+    {
+      "name": "TOWEROFMAGIC_ArcheologicalNotes02",
+      "guid": "9a2a30a9e5d8d3a4084c4d8384d2d513",
+      "availability": "Reference only"
+    },
+    {
+      "name": "TOWEROFMAGIC_ArcheologicalNotes03",
+      "guid": "1983fab2e49ca56479325417286315dc",
+      "availability": "Reference only"
+    },
+    {
+      "name": "TOWEROFMAGIC_SecretSpellBook",
+      "guid": "610e150fbc3b90a4eb7cca9178ceceb8",
+      "availability": "Reference only"
+    },
+    {
+      "name": "TOWEROFMAGIC_SorakOrders",
+      "guid": "5703ffb16b8eadb4eb0076dd1bbdef5f",
+      "availability": "Reference only"
+    },
+    {
+      "name": "TOWEROFMAGIC_WorkerLetter",
+      "guid": "bb534f388caa9ad49af909346681348a",
+      "availability": "Reference only"
+    },
+    {
+      "name": "WandFear",
+      "guid": "c0423f6606b2ff440b2e095b7e7d17fc",
+      "availability": "Reference only"
+    },
+    {
+      "name": "WandMagicMissile",
+      "guid": "7617927d5593fac4982b711a9b9643ec",
+      "availability": "Reference only"
+    },
+    {
+      "name": "WandOfIdentify",
+      "guid": "9c8daf578d3694b43891d84a5e10bdab",
+      "availability": "Reference only"
+    },
+    {
+      "name": "WandOfLightningBolts",
+      "guid": "ed39d2c184af32e448f0cf956d2af68b",
+      "availability": "Reference only"
+    },
+    {
+      "name": "WandOfMagicDetection",
+      "guid": "27d00c51252f27c499205e1c6a27fda0",
+      "availability": "Reference only"
+    },
+    {
+      "name": "WandOfWarMage+1",
+      "guid": "266c967a46f118d46b59671497d62bc6",
+      "availability": "Reference only"
+    },
+    {
+      "name": "WandOfWarMage+2",
+      "guid": "867d881f890ab2c4ea788c1db1085036",
+      "availability": "Reference only"
+    },
+    {
+      "name": "Warhammer",
+      "guid": "642fede86cb34fd499fd36d0a3da9d1a",
+      "availability": "Reference only"
+    },
+    {
+      "name": "Warhammer+1",
+      "guid": "c56a4efce57ec554ba0579fb3d7bd8a5",
+      "availability": "Reference only"
+    },
+    {
+      "name": "Warhammer+2",
+      "guid": "970c771e34b91fa42945f60599355c34",
+      "availability": "Reference only"
+    },
+    {
+      "name": "WizardClothes_Alternate",
+      "guid": "2cd3a9c1d81fbf743855802fd150b47c",
+      "availability": "Reference only"
+    }
+  ]
+}

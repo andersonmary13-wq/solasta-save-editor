@@ -1,12 +1,11 @@
 import os
 
 os.environ["SOLASTA_LANG"] = "pt"
-import sys
 import unittest
-from pathlib import Path
 from create_item import add, options, catalog, Save
+from test_support import path_argument
 
-ROOT = Path(sys.argv.pop(1))
+ROOT = path_argument(required=True)
 
 
 class CreateTests(unittest.TestCase):

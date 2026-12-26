@@ -1,12 +1,12 @@
 import os
 
 os.environ["SOLASTA_LANG"] = "pt"
-import sys
 import unittest
 from pathlib import Path
 from editor_core import Save, ABILITIES, FormatError
+from test_support import path_argument
 
-ROOT = Path(sys.argv.pop(1)) if len(sys.argv) > 1 else Path(".")
+ROOT = path_argument(default=Path("."))
 
 
 class Attributes(unittest.TestCase):

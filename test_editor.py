@@ -2,14 +2,14 @@ import os
 
 os.environ["SOLASTA_LANG"] = "pt"
 import unittest
-import sys
 import tempfile
 import gzip
 import struct
 from pathlib import Path
 from editor_core import Save, FormatError, ABILITIES
+from test_support import path_argument
 
-SAMPLE = Path(sys.argv.pop(1)) if len(sys.argv) > 1 else None
+SAMPLE = path_argument()
 
 
 class EditorTest(unittest.TestCase):

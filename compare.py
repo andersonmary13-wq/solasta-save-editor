@@ -1,8 +1,27 @@
 from i18n import tr
+import i18n
+
+
+def attribute_label(name):
+    if i18n.LANG == "en":
+        return i18n.display_internal(name)
+    return {
+        "Strength": "Força",
+        "Dexterity": "Destreza",
+        "Constitution": "Constituição",
+        "Intelligence": "Inteligência",
+        "Wisdom": "Sabedoria",
+        "Charisma": "Carisma",
+        "Experience": "Experiência",
+        "HitPoints": "Pontos de vida",
+        "CharacterLevel": "Nível",
+        "ArmorClass": "Classe de armadura",
+        "ProficiencyBonus": "Bônus de proficiência",
+    }.get(name, name)
 
 
 def compare(a, b):
-    lines = [f"{a.name} -> {b.name}", f"Local: {a.location} -> {b.location}"]
+    lines = [f"{a.name} -> {b.name}", tr("Local: ") + f"{a.location} -> {b.location}"]
     for j, (x, y) in enumerate(zip(a.coin_values, b.coin_values)):
         if x != y:
             lines.append(tr(f"Moeda {j+1}: {x} -> {y}"))
@@ -19,7 +38,7 @@ def compare(a, b):
         for k in sorted(x["attrs"].keys() & y["attrs"].keys()):
             v, w = x["attrs"][k]["value"], y["attrs"][k]["value"]
             if v != w:
-                diff.append(tr(f"{k}: {v} -> {w}"))
+                diff.append(tr(f"{attribute_label(k)}: {v} -> {w}"))
         if x["hp"] != y["hp"]:
             diff.append(tr(f'PV atuais: {x["hp"]} -> {y["hp"]}'))
         if x["inventory_error"] or y["inventory_error"]:
@@ -53,7 +72,7 @@ def compare(a, b):
                     ):
                         diff.append(
                             tr(
-                                f'{p["name"]} #{g}: {n(p)} -> {n(q)}; {p["area"]}/{p["slot"]} -> {q["area"]}/{q["slot"]}'
+                                f'{p["name"]} #{g}: {n(p)} -> {n(q)}; {tr(p["area"])}/{p["slot"]} -> {tr(q["area"])}/{q["slot"]}'
                             )
                         )
         if diff:

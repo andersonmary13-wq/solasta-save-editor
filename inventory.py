@@ -1,6 +1,7 @@
 """Conservative structural inventory reader, independent of Unity."""
 
 from editor_core import tag, i, chunk, field, string_field, need
+from permanent_catalogs import catalog as permanent_catalog
 import struct
 import re
 
@@ -129,7 +130,7 @@ def read_inventory(b, ra, re_, hero_guid):
     return result
 
 
-def catalog(b):
+def saved_catalog(b):
     """Find adjacent definition-name / definition-GUID chunks across the save.
     References only, not proof that an item can be instantiated or acquired."""
     out = {}
@@ -144,7 +145,26 @@ def catalog(b):
             guid = scalar_str(b, z, da, de)
             if not re.fullmatch("[0-9a-fA-F]{32}", guid):
                 continue
-            out.setdefault(guid, set()).add(name)
+            need(
+                guid not in out or out[guid] == name,
+                f"Conflicting item definition GUID: {guid}",
+            )
+            out[guid] = name
         except (ValueError, struct.error, IndexError):
             continue
-    return {g: next(iter(names)) for g, names in out.items() if len(names) == 1}
+    return out
+
+
+def catalog(b):
+    """Permanent reference catalog plus any additional definitions in this save."""
+    out = {
+        definition["guid"]: definition["name"]
+        for definition in permanent_catalog("items").values()
+    }
+    for guid, name in saved_catalog(b).items():
+        need(
+            guid not in out or out[guid] == name,
+            f"Conflicting item definition GUID: {guid}",
+        )
+        out[guid] = name
+    return out

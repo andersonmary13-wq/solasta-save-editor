@@ -107,8 +107,7 @@ jobs:
       - name: Public tests
         run: |
           python -m compileall -q .
-          python test_i18n.py
-          python test_safety.py
+          python -m unittest -v test_i18n test_safety test_permanent_catalogs test_profile_matrix.ProfileDefinitions test_progression_check.ChoicePoolTests
       - uses: actions/upload-artifact@v4
         if: always()
         with:

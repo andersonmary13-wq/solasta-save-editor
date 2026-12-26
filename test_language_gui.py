@@ -1,6 +1,5 @@
 """Optional integration test, using a user-provided compatible save only."""
 
-import sys
 import tkinter as tk
 import tempfile
 from pathlib import Path
@@ -8,6 +7,7 @@ from unittest.mock import patch
 import i18n
 from editor import App, Save
 import advanced05 as a
+from test_support import path_argument
 
 
 def main(path):
@@ -66,4 +66,4 @@ def main(path):
 
 
 if __name__ == "__main__":
-    main(Path(sys.argv[1]))
+    main(path_argument(required=True))

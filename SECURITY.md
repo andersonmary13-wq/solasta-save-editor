@@ -1,16 +1,25 @@
 # Security policy
 
-Solasta Save Editor is a free, open-source (MIT) experimental local utility. It uses Python's standard library at runtime, operates offline without network requests or telemetry, and never overwrites existing save files when exporting. Keep independent save backups outside the game's save directory and test edited files in a separate save slot.
+## Where your save goes
 
-## Windows executable, SmartScreen and checksums
+The [browser editor](https://andersonmary13-wq.github.io/solasta-save-editor/) downloads its code, fonts, catalogs and Pyodide from the site. A Web Worker processes the files you select in browser memory. The app does not upload saves or send telemetry. Export downloads an edited copy. Keep the original, use a new filename and save your work before closing the tab.
 
-- The standalone Windows x64 executable (`SolastaSaveEditor.exe`) is built automatically from this repository's public source code via `.github/workflows/build-windows.yml` (see [docs/BUILD.md](docs/BUILD.md)).
-- The Windows executable remains **digitally unsigned** (no Authenticode code-signing certificate). Because it is unsigned, **Windows Defender SmartScreen** may display an unknown-publisher warning when launching it.
-- Obtain binaries exclusively from this repository's official [Releases](https://github.com/andersonmary13-wq/solasta-save-editor/releases) page and verify the published SHA-256 checksum (`SHA256SUMS.txt`, e.g. `Get-FileHash SolastaSaveEditor.exe -Algorithm SHA256`), or run the editor directly from the audited Python source.
-- A SHA-256 checksum verifies that your copy matches the distributed release file; neither a checksum nor automated static analysis (Black, Ruff, Bandit, `test_safety.py`) constitutes a security certification or an absolute guarantee of absence of vulnerabilities.
+The desktop editor runs offline. It checks that the source still matches the file it opened and creates a new `.sav` and a separate `.original.bak`. If export fails, check for a backup or partial output before retrying with a fresh name. Keep an independent backup outside the Solasta saves folder.
 
-## Reporting a vulnerability
+Both versions limit decompressed save data to 128 MiB. A file can pass structural checks and still cause problems later in a campaign. See [what the tests cover](docs/VALIDATION.md).
 
-Report suspected security vulnerabilities privately through GitHub's private vulnerability reporting feature if enabled on this repository. Otherwise, open an issue requesting a private contact channel without disclosing exploit details, credentials, or personal saves. Never attach private campaign `.sav` files or screenshots containing personal data publicly.
+## Windows downloads
 
-Include the editor version (e.g. `v0.5.5`), operating system, affected component, and a minimal sanitized reproduction. No response-time guarantee is made.
+Use the project's [Releases](https://github.com/andersonmary13-wq/solasta-save-editor/releases) page. The Windows x64 executable is unsigned, so Windows SmartScreen may show an unknown publisher warning. Extract the ZIP if needed, then run this command in the folder containing the executable.
+
+```powershell
+Get-FileHash .\SolastaSaveEditor.exe -Algorithm SHA256
+```
+
+Compare the hash with the entry for `SolastaSaveEditor.exe` in `SHA256SUMS.txt` from the same release. If the values differ, do not run that copy. A match confirms that the bytes agree with the published checksum. It cannot rule out a vulnerability. You can also inspect the [build workflow](.github/workflows/build-windows.yml) or [build the executable yourself](docs/BUILD.md).
+
+## Report a vulnerability
+
+Use GitHub's private vulnerability reporting feature if it is enabled for this repository. Otherwise, open an issue asking for a private contact channel. Leave exploit details, personal information and credentials out of public posts.
+
+Include the editor version, operating system, affected component and a minimal reproduction using synthetic data. For browser issues, include the browser version. Never attach a private save or an unredacted screenshot to a public report. Response times may vary.

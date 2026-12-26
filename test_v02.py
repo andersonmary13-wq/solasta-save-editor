@@ -2,15 +2,15 @@ import os
 
 os.environ["SOLASTA_LANG"] = "pt"
 import unittest
-import sys
 import tempfile
 import gzip
 from pathlib import Path
 from editor_core import Save, FormatError
 from inventory import catalog
 from compare import compare
+from test_support import path_argument
 
-ROOT = Path(sys.argv.pop(1)) if len(sys.argv) > 1 else Path(".")
+ROOT = path_argument(default=Path("."))
 
 
 class V02(unittest.TestCase):

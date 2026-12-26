@@ -1,24 +1,68 @@
 # Testing
 
-## Public tests
+Run the commands from the repository root. For a first run, use a clean checkout with Python 3.10 or newer and Tkinter. Leave `SOLASTA_TEST_PATH` unset for the public tests.
+
+## Desktop tests without game files
 
 ```sh
-python test_i18n.py
-python test_safety.py
+python -m unittest test_i18n test_safety test_permanent_catalogs test_profile_matrix.ProfileDefinitions test_progression_check.ChoicePoolTests
 python -m compileall -q .
 ```
 
-The 14 fixture-free public tests require no game files or private saves:
+The Windows build runs these 39 tests before packaging.
 
-- `test_i18n.py` (8 tests): verifies English/Portuguese translation switching, preservation of internal identifiers and GUIDs, catalog search matching, friendly labels, risk warnings, attunement eligibility, and quest classification rules.
-- `test_safety.py` (6 tests): verifies rejection of non-GZIP and truncated GZIP inputs, enforcement of the 128 MiB decompression safety limit (`LIMIT`), rejection of invalid save structures, exclusive export guards (`.sav` extension, distinct path, non-existing destination and `.original.bak`, unchanged source check), and preservation of both source and backup files when destination creation fails.
+| Suite | Tests | What they check |
+| --- | ---: | --- |
+| `test_i18n` | 10 | English and Brazilian Portuguese labels, catalog searches, internal names, warnings and eligibility rules |
+| `test_safety` | 8 | Invalid or truncated GZIP data, the 128 MiB decompression limit, save structure, backup and export failures, and synthetic spellbooks |
+| `test_permanent_catalogs` | 5 | Catalog identifiers, spell variants, proficiency categories, racial choices and empty repertoire definitions |
+| `test_profile_matrix.ProfileDefinitions` | 2 | Spellcasting profiles, subclass lists and slot progression |
+| `test_progression_check.ChoicePoolTests` | 14 | Available choices at level-up, including shared lists, Magical Secrets and Mystic Arcanum |
 
-For an optional GUI integration test with a compatible save you own locally, run `python test_language_gui.py PATH_TO_SAVE` (expects an early-campaign save containing the Arcaneum faction and a `Longsword+2` definition, with free inventory capacity and valid XP range; writes temporary output only and never modifies the input file).
+For the static checks, see [the code quality workflow](.github/workflows/code-quality.yml). It runs Black 25.11.0 for Python 3.10, Ruff 0.14.8 with `E4,E7,E9,F` and Bandit 1.9.2. The audit reports low-severity `B101` assertions in test files separately. Other findings block the check.
 
-## Historical regression suite
+## Browser tests
 
-All 21 additional historical `test_*.py` source files are retained in the repository for transparency. They are tightly coupled to specific private early-campaign `.sav` fixture filenames and contents (original, modified, before/after equipment purchase, and later campaign snapshots). Those private saves are intentionally **not distributed** for privacy, so those scripts are not executed in public CI and are not claimed to pass against arbitrary saves. Run fixture-dependent scripts individually rather than via `unittest discover`, because several legacy scripts read CLI arguments at import time and set `SOLASTA_LANG=pt` to preserve historical assertions.
+The Python tests use [synthetic data](tools/sample.py) in memory. They cover independent sessions, undo, reset, validation, export and spellcasting edits across all 11 profiles. The generated sample is for the parser only. Keep it out of your game.
 
-## Scope of evidence
+```sh
+python -c "import sys, unittest; sys.path.insert(0, 'tools'); unittest.main(module=None)" discover -s web
+npm ci --ignore-scripts
+npm test
+npm run build
+python -m http.server --directory dist/site 8000 --bind 127.0.0.1
+```
 
-Automated static checks (Black, Ruff, Bandit), binary round-trip assertions, and the Windows x64 GUI startup smoke test verify structural invariants and application launch — they do **not** run the Solasta game engine or constitute an absolute guarantee of absence of vulnerabilities or delayed campaign bugs. In-game player validation observations and remaining unverified boundaries are documented in [README.md](README.md) and [docs/VALIDATION.md](docs/VALIDATION.md). Full campaign completion and every catalog item, spell, feat, skill, quest, DLC, and mod combination remain unverified.
+For the automated tests in [GitHub Actions](.github/workflows/pages.yml), leave the local server running. In a second shell at the repository root, run the following commands.
+
+```sh
+python -m pip install playwright==1.56.0
+python -m playwright install chromium
+python -c "import runpy,sys; sys.path[:0]=['web','tools']; runpy.run_path('tools/browser_test.py',run_name='__main__')" http://127.0.0.1:8000/
+```
+
+The browser tests use synthetic files at 1366 × 768 and 375 × 812. They verify both languages and compare the downloaded save with the desktop engine. They also reject unexpected network requests.
+
+Open [the local build](http://127.0.0.1:8000/). Try this check with two expendable copies of saves you own.
+
+1. Open both files. Change the gold in one and heal a character in the other.
+2. Undo the gold edit. Check that the healing still appears in the other file.
+3. Change the interface language and confirm that the values stay the same.
+4. Download the edited copy under a fresh name. Reopen it and verify the change.
+5. Check the browser's Network panel during editing and export. Expect requests for the application files when the editor initializes. Save contents must stay on your device.
+
+## Tests with your own save
+
+Some integration tests depend on a specific party, inventory, quest state or campaign. The repository excludes private saves. Run individual modules with the required input. Several historical scripts read command-line arguments at import time or set `SOLASTA_LANG=pt`, which makes discovery across the whole repository unreliable.
+
+For the desktop language-switching test, use an early campaign save with the Arcaneum faction, a `Longsword+2` definition, room in the inventory and a valid XP range. The test opens a window and writes to a temporary directory.
+
+```sh
+python test_language_gui.py "path/to/copy.sav"
+```
+
+## Check the result in Solasta
+
+Keep the original and an independent backup. Load the new slot and verify the specific effect you changed. For a weapon proficiency, equip the weapon and inspect the attack modifier. For a spell, open the inventory and **Cast Spell**, spend a slot, then check it after the appropriate rest. If the edit affects progression, complete the next level-up. Save to a fresh slot, reload and check again.
+
+Record the game version, campaign, difficulty settings and any mods. Describe what the editor accepted separately from what the game did. See [validation results and open questions](docs/VALIDATION.md).

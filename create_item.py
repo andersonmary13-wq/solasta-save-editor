@@ -98,6 +98,8 @@ def plain_templates(s):
 
 
 def options(s, expanded=False, full=False):
+    # The permanent catalog supplies real game IDs; templates still come only
+    # from structurally validated items in the loaded save.
     defs = catalog(s.data)
     templates = plain_templates(s)
     out = {}
@@ -130,8 +132,23 @@ def options(s, expanded=False, full=False):
         for g, n in defs.items():
             if g in out:
                 continue
-            if n in models and models[n][3]["definition"] == g:
+            if n == "Spellbook":
+                # A fresh spellbook needs a page counter and an empty inscription list.
+                out[g] = ("Exp: grimório vazio", None)
+            elif n in models and models[n][3]["definition"] == g:
                 out[g] = ("Exp: cópia de modelo real", models[n])
+            elif n in WEAPONS | ARMOR or base_name(n).lower() in WEAPONS | ARMOR:
+                compatible = [
+                    t
+                    for t in templates.values()
+                    if (
+                        base_name(t[3]["name"]).lower() in WEAPONS
+                        if base_name(n).lower() in WEAPONS
+                        else base_name(t[3]["name"]).lower() in ARMOR
+                    )
+                ]
+                if compatible:
+                    out[g] = ("Exp: hipótese de equipamento inferido", compatible[0])
             elif potion and (
                 n.startswith("Potion")
                 or n.startswith("Scroll")
@@ -151,6 +168,22 @@ def add(s, idx, guid, new_name=None, expanded=False, full=False):
         s = Save(s.edit(new_name=new_name))
     b = s.data
     defs = catalog(b)
+    if defs.get(guid) == "Spellbook":
+        from wizard_spellbook import _new_book, books
+
+        # The repertoire writer returns a Save. A new book may fill a gap before older ones.
+        existing = {item["guid"] for item in s.heroes[idx]["items"]}
+        result = _new_book(s, idx, [])
+        added = [it for it in books(result, idx) if it["guid"] not in existing]
+        need(len(added) == 1, "Inventário divergente")
+        book = added[0]
+        need(
+            book["definition"] == guid
+            and book["bearer"] == s.heroes[idx]["guid"]
+            and book["area"] == "Mochila",
+            "Inventário divergente",
+        )
+        return result.raw, book["guid"], int(book["slot"])
     opts = options(s, expanded=expanded, full=full)
     need(guid in opts, "Item não possui modelo simples compatível neste save.")
     mode, (tp, ta, te, item) = opts[guid]

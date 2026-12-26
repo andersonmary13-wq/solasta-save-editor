@@ -1,0 +1,5997 @@
+{
+  "schema_version": 1,
+  "kind": "FeatureDefinitionCastSpell",
+  "source": {
+    "repository": "EnderWiggin/SolastaUnfinishedBusiness",
+    "commit": "dad98f5b107c66760e8cb6d58ac3d0916a80c6b0",
+    "game_version": "Solasta 1.5.46.4",
+    "note": "Original 5 progressions and class IDs retained. Additional identifiers and mechanics verified from the local Unity definitions. Only selectable names in spell_catalog.json are included.",
+    "local_resources_sha256": "3b049125bd0e02b1581320c36cf59ad1bfaf97d4e01384fc80d324def3c4f179"
+  },
+  "profile_count": 11,
+  "profiles": {
+    "CastSpellBard": {
+      "guid": "b97ce84dfc41a2b4488e97d9f4767a48",
+      "origin": "Class",
+      "ability": "Charisma",
+      "content_pack": "BaseGame",
+      "spell_list": "SpellListBard",
+      "restricted_schools": [],
+      "spell_knowledge": "Selection",
+      "fixed_spell_tag": "",
+      "spell_readyness": "AllKnown",
+      "spell_preparation_count": "AbilityBonusPlusLevel",
+      "slots_recharge": "LongRest",
+      "unique_level_slots": false,
+      "spell_casting_level": -1,
+      "cantrips_only": false,
+      "known_cantrips": [
+        2,
+        2,
+        2,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4
+      ],
+      "known_spells": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        14,
+        15,
+        15,
+        16,
+        18,
+        19,
+        19
+      ],
+      "scribed_spells": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "replaced_spells": [
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "slots_per_levels": [
+        {
+          "level": 1,
+          "slots": [
+            2,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "level": 2,
+          "slots": [
+            3,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "level": 3,
+          "slots": [
+            4,
+            2,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "level": 4,
+          "slots": [
+            4,
+            3,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "level": 5,
+          "slots": [
+            4,
+            3,
+            2,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "level": 6,
+          "slots": [
+            4,
+            3,
+            3,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "level": 7,
+          "slots": [
+            4,
+            3,
+            3,
+            1,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "level": 8,
+          "slots": [
+            4,
+            3,
+            3,
+            2,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "level": 9,
+          "slots": [
+            4,
+            3,
+            3,
+            3,
+            1,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "level": 10,
+          "slots": [
+            4,
+            3,
+            3,
+            3,
+            2,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "level": 11,
+          "slots": [
+            4,
+            3,
+            3,
+            3,
+            2,
+            1,
+            0,
+            0
+          ]
+        },
+        {
+          "level": 12,
+          "slots": [
+            4,
+            3,
+            3,
+            3,
+            2,
+            1,
+            0,
+            0
+          ]
+        },
+        {
+          "level": 13,
+          "slots": [
+            4,
+            3,
+            3,
+            3,
+            2,
+            1,
+            1,
+            0
+          ]
+        },
+        {
+          "level": 14,
+          "slots": [
+            4,
+            3,
+            3,
+            3,
+            2,
+            1,
+            1,
+            0
+          ]
+        },
+        {
+          "level": 15,
+          "slots": [
+            4,
+            3,
+            3,
+            3,
+            2,
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "level": 16,
+          "slots": [
+            4,
+            3,
+            3,
+            3,
+            2,
+            1,
+            1,
+            1
+          ]
+        }
+      ],
+      "focus_type": "MusicalInstrument",
+      "has_access_to_invocations": false,
+      "cannot_upcast": false,
+      "class": "Bard",
+      "unlock": 1,
+      "spells": [
+        "DancingLights",
+        "Dazzle",
+        "Light",
+        "ShadowArmor",
+        "ShadowDagger",
+        "Sparkle",
+        "TrueStrike",
+        "ViciousMockery",
+        "AnimalFriendship",
+        "Bane",
+        "CharmPerson",
+        "ComprehendLanguages",
+        "CureWounds",
+        "DetectMagic",
+        "FaerieFire",
+        "FeatherFall",
+        "HealingWord",
+        "Heroism",
+        "Identify",
+        "Longstrider",
+        "Sleep",
+        "Thunderwave",
+        "HideousLaughter",
+        "Blindness",
+        "CalmEmotions",
+        "EnhanceAbility",
+        "HeatMetal",
+        "HoldPerson",
+        "Invisibility",
+        "Knock",
+        "LesserRestoration",
+        "SeeInvisibility",
+        "Shatter",
+        "Silence",
+        "BestowCurse",
+        "DispelMagic",
+        "Fear",
+        "HypnoticPattern",
+        "StinkingCloud",
+        "Tongues",
+        "Confusion",
+        "DimensionDoor",
+        "DreadfulOmen",
+        "FreedomOfMovement",
+        "GreaterInvisibility",
+        "DominatePerson",
+        "GreaterRestoration",
+        "HoldMonster",
+        "MassCureWounds",
+        "RaiseDead",
+        "Eyebite",
+        "TrueSeeing",
+        "Hilarity",
+        "ArcaneSword",
+        "Regenerate",
+        "Resurrection",
+        "Symbol",
+        "DominateMonster",
+        "Feeblemind",
+        "PowerWordStun"
+      ],
+      "supplements": [
+        {
+          "subclass": "CollegeOfHope",
+          "class": "Bard",
+          "feature": "AutoPreparedSpellsCollegeHope",
+          "spells": [
+            "PrayerOfHealing",
+            "MassHealingWord",
+            "Revivify"
+          ],
+          "unlock": 3,
+          "kind": "AutoPrepared",
+          "groups": [
+            {
+              "level": 3,
+              "spells": [
+                "PrayerOfHealing"
+              ]
+            },
+            {
+              "level": 6,
+              "spells": [
+                "MassHealingWord",
+                "Revivify"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "CastSpellCleric": {
+      "guid": "94ac6d781469a6e49beff9d70c0d85f5",
+      "origin": "Class",
+      "ability": "Wisdom",
+      "content_pack": "BaseGame",
+      "spell_list": "SpellListCleric",
+      "restricted_schools": [],
+      "spell_knowledge": "WholeList",
+      "fixed_spell_tag": "",
+      "spell_readyness": "Prepared",
+      "spell_preparation_count": "AbilityBonusPlusLevel",
+      "slots_recharge": "LongRest",
+      "unique_level_slots": false,
+      "spell_casting_level": -1,
+      "cantrips_only": false,
+      "known_cantrips": [
+        3,
+        3,
+        3,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5
+      ],
+      "known_spells": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "scribed_spells": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "replaced_spells": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "slots_per_levels": [
+        {
+          "level": 1,
+          "slots": [
+            2,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "level": 2,
+          "slots": [
+            3,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "level": 3,
+          "slots": [
+            4,
+            2,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "level": 4,
+          "slots": [
+            4,
+            3,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "level": 5,
+          "slots": [
+            4,
+            3,
+            2,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "level": 6,
+          "slots": [
+            4,
+            3,
+            3,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "level": 7,
+          "slots": [
+            4,
+            3,
+            3,
+            1,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "level": 8,
+          "slots": [
+            4,
+            3,
+            3,
+            2,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "level": 9,
+          "slots": [
+            4,
+            3,
+            3,
+            3,
+            1,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "level": 10,
+          "slots": [
+            4,
+            3,
+            3,
+            3,
+            2,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "level": 11,
+          "slots": [
+            4,
+            3,
+            3,
+            3,
+            2,
+            1,
+            0,
+            0
+          ]
+        },
+        {
+          "level": 12,
+          "slots": [
+            4,
+            3,
+            3,
+            3,
+            2,
+            1,
+            0,
+            0
+          ]
+        },
+        {
+          "level": 13,
+          "slots": [
+            4,
+            3,
+            3,
+            3,
+            2,
+            1,
+            1,
+            0
+          ]
+        },
+        {
+          "level": 14,
+          "slots": [
+            4,
+            3,
+            3,
+            3,
+            2,
+            1,
+            1,
+            0
+          ]
+        },
+        {
+          "level": 15,
+          "slots": [
+            4,
+            3,
+            3,
+            3,
+            2,
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "level": 16,
+          "slots": [
+            4,
+            3,
+            3,
+            3,
+            2,
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "level": 17,
+          "slots": [
+            4,
+            3,
+            3,
+            3,
+            2,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "level": 18,
+          "slots": [
+            4,
+            3,
+            3,
+            3,
+            3,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "level": 19,
+          "slots": [
+            4,
+            3,
+            3,
+            3,
+            3,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "level": 20,
+          "slots": [
+            4,
+            3,
+            3,
+            3,
+            3,
+            0,
+            0,
+            0
+          ]
+        }
+      ],
+      "focus_type": "Divine",
+      "has_access_to_invocations": false,
+      "cannot_upcast": false,
+      "class": "Cleric",
+      "unlock": 1,
+      "spells": [
+        "Guidance",
+        "Light",
+        "Resistance",
+        "SacredFlame",
+        "SpareTheDying",
+        "Shine",
+        "Sparkle",
+        "SacredFlame_B",
+        "Bane",
+        "Bless",
+        "CureWounds",
+        "DetectEvilAndGood",
+        "DetectMagic",
+        "GuidingBolt",
+        "HealingWord",
+        "InflictWounds",
+        "ProtectionFromEvilGood",
+        "ShieldOfFaith",
+        "Aid",
+        "Blindness",
+        "CalmEmotions",
+        "EnhanceAbility",
+        "FindTraps",
+        "HoldPerson",
+        "LesserRestoration",
+        "PrayerOfHealing",
+        "SpiritualWeapon",
+        "Silence",
+        "BeaconOfHope",
+        "BestowCurse",
+        "CreateFood",
+        "Daylight",
+        "DispelMagic",
+        "MassHealingWord",
+        "ProtectionFromEnergy",
+        "RemoveCurse",
+        "Revivify",
+        "SpiritGuardians",
+        "Tongues",
+        "Banishment",
+        "DeathWard",
+        "FreedomOfMovement",
+        "GuardianOfFaith",
+        "Contagion",
+        "DispelEvilAndGood",
+        "FlameStrike",
+        "GreaterRestoration",
+        "InsectPlague",
+        "MassCureWounds",
+        "RaiseDead",
+        "BladeBarrier",
+        "Harm",
+        "Heal",
+        "HeroesFeast",
+        "TrueSeeing",
+        "ConjureCelestial",
+        "Resurrection",
+        "Regenerate",
+        "FireStorm",
+        "DivineWord",
+        "Symbol",
+        "HolyAura",
+        "Earthquake",
+        "Thunderstorm",
+        "SpellWard"
+      ],
+      "supplements": [
+        {
+          "subclass": "DomainBattle",
+          "class": "Cleric",
+          "feature": "AutoPreparedSpellsDomainBattle",
+          "spells": [
+            "MagicMissile",
+            "ShieldOfFaith",
+            "AcidArrow",
+            "FlamingSphere",
+            "Fireball",
+            "Haste",
+            "Stoneskin",
+            "PhantasmalKiller",
+            "HoldMonster",
+            "InsectPlague"
+          ],
+          "unlock": 1,
+          "kind": "AutoPrepared",
+          "groups": [
+            {
+              "level": 1,
+              "spells": [
+                "MagicMissile",
+                "ShieldOfFaith"
+              ]
+            },
+            {
+              "level": 3,
+              "spells": [
+                "AcidArrow",
+                "FlamingSphere"
+              ]
+            },
+            {
+              "level": 5,
+              "spells": [
+                "Fireball",
+                "Haste"
+              ]
+            },
+            {
+              "level": 7,
+              "spells": [
+                "Stoneskin",
+                "PhantasmalKiller"
+              ]
+            },
+            {
+              "level": 9,
+              "spells": [
+                "HoldMonster",
+                "InsectPlague"
+              ]
+            }
+          ]
+        },
+        {
+          "subclass": "DomainElementalCold",
+          "class": "Cleric",
+          "feature": "AutoPreparedSpellsDomainElemental",
+          "spells": [
+            "Thunderwave",
+            "FogCloud",
+            "Levitate",
+            "MistyStep",
+            "LightningBolt",
+            "Fly",
+            "IceStorm",
+            "WallOfFire",
+            "ConeOfCold",
+            "ConjureElemental"
+          ],
+          "unlock": 1,
+          "kind": "AutoPrepared",
+          "groups": [
+            {
+              "level": 1,
+              "spells": [
+                "Thunderwave",
+                "FogCloud"
+              ]
+            },
+            {
+              "level": 3,
+              "spells": [
+                "Levitate",
+                "MistyStep"
+              ]
+            },
+            {
+              "level": 5,
+              "spells": [
+                "LightningBolt",
+                "Fly"
+              ]
+            },
+            {
+              "level": 7,
+              "spells": [
+                "IceStorm",
+                "WallOfFire"
+              ]
+            },
+            {
+              "level": 9,
+              "spells": [
+                "ConeOfCold",
+                "ConjureElemental"
+              ]
+            }
+          ]
+        },
+        {
+          "subclass": "DomainElementalFire",
+          "class": "Cleric",
+          "feature": "AutoPreparedSpellsDomainElemental",
+          "spells": [
+            "Thunderwave",
+            "FogCloud",
+            "Levitate",
+            "MistyStep",
+            "LightningBolt",
+            "Fly",
+            "IceStorm",
+            "WallOfFire",
+            "ConeOfCold",
+            "ConjureElemental"
+          ],
+          "unlock": 1,
+          "kind": "AutoPrepared",
+          "groups": [
+            {
+              "level": 1,
+              "spells": [
+                "Thunderwave",
+                "FogCloud"
+              ]
+            },
+            {
+              "level": 3,
+              "spells": [
+                "Levitate",
+                "MistyStep"
+              ]
+            },
+            {
+              "level": 5,
+              "spells": [
+                "LightningBolt",
+                "Fly"
+              ]
+            },
+            {
+              "level": 7,
+              "spells": [
+                "IceStorm",
+                "WallOfFire"
+              ]
+            },
+            {
+              "level": 9,
+              "spells": [
+                "ConeOfCold",
+                "ConjureElemental"
+              ]
+            }
+          ]
+        },
+        {
+          "subclass": "DomainElementalLighting",
+          "class": "Cleric",
+          "feature": "AutoPreparedSpellsDomainElemental",
+          "spells": [
+            "Thunderwave",
+            "FogCloud",
+            "Levitate",
+            "MistyStep",
+            "LightningBolt",
+            "Fly",
+            "IceStorm",
+            "WallOfFire",
+            "ConeOfCold",
+            "ConjureElemental"
+          ],
+          "unlock": 1,
+          "kind": "AutoPrepared",
+          "groups": [
+            {
+              "level": 1,
+              "spells": [
+                "Thunderwave",
+                "FogCloud"
+              ]
+            },
+            {
+              "level": 3,
+              "spells": [
+                "Levitate",
+                "MistyStep"
+              ]
+            },
+            {
+              "level": 5,
+              "spells": [
+                "LightningBolt",
+                "Fly"
+              ]
+            },
+            {
+              "level": 7,
+              "spells": [
+                "IceStorm",
+                "WallOfFire"
+              ]
+            },
+            {
+              "level": 9,
+              "spells": [
+                "ConeOfCold",
+                "ConjureElemental"
+              ]
+            }
+          ]
+        },
+        {
+          "subclass": "DomainInsight",
+          "class": "Cleric",
+          "feature": "AutoPreparedSpellsDomainInsight",
+          "spells": [
+            "DetectEvilAndGood",
+            "Identify",
+            "FindTraps",
+            "SeeInvisibility",
+            "Slow",
+            "RemoveCurse",
+            "IdentifyCreatures",
+            "PhantasmalKiller",
+            "DispelEvilAndGood",
+            "DominatePerson"
+          ],
+          "unlock": 1,
+          "kind": "AutoPrepared",
+          "groups": [
+            {
+              "level": 1,
+              "spells": [
+                "DetectEvilAndGood",
+                "Identify"
+              ]
+            },
+            {
+              "level": 3,
+              "spells": [
+                "FindTraps",
+                "SeeInvisibility"
+              ]
+            },
+            {
+              "level": 5,
+              "spells": [
+                "Slow",
+                "RemoveCurse"
+              ]
+            },
+            {
+              "level": 7,
+              "spells": [
+                "IdentifyCreatures",
+                "PhantasmalKiller"
+              ]
+            },
+            {
+              "level": 9,
+              "spells": [
+                "DispelEvilAndGood",
+                "DominatePerson"
+              ]
+            }
+          ]
+        },
+        {
+          "subclass": "DomainLaw",
+          "class": "Cleric",
+          "feature": "AutoPreparedSpellsDomainLaw",
+          "spells": [
+            "Heroism",
+            "Shield",
+            "BrandingSmite",
+            "HoldPerson",
+            "Counterspell",
+            "LightningBolt",
+            "Banishment",
+            "GuardianOfFaith",
+            "HoldMonster",
+            "DispelEvilAndGood"
+          ],
+          "unlock": 1,
+          "kind": "AutoPrepared",
+          "groups": [
+            {
+              "level": 1,
+              "spells": [
+                "Heroism",
+                "Shield"
+              ]
+            },
+            {
+              "level": 3,
+              "spells": [
+                "BrandingSmite",
+                "HoldPerson"
+              ]
+            },
+            {
+              "level": 5,
+              "spells": [
+                "Counterspell",
+                "LightningBolt"
+              ]
+            },
+            {
+              "level": 7,
+              "spells": [
+                "Banishment",
+                "GuardianOfFaith"
+              ]
+            },
+            {
+              "level": 9,
+              "spells": [
+                "HoldMonster",
+                "DispelEvilAndGood"
+              ]
+            }
+          ]
+        },
+        {
+          "subclass": "DomainLife",
+          "class": "Cleric",
+          "feature": "AutoPreparedSpellsDomainLife",
+          "spells": [
+            "Bless",
+            "CureWounds",
+            "LesserRestoration",
+            "SpiritualWeapon",
+            "Revivify",
+            "MassHealingWord",
+            "DeathWard",
+            "GuardianOfFaith",
+            "MassCureWounds",
+            "RaiseDead"
+          ],
+          "unlock": 1,
+          "kind": "AutoPrepared",
+          "groups": [
+            {
+              "level": 1,
+              "spells": [
+                "Bless",
+                "CureWounds"
+              ]
+            },
+            {
+              "level": 3,
+              "spells": [
+                "LesserRestoration",
+                "SpiritualWeapon"
+              ]
+            },
+            {
+              "level": 5,
+              "spells": [
+                "Revivify",
+                "MassHealingWord"
+              ]
+            },
+            {
+              "level": 7,
+              "spells": [
+                "DeathWard",
+                "GuardianOfFaith"
+              ]
+            },
+            {
+              "level": 9,
+              "spells": [
+                "MassCureWounds",
+                "RaiseDead"
+              ]
+            }
+          ]
+        },
+        {
+          "subclass": "DomainMischief",
+          "class": "Cleric",
+          "feature": "AutoPreparedSpellsDomainMischief",
+          "spells": [
+            "CharmPerson",
+            "ExpeditiousRetreat",
+            "Blur",
+            "Invisibility",
+            "HypnoticPattern",
+            "Slow",
+            "Confusion",
+            "GreaterInvisibility",
+            "DominatePerson",
+            "HoldMonster"
+          ],
+          "unlock": 1,
+          "kind": "AutoPrepared",
+          "groups": [
+            {
+              "level": 1,
+              "spells": [
+                "CharmPerson",
+                "ExpeditiousRetreat"
+              ]
+            },
+            {
+              "level": 3,
+              "spells": [
+                "Blur",
+                "Invisibility"
+              ]
+            },
+            {
+              "level": 5,
+              "spells": [
+                "HypnoticPattern",
+                "Slow"
+              ]
+            },
+            {
+              "level": 7,
+              "spells": [
+                "Confusion",
+                "GreaterInvisibility"
+              ]
+            },
+            {
+              "level": 9,
+              "spells": [
+                "DominatePerson",
+                "HoldMonster"
+              ]
+            }
+          ]
+        },
+        {
+          "subclass": "DomainOblivion",
+          "class": "Cleric",
+          "feature": "AutoPreparedSpellsDomainOblivion",
+          "spells": [
+            "Sleep",
+            "InflictWounds",
+            "Blindness",
+            "RayOfEnfeeblement",
+            "VampiricTouch",
+            "Fear",
+            "BlackTentacles",
+            "Confusion",
+            "Contagion",
+            "CloudKill"
+          ],
+          "unlock": 1,
+          "kind": "AutoPrepared",
+          "groups": [
+            {
+              "level": 1,
+              "spells": [
+                "Sleep",
+                "InflictWounds"
+              ]
+            },
+            {
+              "level": 3,
+              "spells": [
+                "Blindness",
+                "RayOfEnfeeblement"
+              ]
+            },
+            {
+              "level": 5,
+              "spells": [
+                "VampiricTouch",
+                "Fear"
+              ]
+            },
+            {
+              "level": 7,
+              "spells": [
+                "BlackTentacles",
+                "Confusion"
+              ]
+            },
+            {
+              "level": 9,
+              "spells": [
+                "Contagion",
+                "CloudKill"
+              ]
+            }
+          ]
+        },
+        {
+          "subclass": "DomainSun",
+          "class": "Cleric",
+          "feature": "AutoPreparedSpellsDomainSun",
+          "spells": [
+            "BurningHands",
+            "FaerieFire",
+            "ScorchingRay",
+            "Darkvision",
+            "Daylight",
+            "HypnoticPattern",
+            "FireShield",
+            "WallOfFire",
+            "FlameStrike",
+            "GreaterRestoration"
+          ],
+          "unlock": 1,
+          "kind": "AutoPrepared",
+          "groups": [
+            {
+              "level": 1,
+              "spells": [
+                "BurningHands",
+                "FaerieFire"
+              ]
+            },
+            {
+              "level": 3,
+              "spells": [
+                "ScorchingRay",
+                "Darkvision"
+              ]
+            },
+            {
+              "level": 5,
+              "spells": [
+                "Daylight",
+                "HypnoticPattern"
+              ]
+            },
+            {
+              "level": 7,
+              "spells": [
+                "FireShield",
+                "WallOfFire"
+              ]
+            },
+            {
+              "level": 9,
+              "spells": [
+                "FlameStrike",
+                "GreaterRestoration"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "CastSpellDruid": {
+      "guid": "117201265b662d349b3b7c7f67e15ef6",
+      "origin": "Class",
+      "ability": "Wisdom",
+      "content_pack": "BaseGame",
+      "spell_list": "SpellListDruid",
+      "restricted_schools": [],
+      "spell_knowledge": "WholeList",
+      "fixed_spell_tag": "",
+      "spell_readyness": "Prepared",
+      "spell_preparation_count": "AbilityBonusPlusLevel",
+      "slots_recharge": "LongRest",
+      "unique_level_slots": false,
+      "spell_casting_level": -1,
+      "cantrips_only": false,
+      "known_cantrips": [
+        2,
+        2,
+        2,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        5,
+        5,
+        5,
+        5
+      ],
+      "known_spells": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "scribed_spells": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "replaced_spells": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "slots_per_levels": [
+        {
+          "level": 1,
+          "slots": [
+            2,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "level": 2,
+          "slots": [
+            3,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "level": 3,
+          "slots": [
+            4,
+            2,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "level": 4,
+          "slots": [
+            4,
+            3,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "level": 5,
+          "slots": [
+            4,
+            3,
+            2,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "level": 6,
+          "slots": [
+            4,
+            3,
+            3,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "level": 7,
+          "slots": [
+            4,
+            3,
+            3,
+            1,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "level": 8,
+          "slots": [
+            4,
+            3,
+            3,
+            2,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "level": 9,
+          "slots": [
+            4,
+            3,
+            3,
+            3,
+            1,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "level": 10,
+          "slots": [
+            4,
+            3,
+            3,
+            3,
+            2,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "level": 11,
+          "slots": [
+            4,
+            3,
+            3,
+            3,
+            2,
+            1,
+            0,
+            0
+          ]
+        },
+        {
+          "level": 12,
+          "slots": [
+            4,
+            3,
+            3,
+            3,
+            2,
+            1,
+            0,
+            0
+          ]
+        },
+        {
+          "level": 13,
+          "slots": [
+            4,
+            3,
+            3,
+            3,
+            2,
+            1,
+            1,
+            0
+          ]
+        },
+        {
+          "level": 14,
+          "slots": [
+            4,
+            3,
+            3,
+            3,
+            2,
+            1,
+            1,
+            0
+          ]
+        },
+        {
+          "level": 15,
+          "slots": [
+            4,
+            3,
+            3,
+            3,
+            2,
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "level": 16,
+          "slots": [
+            4,
+            3,
+            3,
+            3,
+            2,
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "level": 17,
+          "slots": [
+            4,
+            3,
+            3,
+            3,
+            2,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "level": 18,
+          "slots": [
+            4,
+            3,
+            3,
+            3,
+            3,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "level": 19,
+          "slots": [
+            4,
+            3,
+            3,
+            3,
+            3,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "level": 20,
+          "slots": [
+            4,
+            3,
+            3,
+            3,
+            3,
+            0,
+            0,
+            0
+          ]
+        }
+      ],
+      "focus_type": "Druidic",
+      "has_access_to_invocations": false,
+      "cannot_upcast": false,
+      "class": "Druid",
+      "unlock": 1,
+      "spells": [
+        "AnnoyingBee",
+        "Guidance",
+        "PoisonSpray",
+        "ProduceFlame",
+        "Resistance",
+        "Shillelagh",
+        "Sparkle",
+        "VenomousSpike",
+        "AnimalFriendship",
+        "CharmPerson",
+        "CureWounds",
+        "DetectMagic",
+        "DetectPoisonAndDisease",
+        "Entangle",
+        "FaerieFire",
+        "FogCloud",
+        "Goodberry",
+        "HealingWord",
+        "Jump",
+        "Longstrider",
+        "Thunderwave",
+        "Barkskin",
+        "Darkvision",
+        "EnhanceAbility",
+        "FindTraps",
+        "FlameBlade",
+        "FlamingSphere",
+        "HeatMetal",
+        "HoldPerson",
+        "LesserRestoration",
+        "MoonBeam",
+        "ProtectionFromPoison",
+        "SpikeGrowth",
+        "PassWithoutTrace",
+        "CallLightning",
+        "ConjureAnimals",
+        "Daylight",
+        "DispelMagic",
+        "ProtectionFromEnergy",
+        "SleetStorm",
+        "WindWall",
+        "Blight",
+        "Confusion",
+        "ConjureMinorElementals",
+        "DominateBeast",
+        "FreedomOfMovement",
+        "GiantInsect",
+        "IceStorm",
+        "Stoneskin",
+        "WallOfFire",
+        "ConjureElemental",
+        "Contagion",
+        "GreaterRestoration",
+        "InsectPlague",
+        "MassCureWounds",
+        "ConjureFey",
+        "Heal",
+        "HeroesFeast",
+        "Sunbeam",
+        "WallOfThorns",
+        "Resurrection",
+        "Regenerate",
+        "FireStorm",
+        "Sunburst",
+        "Earthquake",
+        "Feeblemind"
+      ],
+      "supplements": [
+        {
+          "subclass": "CircleBalance",
+          "class": "Druid",
+          "feature": "AutoPreparedSpellsCircleBalance",
+          "spells": [
+            "PrayerOfHealing",
+            "CalmEmotions",
+            "MassHealingWord",
+            "Revivify",
+            "Banishment",
+            "Blight",
+            "MassCureWounds",
+            "CloudKill"
+          ],
+          "unlock": 2,
+          "kind": "AutoPrepared",
+          "groups": [
+            {
+              "level": 3,
+              "spells": [
+                "PrayerOfHealing",
+                "CalmEmotions"
+              ]
+            },
+            {
+              "level": 5,
+              "spells": [
+                "MassHealingWord",
+                "Revivify"
+              ]
+            },
+            {
+              "level": 7,
+              "spells": [
+                "Banishment",
+                "Blight"
+              ]
+            },
+            {
+              "level": 9,
+              "spells": [
+                "MassCureWounds",
+                "CloudKill"
+              ]
+            }
+          ]
+        },
+        {
+          "subclass": "CircleLand",
+          "class": "Druid",
+          "feature": "AutoPreparedSpellsCircleLandForest",
+          "spells": [
+            "Barkskin",
+            "SpiderClimb",
+            "CallLightning",
+            "Slow",
+            "PhantasmalKiller",
+            "FreedomOfMovement",
+            "InsectPlague",
+            "Contagion"
+          ],
+          "unlock": 3,
+          "kind": "AutoPrepared",
+          "groups": [
+            {
+              "level": 3,
+              "spells": [
+                "Barkskin",
+                "SpiderClimb"
+              ]
+            },
+            {
+              "level": 5,
+              "spells": [
+                "CallLightning",
+                "Slow"
+              ]
+            },
+            {
+              "level": 7,
+              "spells": [
+                "PhantasmalKiller",
+                "FreedomOfMovement"
+              ]
+            },
+            {
+              "level": 9,
+              "spells": [
+                "InsectPlague",
+                "Contagion"
+              ]
+            }
+          ]
+        },
+        {
+          "subclass": "CircleLand",
+          "class": "Druid",
+          "feature": "AutoPreparedSpellsCircleLandGrassland",
+          "spells": [
+            "Invisibility",
+            "PassWithoutTrace",
+            "Daylight",
+            "Haste",
+            "GreaterInvisibility",
+            "FreedomOfMovement",
+            "MindTwist",
+            "InsectPlague"
+          ],
+          "unlock": 3,
+          "kind": "AutoPrepared",
+          "groups": [
+            {
+              "level": 3,
+              "spells": [
+                "Invisibility",
+                "PassWithoutTrace"
+              ]
+            },
+            {
+              "level": 5,
+              "spells": [
+                "Daylight",
+                "Haste"
+              ]
+            },
+            {
+              "level": 7,
+              "spells": [
+                "GreaterInvisibility",
+                "FreedomOfMovement"
+              ]
+            },
+            {
+              "level": 9,
+              "spells": [
+                "MindTwist",
+                "InsectPlague"
+              ]
+            }
+          ]
+        },
+        {
+          "subclass": "CircleLand",
+          "class": "Druid",
+          "feature": "AutoPreparedSpellsCircleLandMountain",
+          "spells": [
+            "SpiderClimb",
+            "SpikeGrowth",
+            "LightningBolt",
+            "StinkingCloud",
+            "BlackTentacles",
+            "Stoneskin",
+            "CloudKill",
+            "HoldMonster"
+          ],
+          "unlock": 3,
+          "kind": "AutoPrepared",
+          "groups": [
+            {
+              "level": 3,
+              "spells": [
+                "SpiderClimb",
+                "SpikeGrowth"
+              ]
+            },
+            {
+              "level": 5,
+              "spells": [
+                "LightningBolt",
+                "StinkingCloud"
+              ]
+            },
+            {
+              "level": 7,
+              "spells": [
+                "BlackTentacles",
+                "Stoneskin"
+              ]
+            },
+            {
+              "level": 9,
+              "spells": [
+                "CloudKill",
+                "HoldMonster"
+              ]
+            }
+          ]
+        },
+        {
+          "subclass": "CircleLand",
+          "class": "Druid",
+          "feature": "AutoPreparedSpellsCircleLandSwamp",
+          "spells": [
+            "Darkness",
+            "AcidArrow",
+            "HypnoticPattern",
+            "StinkingCloud",
+            "Stoneskin",
+            "FreedomOfMovement",
+            "Contagion",
+            "InsectPlague"
+          ],
+          "unlock": 3,
+          "kind": "AutoPrepared",
+          "groups": [
+            {
+              "level": 3,
+              "spells": [
+                "Darkness",
+                "AcidArrow"
+              ]
+            },
+            {
+              "level": 5,
+              "spells": [
+                "HypnoticPattern",
+                "StinkingCloud"
+              ]
+            },
+            {
+              "level": 7,
+              "spells": [
+                "Stoneskin",
+                "FreedomOfMovement"
+              ]
+            },
+            {
+              "level": 9,
+              "spells": [
+                "Contagion",
+                "InsectPlague"
+              ]
+            }
+          ]
+        },
+        {
+          "subclass": "CircleLand",
+          "class": "Druid",
+          "feature": "AutoPreparedSpellsCircleLandDesert",
+          "spells": [
+            "Blur",
+            "Silence",
+            "CreateFood",
+            "ProtectionFromEnergy",
+            "Blight",
+            "GiantInsect",
+            "CloudKill",
+            "InsectPlague"
+          ],
+          "unlock": 3,
+          "kind": "AutoPrepared",
+          "groups": [
+            {
+              "level": 3,
+              "spells": [
+                "Blur",
+                "Silence"
+              ]
+            },
+            {
+              "level": 5,
+              "spells": [
+                "CreateFood",
+                "ProtectionFromEnergy"
+              ]
+            },
+            {
+              "level": 7,
+              "spells": [
+                "Blight",
+                "GiantInsect"
+              ]
+            },
+            {
+              "level": 9,
+              "spells": [
+                "CloudKill",
+                "InsectPlague"
+              ]
+            }
+          ]
+        },
+        {
+          "subclass": "CircleLand",
+          "class": "Druid",
+          "feature": "AutoPreparedSpellsCircleLandCoast",
+          "spells": [
+            "Invisibility",
+            "MistyStep",
+            "Daylight",
+            "CreateFood",
+            "DimensionDoor",
+            "FreedomOfMovement",
+            "ConjureElemental",
+            "DominatePerson"
+          ],
+          "unlock": 3,
+          "kind": "AutoPrepared",
+          "groups": [
+            {
+              "level": 3,
+              "spells": [
+                "Invisibility",
+                "MistyStep"
+              ]
+            },
+            {
+              "level": 5,
+              "spells": [
+                "Daylight",
+                "CreateFood"
+              ]
+            },
+            {
+              "level": 7,
+              "spells": [
+                "DimensionDoor",
+                "FreedomOfMovement"
+              ]
+            },
+            {
+              "level": 9,
+              "spells": [
+                "ConjureElemental",
+                "DominatePerson"
+              ]
+            }
+          ]
+        },
+        {
+          "subclass": "CircleLand",
+          "class": "Druid",
+          "feature": "AutoPreparedSpellsCircleLandArctic",
+          "spells": [
+            "HoldPerson",
+            "SpikeGrowth",
+            "SleetStorm",
+            "Slow",
+            "FreedomOfMovement",
+            "IceStorm",
+            "ConeOfCold",
+            "HoldMonster"
+          ],
+          "unlock": 3,
+          "kind": "AutoPrepared",
+          "groups": [
+            {
+              "level": 3,
+              "spells": [
+                "HoldPerson",
+                "SpikeGrowth"
+              ]
+            },
+            {
+              "level": 5,
+              "spells": [
+                "SleetStorm",
+                "Slow"
+              ]
+            },
+            {
+              "level": 7,
+              "spells": [
+                "FreedomOfMovement",
+                "IceStorm"
+              ]
+            },
+            {
+              "level": 9,
+              "spells": [
+                "ConeOfCold",
+                "HoldMonster"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "CastSpellPaladin": {
+      "guid": "803c9661a3804314cbe1cffaf61085ef",
+      "origin": "Class",
+      "ability": "Charisma",
+      "content_pack": "BaseGame",
+      "spell_list": "SpellListPaladin",
+      "restricted_schools": [],
+      "spell_knowledge": "WholeList",
+      "fixed_spell_tag": "",
+      "spell_readyness": "Prepared",
+      "spell_preparation_count": "AbilityBonusPlusHalfLevel",
+      "slots_recharge": "LongRest",
+      "unique_level_slots": false,
+      "spell_casting_level": -1,
+      "cantrips_only": false,
+      "known_cantrips": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "known_spells": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "scribed_spells": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "replaced_spells": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "slots_per_levels": [
+        {
+          "level": 1,
+          "slots": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "level": 2,
+          "slots": [
+            2,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "level": 3,
+          "slots": [
+            3,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "level": 4,
+          "slots": [
+            3,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "level": 5,
+          "slots": [
+            4,
+            2,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "level": 6,
+          "slots": [
+            4,
+            2,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "level": 7,
+          "slots": [
+            4,
+            3,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "level": 8,
+          "slots": [
+            4,
+            3,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "level": 9,
+          "slots": [
+            4,
+            3,
+            2,
+            0,
+            0
+          ]
+        },
+        {
+          "level": 10,
+          "slots": [
+            4,
+            3,
+            2,
+            0,
+            0
+          ]
+        },
+        {
+          "level": 11,
+          "slots": [
+            4,
+            3,
+            3,
+            0,
+            0
+          ]
+        },
+        {
+          "level": 12,
+          "slots": [
+            4,
+            3,
+            3,
+            0,
+            0
+          ]
+        },
+        {
+          "level": 13,
+          "slots": [
+            4,
+            3,
+            3,
+            1,
+            0
+          ]
+        },
+        {
+          "level": 14,
+          "slots": [
+            4,
+            3,
+            3,
+            1,
+            0
+          ]
+        },
+        {
+          "level": 15,
+          "slots": [
+            4,
+            3,
+            3,
+            2,
+            0
+          ]
+        },
+        {
+          "level": 16,
+          "slots": [
+            4,
+            3,
+            3,
+            2,
+            0
+          ]
+        },
+        {
+          "level": 17,
+          "slots": [
+            4,
+            3,
+            3,
+            0,
+            0
+          ]
+        },
+        {
+          "level": 18,
+          "slots": [
+            4,
+            3,
+            3,
+            0,
+            0
+          ]
+        },
+        {
+          "level": 19,
+          "slots": [
+            4,
+            3,
+            3,
+            0,
+            0
+          ]
+        },
+        {
+          "level": 20,
+          "slots": [
+            4,
+            3,
+            3,
+            0,
+            0
+          ]
+        }
+      ],
+      "focus_type": "Divine",
+      "has_access_to_invocations": false,
+      "cannot_upcast": false,
+      "class": "Paladin",
+      "unlock": 2,
+      "spells": [
+        "Bless",
+        "CureWounds",
+        "DetectEvilAndGood",
+        "DetectMagic",
+        "DivineFavor",
+        "Heroism",
+        "ProtectionFromEvilGood",
+        "ShieldOfFaith",
+        "Aid",
+        "BrandingSmite",
+        "LesserRestoration",
+        "MagicWeapon",
+        "ProtectionFromPoison",
+        "CreateFood",
+        "Daylight",
+        "RemoveCurse",
+        "DispelMagic",
+        "Revivify",
+        "Banishment",
+        "DeathWard",
+        "DispelEvilAndGood",
+        "RaiseDead"
+      ],
+      "supplements": [
+        {
+          "subclass": "OathOfDevotion",
+          "class": "Paladin",
+          "feature": "AutoPreparedSpellsOathOfDevotion",
+          "spells": [
+            "Shield",
+            "ProtectionFromEvilGood",
+            "LesserRestoration",
+            "Aid",
+            "DispelMagic",
+            "Revivify",
+            "GuardianOfFaith",
+            "FreedomOfMovement"
+          ],
+          "unlock": 3,
+          "kind": "AutoPrepared",
+          "groups": [
+            {
+              "level": 3,
+              "spells": [
+                "Shield",
+                "ProtectionFromEvilGood"
+              ]
+            },
+            {
+              "level": 5,
+              "spells": [
+                "LesserRestoration",
+                "Aid"
+              ]
+            },
+            {
+              "level": 9,
+              "spells": [
+                "DispelMagic",
+                "Revivify"
+              ]
+            },
+            {
+              "level": 13,
+              "spells": [
+                "GuardianOfFaith",
+                "FreedomOfMovement"
+              ]
+            }
+          ]
+        },
+        {
+          "subclass": "OathOfJugement",
+          "class": "Paladin",
+          "feature": "AutoPreparedSpellsOathOfJugement",
+          "spells": [
+            "GuidingBolt",
+            "ProtectionFromEvilGood",
+            "EnhanceAbility",
+            "HoldPerson",
+            "HypnoticPattern",
+            "Haste",
+            "Banishment",
+            "Blight"
+          ],
+          "unlock": 3,
+          "kind": "AutoPrepared",
+          "groups": [
+            {
+              "level": 3,
+              "spells": [
+                "GuidingBolt",
+                "ProtectionFromEvilGood"
+              ]
+            },
+            {
+              "level": 5,
+              "spells": [
+                "EnhanceAbility",
+                "HoldPerson"
+              ]
+            },
+            {
+              "level": 9,
+              "spells": [
+                "HypnoticPattern",
+                "Haste"
+              ]
+            },
+            {
+              "level": 13,
+              "spells": [
+                "Banishment",
+                "Blight"
+              ]
+            }
+          ]
+        },
+        {
+          "subclass": "OathOfTheMotherland",
+          "class": "Paladin",
+          "feature": "AutoPreparedSpellsOathOfMotherland",
+          "spells": [
+            "Bane",
+            "BurningHands",
+            "BrandingSmite",
+            "ScorchingRay",
+            "Fireball",
+            "DispelMagic",
+            "WallOfFire",
+            "FireShield"
+          ],
+          "unlock": 3,
+          "kind": "AutoPrepared",
+          "groups": [
+            {
+              "level": 3,
+              "spells": [
+                "Bane",
+                "BurningHands"
+              ]
+            },
+            {
+              "level": 5,
+              "spells": [
+                "BrandingSmite",
+                "ScorchingRay"
+              ]
+            },
+            {
+              "level": 9,
+              "spells": [
+                "Fireball",
+                "DispelMagic"
+              ]
+            },
+            {
+              "level": 13,
+              "spells": [
+                "WallOfFire",
+                "FireShield"
+              ]
+            }
+          ]
+        },
+        {
+          "subclass": "OathOfTirmar",
+          "class": "Paladin",
+          "feature": "AutoPreparedSpellsOathOfTirmar",
+          "spells": [
+            "Sleep",
+            "Shield",
+            "HoldPerson",
+            "Blindness",
+            "Daylight",
+            "Slow",
+            "DreadfulOmen",
+            "PhantasmalKiller"
+          ],
+          "unlock": 3,
+          "kind": "AutoPrepared",
+          "groups": [
+            {
+              "level": 3,
+              "spells": [
+                "Sleep",
+                "Shield"
+              ]
+            },
+            {
+              "level": 5,
+              "spells": [
+                "HoldPerson",
+                "Blindness"
+              ]
+            },
+            {
+              "level": 9,
+              "spells": [
+                "Daylight",
+                "Slow"
+              ]
+            },
+            {
+              "level": 13,
+              "spells": [
+                "DreadfulOmen",
+                "PhantasmalKiller"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "CastSpellRanger": {
+      "guid": "05918b7597e4f764aa89440656991e1d",
+      "origin": "Class",
+      "ability": "Wisdom",
+      "content_pack": "BaseGame",
+      "spell_list": "SpellListRanger",
+      "restricted_schools": [],
+      "spell_knowledge": "Selection",
+      "fixed_spell_tag": "",
+      "spell_readyness": "AllKnown",
+      "spell_preparation_count": "AbilityBonusPlusLevel",
+      "slots_recharge": "LongRest",
+      "unique_level_slots": false,
+      "spell_casting_level": -1,
+      "cantrips_only": false,
+      "known_cantrips": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "known_spells": [
+        0,
+        2,
+        3,
+        3,
+        4,
+        4,
+        5,
+        5,
+        6,
+        6,
+        7,
+        7,
+        8,
+        8,
+        9,
+        9,
+        10,
+        10,
+        11,
+        11
+      ],
+      "scribed_spells": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "replaced_spells": [
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "slots_per_levels": [
+        {
+          "level": 1,
+          "slots": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "level": 2,
+          "slots": [
+            2,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "level": 3,
+          "slots": [
+            3,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "level": 4,
+          "slots": [
+            3,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "level": 5,
+          "slots": [
+            4,
+            2,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "level": 6,
+          "slots": [
+            4,
+            2,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "level": 7,
+          "slots": [
+            4,
+            3,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "level": 8,
+          "slots": [
+            4,
+            3,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "level": 9,
+          "slots": [
+            4,
+            3,
+            2,
+            0,
+            0
+          ]
+        },
+        {
+          "level": 10,
+          "slots": [
+            4,
+            3,
+            2,
+            0,
+            0
+          ]
+        },
+        {
+          "level": 11,
+          "slots": [
+            4,
+            3,
+            3,
+            0,
+            0
+          ]
+        },
+        {
+          "level": 12,
+          "slots": [
+            4,
+            3,
+            3,
+            0,
+            0
+          ]
+        },
+        {
+          "level": 13,
+          "slots": [
+            4,
+            3,
+            3,
+            1,
+            0
+          ]
+        },
+        {
+          "level": 14,
+          "slots": [
+            4,
+            3,
+            3,
+            1,
+            0
+          ]
+        },
+        {
+          "level": 15,
+          "slots": [
+            4,
+            3,
+            3,
+            2,
+            0
+          ]
+        },
+        {
+          "level": 16,
+          "slots": [
+            4,
+            3,
+            3,
+            2,
+            0
+          ]
+        },
+        {
+          "level": 17,
+          "slots": [
+            4,
+            3,
+            3,
+            0,
+            0
+          ]
+        },
+        {
+          "level": 18,
+          "slots": [
+            4,
+            3,
+            3,
+            0,
+            0
+          ]
+        },
+        {
+          "level": 19,
+          "slots": [
+            4,
+            3,
+            3,
+            0,
+            0
+          ]
+        },
+        {
+          "level": 20,
+          "slots": [
+            4,
+            3,
+            3,
+            0,
+            0
+          ]
+        }
+      ],
+      "focus_type": "Druidic",
+      "has_access_to_invocations": false,
+      "cannot_upcast": false,
+      "class": "Ranger",
+      "unlock": 2,
+      "spells": [
+        "AnimalFriendship",
+        "CureWounds",
+        "FogCloud",
+        "DetectMagic",
+        "HuntersMark",
+        "Jump",
+        "Longstrider",
+        "Goodberry",
+        "Barkskin",
+        "Darkvision",
+        "FindTraps",
+        "LesserRestoration",
+        "PassWithoutTrace",
+        "ProtectionFromPoison",
+        "Silence",
+        "SpikeGrowth",
+        "Daylight",
+        "ProtectionFromEnergy",
+        "ConjureAnimals",
+        "WindWall",
+        "FreedomOfMovement",
+        "Stoneskin"
+      ],
+      "supplements": []
+    },
+    "CastSpellSorcerer": {
+      "guid": "07d0f4afcef6b864983f59dd8a38a5c7",
+      "origin": "Class",
+      "ability": "Charisma",
+      "content_pack": "BaseGame",
+      "spell_list": "SpellListSorcerer",
+      "restricted_schools": [],
+      "spell_knowledge": "Selection",
+      "fixed_spell_tag": "",
+      "spell_readyness": "AllKnown",
+      "spell_preparation_count": "AbilityBonusPlusLevel",
+      "slots_recharge": "LongRest",
+      "unique_level_slots": false,
+      "spell_casting_level": -1,
+      "cantrips_only": false,
+      "known_cantrips": [
+        4,
+        4,
+        4,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        5,
+        5,
+        5,
+        5
+      ],
+      "known_spells": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        12,
+        13,
+        13,
+        14,
+        14,
+        0,
+        0,
+        0,
+        0
+      ],
+      "scribed_spells": [
+        6,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "replaced_spells": [
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "slots_per_levels": [
+        {
+          "level": 1,
+          "slots": [
+            2,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "level": 2,
+          "slots": [
+            3,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "level": 3,
+          "slots": [
+            4,
+            2,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "level": 4,
+          "slots": [
+            4,
+            3,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "level": 5,
+          "slots": [
+            4,
+            3,
+            2,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "level": 6,
+          "slots": [
+            4,
+            3,
+            3,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "level": 7,
+          "slots": [
+            4,
+            3,
+            3,
+            1,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "level": 8,
+          "slots": [
+            4,
+            3,
+            3,
+            2,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "level": 9,
+          "slots": [
+            4,
+            3,
+            3,
+            3,
+            1,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "level": 10,
+          "slots": [
+            4,
+            3,
+            3,
+            3,
+            2,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "level": 11,
+          "slots": [
+            4,
+            3,
+            3,
+            3,
+            2,
+            1,
+            0,
+            0
+          ]
+        },
+        {
+          "level": 12,
+          "slots": [
+            4,
+            3,
+            3,
+            3,
+            2,
+            1,
+            0,
+            0
+          ]
+        },
+        {
+          "level": 13,
+          "slots": [
+            4,
+            3,
+            3,
+            3,
+            2,
+            1,
+            1,
+            0
+          ]
+        },
+        {
+          "level": 14,
+          "slots": [
+            4,
+            3,
+            3,
+            3,
+            2,
+            1,
+            1,
+            0
+          ]
+        },
+        {
+          "level": 15,
+          "slots": [
+            4,
+            3,
+            3,
+            3,
+            2,
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "level": 16,
+          "slots": [
+            4,
+            3,
+            3,
+            3,
+            2,
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "level": 17,
+          "slots": [
+            4,
+            3,
+            3,
+            3,
+            2,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "level": 18,
+          "slots": [
+            4,
+            3,
+            3,
+            3,
+            3,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "level": 19,
+          "slots": [
+            4,
+            3,
+            3,
+            3,
+            3,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "level": 20,
+          "slots": [
+            4,
+            3,
+            3,
+            3,
+            3,
+            0,
+            0,
+            0
+          ]
+        }
+      ],
+      "focus_type": "Arcane",
+      "has_access_to_invocations": false,
+      "cannot_upcast": false,
+      "class": "Sorcerer",
+      "unlock": 1,
+      "spells": [
+        "AnnoyingBee",
+        "AcidSplash",
+        "ChillTouch",
+        "DancingLights",
+        "Dazzle",
+        "FireBolt",
+        "Light",
+        "PoisonSpray",
+        "RayOfFrost",
+        "ShadowDagger",
+        "ShadowArmor",
+        "Shine",
+        "ShockingGrasp",
+        "Sparkle",
+        "TrueStrike",
+        "BurningHands",
+        "CharmPerson",
+        "ColorSpray",
+        "ComprehendLanguages",
+        "DetectMagic",
+        "ExpeditiousRetreat",
+        "FalseLife",
+        "FeatherFall",
+        "FogCloud",
+        "Jump",
+        "MageArmor",
+        "MagicMissile",
+        "Shield",
+        "Sleep",
+        "Thunderwave",
+        "BurningHands_B",
+        "Blindness",
+        "Blur",
+        "Darkness",
+        "Darkvision",
+        "HoldPerson",
+        "Invisibility",
+        "Knock",
+        "Levitate",
+        "MistyStep",
+        "RayOfEnfeeblement",
+        "ScorchingRay",
+        "SeeInvisibility",
+        "Shatter",
+        "SpiderClimb",
+        "Counterspell",
+        "Daylight",
+        "DispelMagic",
+        "Fear",
+        "Fireball",
+        "Fly",
+        "Haste",
+        "HypnoticPattern",
+        "LightningBolt",
+        "ProtectionFromEnergy",
+        "SleetStorm",
+        "Slow",
+        "StinkingCloud",
+        "Tongues",
+        "Banishment",
+        "Blight",
+        "Confusion",
+        "DimensionDoor",
+        "DominateBeast",
+        "GreaterInvisibility",
+        "IceStorm",
+        "Stoneskin",
+        "WallOfFire",
+        "CloudKill",
+        "ConeOfCold",
+        "DominatePerson",
+        "HoldMonster",
+        "MindTwist",
+        "ChainLightning",
+        "CircleOfDeath",
+        "Disintegrate",
+        "Eyebite",
+        "GlobeOfInvulnerability",
+        "Sunbeam",
+        "TrueSeeing",
+        "FingerOfDeath",
+        "FireStorm",
+        "DelayedBlastFireball",
+        "PrismaticSpray",
+        "GravitySlam",
+        "PowerWordStun",
+        "IncendiaryCloud",
+        "DominateMonster",
+        "Sunburst",
+        "Earthquake"
+      ],
+      "supplements": [
+        {
+          "subclass": "SorcerousChildRift",
+          "class": "Sorcerer",
+          "feature": "AutoPreparedSpellsSorcererChildRift",
+          "spells": [
+            "GuidingBolt",
+            "Aid",
+            "Daylight",
+            "Banishment",
+            "GreaterRestoration"
+          ],
+          "unlock": 1,
+          "kind": "AutoPrepared",
+          "groups": [
+            {
+              "level": 1,
+              "spells": [
+                "GuidingBolt"
+              ]
+            },
+            {
+              "level": 3,
+              "spells": [
+                "Aid"
+              ]
+            },
+            {
+              "level": 5,
+              "spells": [
+                "Daylight"
+              ]
+            },
+            {
+              "level": 7,
+              "spells": [
+                "Banishment"
+              ]
+            },
+            {
+              "level": 9,
+              "spells": [
+                "GreaterRestoration"
+              ]
+            }
+          ]
+        },
+        {
+          "subclass": "SorcerousDraconicBloodline",
+          "class": "Sorcerer",
+          "feature": "AutoPreparedSpellsSorcereDraconicBloodline",
+          "spells": [
+            "Shield",
+            "MistyStep",
+            "Counterspell",
+            "GreaterInvisibility",
+            "HoldMonster"
+          ],
+          "unlock": 1,
+          "kind": "AutoPrepared",
+          "groups": [
+            {
+              "level": 1,
+              "spells": [
+                "Shield"
+              ]
+            },
+            {
+              "level": 3,
+              "spells": [
+                "MistyStep"
+              ]
+            },
+            {
+              "level": 5,
+              "spells": [
+                "Counterspell"
+              ]
+            },
+            {
+              "level": 7,
+              "spells": [
+                "GreaterInvisibility"
+              ]
+            },
+            {
+              "level": 9,
+              "spells": [
+                "HoldMonster"
+              ]
+            }
+          ]
+        },
+        {
+          "subclass": "SorcerousHauntedSoul",
+          "class": "Sorcerer",
+          "feature": "AutoPreparedSpellsSorcererHauntedSoul",
+          "spells": [
+            "InflictWounds",
+            "RayOfEnfeeblement",
+            "Fear",
+            "PhantasmalKiller",
+            "MindTwist"
+          ],
+          "unlock": 1,
+          "kind": "AutoPrepared",
+          "groups": [
+            {
+              "level": 1,
+              "spells": [
+                "InflictWounds"
+              ]
+            },
+            {
+              "level": 3,
+              "spells": [
+                "RayOfEnfeeblement"
+              ]
+            },
+            {
+              "level": 5,
+              "spells": [
+                "Fear"
+              ]
+            },
+            {
+              "level": 7,
+              "spells": [
+                "PhantasmalKiller"
+              ]
+            },
+            {
+              "level": 9,
+              "spells": [
+                "MindTwist"
+              ]
+            }
+          ]
+        },
+        {
+          "subclass": "SorcerousManaPainter",
+          "class": "Sorcerer",
+          "feature": "AutoPreparedSpellsSorcererManaPainter",
+          "spells": [
+            "Entangle",
+            "Barkskin",
+            "SleetStorm",
+            "FireShield",
+            "ConjureElemental"
+          ],
+          "unlock": 1,
+          "kind": "AutoPrepared",
+          "groups": [
+            {
+              "level": 1,
+              "spells": [
+                "Entangle"
+              ]
+            },
+            {
+              "level": 3,
+              "spells": [
+                "Barkskin"
+              ]
+            },
+            {
+              "level": 5,
+              "spells": [
+                "SleetStorm"
+              ]
+            },
+            {
+              "level": 7,
+              "spells": [
+                "FireShield"
+              ]
+            },
+            {
+              "level": 9,
+              "spells": [
+                "ConjureElemental"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "CastSpellWarlock": {
+      "guid": "e6839e1384d509e47b5f88d1f3ffa7cd",
+      "origin": "Class",
+      "ability": "Charisma",
+      "content_pack": "BaseGame",
+      "spell_list": "SpellListWarlock",
+      "restricted_schools": [],
+      "spell_knowledge": "Selection",
+      "fixed_spell_tag": "",
+      "spell_readyness": "AllKnown",
+      "spell_preparation_count": "AbilityBonusPlusLevel",
+      "slots_recharge": "ShortRest",
+      "unique_level_slots": true,
+      "spell_casting_level": -1,
+      "cantrips_only": false,
+      "known_cantrips": [
+        2,
+        2,
+        2,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        5,
+        5,
+        5,
+        5
+      ],
+      "known_spells": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        10,
+        11,
+        11,
+        12,
+        12,
+        13,
+        13,
+        0,
+        0,
+        0,
+        0
+      ],
+      "scribed_spells": [
+        6,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "replaced_spells": [
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "slots_per_levels": [
+        {
+          "level": 1,
+          "slots": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "level": 2,
+          "slots": [
+            2,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "level": 3,
+          "slots": [
+            0,
+            2,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "level": 4,
+          "slots": [
+            0,
+            2,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "level": 5,
+          "slots": [
+            0,
+            0,
+            2,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "level": 6,
+          "slots": [
+            0,
+            0,
+            2,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "level": 7,
+          "slots": [
+            0,
+            0,
+            0,
+            2,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "level": 8,
+          "slots": [
+            0,
+            0,
+            0,
+            2,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "level": 9,
+          "slots": [
+            0,
+            0,
+            0,
+            0,
+            2,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "level": 10,
+          "slots": [
+            0,
+            0,
+            0,
+            0,
+            2,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "level": 11,
+          "slots": [
+            0,
+            0,
+            0,
+            0,
+            3,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "level": 12,
+          "slots": [
+            0,
+            0,
+            0,
+            0,
+            3,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "level": 13,
+          "slots": [
+            0,
+            0,
+            0,
+            0,
+            3,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "level": 14,
+          "slots": [
+            0,
+            0,
+            0,
+            0,
+            3,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "level": 15,
+          "slots": [
+            0,
+            0,
+            0,
+            0,
+            3,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "level": 16,
+          "slots": [
+            0,
+            0,
+            0,
+            0,
+            3,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "level": 17,
+          "slots": [
+            4,
+            3,
+            3,
+            3,
+            2,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "level": 18,
+          "slots": [
+            4,
+            3,
+            3,
+            3,
+            3,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "level": 19,
+          "slots": [
+            4,
+            3,
+            3,
+            3,
+            3,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "level": 20,
+          "slots": [
+            4,
+            3,
+            3,
+            3,
+            3,
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      ],
+      "focus_type": "Arcane",
+      "has_access_to_invocations": true,
+      "cannot_upcast": false,
+      "class": "Warlock",
+      "unlock": 1,
+      "spells": [
+        "ChillTouch",
+        "Dazzle",
+        "EldritchBlast",
+        "PoisonSpray",
+        "ShadowDagger",
+        "ShadowArmor",
+        "Sparkle",
+        "TrueStrike",
+        "CharmPerson",
+        "ComprehendLanguages",
+        "ExpeditiousRetreat",
+        "HellishRebuke",
+        "Malediction",
+        "ProtectionFromEvilGood",
+        "Darkness",
+        "HoldPerson",
+        "Invisibility",
+        "MistyStep",
+        "RayOfEnfeeblement",
+        "Shatter",
+        "SpiderClimb",
+        "Counterspell",
+        "DispelMagic",
+        "Fear",
+        "Fly",
+        "HypnoticPattern",
+        "RemoveCurse",
+        "Tongues",
+        "VampiricTouch",
+        "Banishment",
+        "Blight",
+        "DimensionDoor",
+        "DreadfulOmen",
+        "HoldMonster",
+        "MindTwist",
+        "CircleOfDeath",
+        "ConjureFey",
+        "Eyebite",
+        "TrueSeeing",
+        "FingerOfDeath",
+        "GravitySlam",
+        "DominateMonster",
+        "Feeblemind",
+        "PowerWordStun"
+      ],
+      "supplements": [
+        {
+          "subclass": "PatronFiend",
+          "class": "Warlock",
+          "feature": "MagicAffinityPatronFiendExpandedSpells",
+          "spells": [
+            "BurningHands",
+            "Bane",
+            "Blindness",
+            "ScorchingRay",
+            "Fireball",
+            "StinkingCloud",
+            "FireShield",
+            "WallOfFire",
+            "FlameStrike",
+            "Contagion"
+          ],
+          "unlock": 1,
+          "kind": "Expanded",
+          "spell_list": "SpellListPatronFiend"
+        },
+        {
+          "subclass": "PatronHive",
+          "class": "Warlock",
+          "feature": "MagicAffinityPatronHiveExpandedSpells",
+          "spells": [
+            "DetectPoisonAndDisease",
+            "InflictWounds",
+            "AcidArrow",
+            "CalmEmotions",
+            "LightningBolt",
+            "StinkingCloud",
+            "GiantInsect",
+            "Stoneskin",
+            "CloudKill",
+            "InsectPlague"
+          ],
+          "unlock": 1,
+          "kind": "Expanded",
+          "spell_list": "SpellListPatronHive"
+        },
+        {
+          "subclass": "PatronTimekeeper",
+          "class": "Warlock",
+          "feature": "MagicAffinityPatronTimekeeperExpandedSpells",
+          "spells": [
+            "Longstrider",
+            "MagicMissile",
+            "Blur",
+            "CalmEmotions",
+            "Haste",
+            "Slow",
+            "GreaterInvisibility",
+            "PhantasmalKiller",
+            "RaiseDead",
+            "DominatePerson"
+          ],
+          "unlock": 1,
+          "kind": "Expanded",
+          "spell_list": "SpellListPatronTimekeeper"
+        },
+        {
+          "subclass": "PatronTree",
+          "class": "Warlock",
+          "feature": "MagicAffinityPatronTreeExpandedSpells",
+          "spells": [
+            "Entangle",
+            "FogCloud",
+            "Barkskin",
+            "SpikeGrowth",
+            "BestowCurse",
+            "ConjureAnimals",
+            "Confusion",
+            "PhantasmalKiller",
+            "Contagion",
+            "DominatePerson"
+          ],
+          "unlock": 1,
+          "kind": "Expanded",
+          "spell_list": "SpellListPatronTree"
+        }
+      ]
+    },
+    "CastSpellWizard": {
+      "guid": "399373f8f5f9ede498cb06ca39268290",
+      "origin": "Class",
+      "ability": "Intelligence",
+      "content_pack": "BaseGame",
+      "spell_list": "SpellListWizard",
+      "restricted_schools": [],
+      "spell_knowledge": "Spellbook",
+      "fixed_spell_tag": "",
+      "spell_readyness": "Prepared",
+      "spell_preparation_count": "AbilityBonusPlusLevel",
+      "slots_recharge": "LongRest",
+      "unique_level_slots": false,
+      "spell_casting_level": -1,
+      "cantrips_only": false,
+      "known_cantrips": [
+        3,
+        3,
+        3,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5
+      ],
+      "known_spells": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "scribed_spells": [
+        6,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "replaced_spells": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "slots_per_levels": [
+        {
+          "level": 1,
+          "slots": [
+            2,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "level": 2,
+          "slots": [
+            3,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "level": 3,
+          "slots": [
+            4,
+            2,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "level": 4,
+          "slots": [
+            4,
+            3,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "level": 5,
+          "slots": [
+            4,
+            3,
+            2,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "level": 6,
+          "slots": [
+            4,
+            3,
+            3,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "level": 7,
+          "slots": [
+            4,
+            3,
+            3,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "level": 8,
+          "slots": [
+            4,
+            3,
+            3,
+            2,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "level": 9,
+          "slots": [
+            4,
+            3,
+            3,
+            3,
+            1,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "level": 10,
+          "slots": [
+            4,
+            3,
+            3,
+            3,
+            2,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "level": 11,
+          "slots": [
+            4,
+            3,
+            3,
+            3,
+            2,
+            1,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "level": 12,
+          "slots": [
+            4,
+            3,
+            3,
+            3,
+            2,
+            1,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "level": 13,
+          "slots": [
+            4,
+            3,
+            3,
+            3,
+            2,
+            1,
+            1,
+            0,
+            0
+          ]
+        },
+        {
+          "level": 14,
+          "slots": [
+            4,
+            3,
+            3,
+            3,
+            2,
+            1,
+            1,
+            0,
+            0
+          ]
+        },
+        {
+          "level": 15,
+          "slots": [
+            4,
+            3,
+            3,
+            3,
+            2,
+            1,
+            1,
+            1,
+            0
+          ]
+        },
+        {
+          "level": 16,
+          "slots": [
+            4,
+            3,
+            3,
+            3,
+            2,
+            1,
+            1,
+            1,
+            0
+          ]
+        },
+        {
+          "level": 17,
+          "slots": [
+            4,
+            3,
+            3,
+            3,
+            2,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "level": 18,
+          "slots": [
+            4,
+            3,
+            3,
+            3,
+            3,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "level": 19,
+          "slots": [
+            4,
+            3,
+            3,
+            3,
+            3,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "level": 20,
+          "slots": [
+            4,
+            3,
+            3,
+            3,
+            3,
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      ],
+      "focus_type": "Arcane",
+      "has_access_to_invocations": false,
+      "cannot_upcast": false,
+      "class": "Wizard",
+      "unlock": 1,
+      "spells": [
+        "AnnoyingBee",
+        "AcidSplash",
+        "ChillTouch",
+        "DancingLights",
+        "Dazzle",
+        "FireBolt",
+        "Light",
+        "PoisonSpray",
+        "RayOfFrost",
+        "ShockingGrasp",
+        "TrueStrike",
+        "ShadowDagger",
+        "ShadowArmor",
+        "Shine",
+        "Sparkle",
+        "BurningHands",
+        "BurningHands_B",
+        "CharmPerson",
+        "ColorSpray",
+        "ComprehendLanguages",
+        "DetectMagic",
+        "ExpeditiousRetreat",
+        "FalseLife",
+        "FeatherFall",
+        "FogCloud",
+        "Grease",
+        "HideousLaughter",
+        "Identify",
+        "Jump",
+        "Longstrider",
+        "MageArmor",
+        "MagicMissile",
+        "ProtectionFromEvilGood",
+        "Shield",
+        "Sleep",
+        "Thunderwave",
+        "AcidArrow",
+        "Blindness",
+        "Blur",
+        "Darkness",
+        "Darkvision",
+        "FlamingSphere",
+        "HoldPerson",
+        "Invisibility",
+        "Knock",
+        "Levitate",
+        "MagicWeapon",
+        "MistyStep",
+        "RayOfEnfeeblement",
+        "ScorchingRay",
+        "SeeInvisibility",
+        "SpiderClimb",
+        "Shatter",
+        "BestowCurse",
+        "Counterspell",
+        "DispelMagic",
+        "Fear",
+        "Fireball",
+        "Fly",
+        "Haste",
+        "HypnoticPattern",
+        "LightningBolt",
+        "ProtectionFromEnergy",
+        "RemoveCurse",
+        "Slow",
+        "StinkingCloud",
+        "Tongues",
+        "VampiricTouch",
+        "SleetStorm",
+        "IdentifyCreatures",
+        "Banishment",
+        "BlackTentacles",
+        "Blight",
+        "Confusion",
+        "ConjureMinorElementals",
+        "DimensionDoor",
+        "FireShield",
+        "GreaterInvisibility",
+        "IceStorm",
+        "PhantasmalKiller",
+        "Stoneskin",
+        "WallOfFire",
+        "CloudKill",
+        "ConeOfCold",
+        "ConjureElemental",
+        "DominatePerson",
+        "HoldMonster",
+        "MindTwist",
+        "CircleOfDeath",
+        "ChainLightning",
+        "Disintegrate",
+        "Eyebite",
+        "FreezingSphere",
+        "GlobeOfInvulnerability",
+        "Hilarity",
+        "Sunbeam",
+        "TrueSeeing",
+        "ArcaneSword",
+        "FingerOfDeath",
+        "DelayedBlastFireball",
+        "PrismaticSpray",
+        "Symbol",
+        "GravitySlam",
+        "DominateMonster",
+        "IncendiaryCloud",
+        "Feeblemind",
+        "Maze",
+        "PowerWordStun"
+      ],
+      "supplements": [
+        {
+          "subclass": "TraditionGreenmage",
+          "class": "Wizard",
+          "feature": "MagicAffinityGreenmageGreenMagicList",
+          "spells": [
+            "AnimalFriendship",
+            "DetectPoisonAndDisease",
+            "Entangle",
+            "FaerieFire",
+            "Goodberry",
+            "HuntersMark",
+            "Longstrider",
+            "Barkskin",
+            "PassWithoutTrace",
+            "LesserRestoration",
+            "FindTraps",
+            "ProtectionFromPoison",
+            "CallLightning",
+            "ConjureAnimals",
+            "CreateFood",
+            "Daylight",
+            "WindWall",
+            "DominateBeast",
+            "FreedomOfMovement",
+            "GiantInsect",
+            "IdentifyCreatures",
+            "Contagion",
+            "InsectPlague",
+            "ConjureFey",
+            "HeroesFeast",
+            "WallOfThorns",
+            "FireStorm",
+            "Regenerate",
+            "Resurrection",
+            "Earthquake",
+            "Sunburst",
+            "Thunderstorm"
+          ],
+          "unlock": 2,
+          "kind": "Expanded",
+          "spell_list": "SpellListWizardGreenmage"
+        }
+      ]
+    },
+    "CastSpellMartialSpellBlade": {
+      "guid": "31c1daa99cbaf7146a5bd38bfafdbd36",
+      "origin": "Subclass",
+      "ability": "Intelligence",
+      "content_pack": "BaseGame",
+      "spell_list": "SpellListWizard",
+      "restricted_schools": [
+        "SchoolConjuration",
+        "SchoolEnchantment",
+        "SchoolEvocation",
+        "SchoolTransmutation"
+      ],
+      "spell_knowledge": "Selection",
+      "fixed_spell_tag": "",
+      "spell_readyness": "AllKnown",
+      "spell_preparation_count": "AbilityBonusPlusLevel",
+      "slots_recharge": "LongRest",
+      "unique_level_slots": false,
+      "spell_casting_level": -1,
+      "cantrips_only": false,
+      "known_cantrips": [
+        0,
+        0,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "known_spells": [
+        0,
+        0,
+        3,
+        4,
+        4,
+        4,
+        5,
+        6,
+        6,
+        7,
+        8,
+        8,
+        9,
+        10,
+        10,
+        11,
+        11,
+        11,
+        12,
+        12
+      ],
+      "scribed_spells": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "replaced_spells": [
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "slots_per_levels": [
+        {
+          "level": 1,
+          "slots": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "level": 2,
+          "slots": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "level": 3,
+          "slots": [
+            2,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "level": 4,
+          "slots": [
+            3,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "level": 5,
+          "slots": [
+            3,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "level": 6,
+          "slots": [
+            3,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "level": 7,
+          "slots": [
+            4,
+            2,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "level": 8,
+          "slots": [
+            4,
+            2,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "level": 9,
+          "slots": [
+            4,
+            2,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "level": 10,
+          "slots": [
+            4,
+            3,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "level": 11,
+          "slots": [
+            4,
+            3,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "level": 12,
+          "slots": [
+            4,
+            3,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "level": 13,
+          "slots": [
+            4,
+            3,
+            2,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "level": 14,
+          "slots": [
+            4,
+            3,
+            2,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "level": 15,
+          "slots": [
+            4,
+            3,
+            2,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "level": 16,
+          "slots": [
+            4,
+            3,
+            3,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "level": 17,
+          "slots": [
+            4,
+            3,
+            3,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "level": 18,
+          "slots": [
+            4,
+            3,
+            3,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "level": 19,
+          "slots": [
+            4,
+            3,
+            3,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "level": 20,
+          "slots": [
+            4,
+            3,
+            3,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      ],
+      "focus_type": "Arcane",
+      "has_access_to_invocations": false,
+      "cannot_upcast": false,
+      "subclass": "MartialSpellblade",
+      "subclass_guid": "09e74bece88a0c74a97f67f542ad3046",
+      "unlock": 3,
+      "class": "Fighter",
+      "spells": [
+        "AcidSplash",
+        "DancingLights",
+        "FireBolt",
+        "Light",
+        "PoisonSpray",
+        "RayOfFrost",
+        "ShockingGrasp",
+        "Shine",
+        "Sparkle",
+        "BurningHands",
+        "BurningHands_B",
+        "CharmPerson",
+        "ExpeditiousRetreat",
+        "FeatherFall",
+        "FogCloud",
+        "Grease",
+        "HideousLaughter",
+        "Jump",
+        "Longstrider",
+        "MagicMissile",
+        "Sleep",
+        "Thunderwave",
+        "AcidArrow",
+        "Darkness",
+        "Darkvision",
+        "FlamingSphere",
+        "HoldPerson",
+        "Knock",
+        "Levitate",
+        "MagicWeapon",
+        "MistyStep",
+        "ScorchingRay",
+        "SpiderClimb",
+        "Shatter",
+        "Fireball",
+        "Fly",
+        "Haste",
+        "LightningBolt",
+        "Slow",
+        "StinkingCloud",
+        "SleetStorm",
+        "BlackTentacles",
+        "Confusion",
+        "ConjureMinorElementals",
+        "DimensionDoor",
+        "FireShield",
+        "IceStorm",
+        "WallOfFire",
+        "CloudKill",
+        "ConeOfCold",
+        "ConjureElemental",
+        "DominatePerson",
+        "HoldMonster",
+        "MindTwist",
+        "ChainLightning",
+        "Disintegrate",
+        "FreezingSphere",
+        "Hilarity",
+        "Sunbeam",
+        "ArcaneSword",
+        "DelayedBlastFireball",
+        "PrismaticSpray",
+        "GravitySlam",
+        "DominateMonster",
+        "IncendiaryCloud",
+        "Feeblemind",
+        "PowerWordStun"
+      ],
+      "supplements": []
+    },
+    "CastSpellShadowcaster": {
+      "guid": "48dca36174f012e46a1c1a7ef190965e",
+      "origin": "Subclass",
+      "ability": "Intelligence",
+      "content_pack": "BaseGame",
+      "spell_list": "SpellListWizard",
+      "restricted_schools": [
+        "SchoolAbjuration",
+        "SchoolDivination",
+        "SchoolIllusion",
+        "SchoolNecromancy"
+      ],
+      "spell_knowledge": "Selection",
+      "fixed_spell_tag": "",
+      "spell_readyness": "AllKnown",
+      "spell_preparation_count": "AbilityBonusPlusLevel",
+      "slots_recharge": "LongRest",
+      "unique_level_slots": false,
+      "spell_casting_level": -1,
+      "cantrips_only": false,
+      "known_cantrips": [
+        0,
+        0,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "known_spells": [
+        0,
+        0,
+        3,
+        4,
+        4,
+        4,
+        5,
+        6,
+        6,
+        7,
+        8,
+        8,
+        9,
+        10,
+        10,
+        11,
+        11,
+        11,
+        12,
+        13
+      ],
+      "scribed_spells": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "replaced_spells": [
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "slots_per_levels": [
+        {
+          "level": 1,
+          "slots": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "level": 2,
+          "slots": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "level": 3,
+          "slots": [
+            2,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "level": 4,
+          "slots": [
+            3,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "level": 5,
+          "slots": [
+            3,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "level": 6,
+          "slots": [
+            3,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "level": 7,
+          "slots": [
+            4,
+            2,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "level": 8,
+          "slots": [
+            4,
+            2,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "level": 9,
+          "slots": [
+            4,
+            2,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "level": 10,
+          "slots": [
+            4,
+            3,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "level": 11,
+          "slots": [
+            4,
+            3,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "level": 12,
+          "slots": [
+            4,
+            3,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "level": 13,
+          "slots": [
+            4,
+            3,
+            2,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "level": 14,
+          "slots": [
+            4,
+            3,
+            2,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "level": 15,
+          "slots": [
+            4,
+            3,
+            2,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "level": 16,
+          "slots": [
+            4,
+            3,
+            3,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "level": 17,
+          "slots": [
+            4,
+            3,
+            3,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "level": 18,
+          "slots": [
+            4,
+            3,
+            3,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "level": 19,
+          "slots": [
+            4,
+            3,
+            3,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "level": 20,
+          "slots": [
+            4,
+            3,
+            3,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      ],
+      "focus_type": "Arcane",
+      "has_access_to_invocations": false,
+      "cannot_upcast": false,
+      "subclass": "RoguishShadowCaster",
+      "subclass_guid": "c5672e851a6615d4598b5ec32c3ff3dc",
+      "unlock": 3,
+      "class": "Rogue",
+      "spells": [
+        "AnnoyingBee",
+        "ChillTouch",
+        "Dazzle",
+        "TrueStrike",
+        "ShadowDagger",
+        "ShadowArmor",
+        "ColorSpray",
+        "ComprehendLanguages",
+        "DetectMagic",
+        "FalseLife",
+        "Identify",
+        "MageArmor",
+        "ProtectionFromEvilGood",
+        "Shield",
+        "Blindness",
+        "Blur",
+        "Invisibility",
+        "RayOfEnfeeblement",
+        "SeeInvisibility",
+        "BestowCurse",
+        "Counterspell",
+        "DispelMagic",
+        "Fear",
+        "HypnoticPattern",
+        "ProtectionFromEnergy",
+        "RemoveCurse",
+        "Tongues",
+        "VampiricTouch",
+        "IdentifyCreatures",
+        "Banishment",
+        "Blight",
+        "GreaterInvisibility",
+        "PhantasmalKiller",
+        "Stoneskin",
+        "CircleOfDeath",
+        "Eyebite",
+        "GlobeOfInvulnerability",
+        "TrueSeeing",
+        "FingerOfDeath",
+        "Symbol",
+        "Maze"
+      ],
+      "supplements": []
+    },
+    "CastSpellTraditionLight": {
+      "guid": "4822a86731024b94aa49c50593690006",
+      "origin": "Subclass",
+      "ability": "Wisdom",
+      "content_pack": "InnerStrength",
+      "spell_list": "SpellListMonkTraditionLight",
+      "restricted_schools": [],
+      "spell_knowledge": "FixedList",
+      "fixed_spell_tag": "",
+      "spell_readyness": "AllKnown",
+      "spell_preparation_count": "AbilityBonusPlusLevel",
+      "slots_recharge": "AtWill",
+      "unique_level_slots": false,
+      "spell_casting_level": -1,
+      "cantrips_only": false,
+      "known_cantrips": [
+        0,
+        0,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "known_spells": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "scribed_spells": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "replaced_spells": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "slots_per_levels": [
+        {
+          "level": 1,
+          "slots": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "level": 2,
+          "slots": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "level": 3,
+          "slots": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "level": 4,
+          "slots": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "level": 5,
+          "slots": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "level": 6,
+          "slots": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "level": 7,
+          "slots": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "level": 8,
+          "slots": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "level": 9,
+          "slots": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "level": 10,
+          "slots": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "level": 11,
+          "slots": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "level": 12,
+          "slots": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "level": 13,
+          "slots": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "level": 14,
+          "slots": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "level": 15,
+          "slots": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "level": 16,
+          "slots": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      ],
+      "focus_type": "None",
+      "has_access_to_invocations": false,
+      "cannot_upcast": false,
+      "subclass": "TraditionLight",
+      "subclass_guid": "ff386637f2308f9439182c23351b001e",
+      "unlock": 3,
+      "class": "Monk",
+      "spells": [
+        "Light_Monk_NoFocus",
+        "Shine"
+      ],
+      "supplements": []
+    }
+  },
+  "class_definition_guids": {
+    "Barbarian": "54d4d7f98cbd6e54e8bbe0f698180064",
+    "Bard": "8d8eb73e8e6c7d24789c3381ab0acccb",
+    "Cleric": "ae0f550f733a7e04aa225da694b2827c",
+    "Druid": "df2da915a153d7a48a896041cf318953",
+    "Fighter": "5d0445b8e44872d4c900ebe861ae4b6f",
+    "Monk": "c324ef1e442a1474ebf361413dee9432",
+    "Paladin": "b2e60f3a15ee5de40a14cce2d16f02ba",
+    "Ranger": "d4cb9ea3b00ab6a4c9d3cd07aa199f40",
+    "Rogue": "8ae0dcdf1cf0a264c8198e0ca715eaf3",
+    "Sorcerer": "7214644869e323444b7817d1804eb985",
+    "Warlock": "b493e1ccc3740f04da1b025bdcf39916",
+    "Wizard": "a279003a65f95a64eb58fcc71463c734"
+  }
+}

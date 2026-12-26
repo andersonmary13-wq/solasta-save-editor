@@ -1,0 +1,15 @@
+{
+  "dependencies": {
+    "@fontsource/cinzel": "6.0.0",
+    "@fontsource/source-sans-3": "6.0.0",
+    "pyodide": "0.29.3"
+  },
+  "name": "solasta-save-editor",
+  "version": "1.0.0",
+  "scripts": {
+    "build": "node tools/build.mjs",
+    "test": "node --check web/app.js && node --check web/worker.js"
+  },
+  "type": "module",
+  "private": true
+}

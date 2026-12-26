@@ -72,8 +72,16 @@ SPELL_NAMES = {
     "HunterMark": "Marca do caçador",
     "HuntersMark": "Marca do caçador",
 }
+ARMOR_LABELS = {
+    "LightArmorCategory": "Leve",
+    "MediumArmorCategory": "Média",
+    "HeavyArmorCategory": "Pesada",
+    "ShieldCategory": "Escudos",
+    "ShieldType": "Escudo (tipo)",
+}
 PROF_NAMES = {
     "ProficiencyPaladinArmor": "Paladino — armaduras e escudos",
+    "ProficiencyDruidArmor": "Druida — armaduras e escudos",
     "ProficiencyPaladinWeapon": "Paladino — armas",
     "ProficiencyClericArmor": "Clérigo — armaduras e escudos",
     "ProficiencyClericWeapon": "Clérigo — armas",

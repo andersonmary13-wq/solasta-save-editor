@@ -7,6 +7,8 @@ labels: bug
 
 **Editor version / game version / OS:**
 
+**Desktop or web editor? For web issues, which browser and version?**
+
 **Campaign, DLC and mods:**
 
 **Feature and steps to reproduce:**

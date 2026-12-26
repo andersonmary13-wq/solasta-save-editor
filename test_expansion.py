@@ -2,15 +2,15 @@ import os
 
 os.environ["SOLASTA_LANG"] = "pt"
 import unittest
-import sys
+
 import struct
-from pathlib import Path
 from create_item import Save, options, add, catalog
 from expansion import BOOKS, BELTS, HEAL
 from inventory import child, children, scalar_str
 from editor_core import tag, chunk, FormatError
+from test_support import path_argument
 
-ROOT = Path(sys.argv.pop(1))
+ROOT = path_argument(required=True)
 
 
 class ExpansionTests(unittest.TestCase):

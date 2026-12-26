@@ -2,12 +2,11 @@ import os
 
 os.environ["SOLASTA_LANG"] = "pt"
 import unittest
-import sys
-from pathlib import Path
 import advanced05 as a
 from editor_core import Save, FormatError
+from test_support import path_argument
 
-P = Path(sys.argv.pop(1))
+P = path_argument(required=True)
 
 
 class QueueCore(unittest.TestCase):

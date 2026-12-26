@@ -1,0 +1,2091 @@
+{
+  "schema_version": 1,
+  "kind": "RacialFeatureDefinition",
+  "source": {
+    "repository": "EnderWiggin/SolastaUnfinishedBusiness",
+    "commit": "dad98f5b107c66760e8cb6d58ac3d0916a80c6b0",
+    "path": "Diagnostics/OfficialBlueprints",
+    "game_version": "Solasta 1.5.46.4",
+    "note": "Identifier/mechanics metadata only; no localized descriptions or artwork.",
+    "selection_classification": "Player-facing entries separated from point pools and unresolved choice sets; dragonborn ancestry choices retain explicit mapped powers but are excluded from bulk grant."
+  },
+  "count": 100,
+  "race_count": 17,
+  "races": [
+    {
+      "name": "Dragonborn",
+      "guid": "863fd0fc96274bb42874b6d16fd7622b",
+      "content_pack": "InnerStrength",
+      "features": [
+        {
+          "name": "MoveModeMove6",
+          "guid": "6f358015fcdb8e147a7cfef7e2506430",
+          "level": 1
+        },
+        {
+          "name": "FeatureSetDragonbornAbilityScoreIncrease",
+          "guid": "37525dab947d10d4c9fe04f61c9d6835",
+          "level": 1
+        },
+        {
+          "name": "SenseNormalVision",
+          "guid": "222ef639393ed4e4bbd7152690597945",
+          "level": 1
+        },
+        {
+          "name": "ProficiencyDragonbornLanguages",
+          "guid": "1bca31a64e676814ba7566001c132d1c",
+          "level": 1
+        },
+        {
+          "name": "FeatureSetDragonbornDraconicChoice",
+          "guid": "3e7d09f7510221a47b8cd7f74fb06d89",
+          "level": 1
+        },
+        {
+          "name": "DamageAffinityDragonbornDamageResistance",
+          "guid": "e27f56c560e98e044b4cad421bb11646",
+          "level": 1
+        },
+        {
+          "name": "FeatureSetDragonbornBreathWeapon",
+          "guid": "74b1863afca4985418a4b258f1c2736c",
+          "level": 1
+        }
+      ],
+      "subraces": [],
+      "language_preferences": [
+        "Language_Dwarvish",
+        "Language_Halfling",
+        "Language_Elvish",
+        "Language_Dwarvish"
+      ]
+    },
+    {
+      "name": "Dwarf",
+      "guid": "2e3395f10bfa00e4487d852ec3b20154",
+      "content_pack": "BaseGame",
+      "features": [
+        {
+          "name": "MoveModeMove5",
+          "guid": "39236d1a5cbaf114d96e2709eb817529",
+          "level": 1
+        },
+        {
+          "name": "AttributeModifierDwarfAbilityScoreIncrease",
+          "guid": "a8185578e248d504584061f2ef4b8cd3",
+          "level": 1
+        },
+        {
+          "name": "DamageAffinityDwarfResilience",
+          "guid": "33adf87f49e8adb4fb1a75f89972ec54",
+          "level": 1
+        },
+        {
+          "name": "ProficiencyDwarfWeaponTraining",
+          "guid": "a1e827cb544cb494daebb6c9084c4bb4",
+          "level": 1
+        },
+        {
+          "name": "SenseNormalVision",
+          "guid": "222ef639393ed4e4bbd7152690597945",
+          "level": 1
+        },
+        {
+          "name": "MovementAffinityHeavyArmorImmunity",
+          "guid": "77421596eaccd5b4087a4c64e675d1e6",
+          "level": 1
+        }
+      ],
+      "subraces": [
+        "DwarfHill",
+        "DwarfSnow"
+      ],
+      "language_preferences": [
+        "Language_Halfling",
+        "Language_Elvish",
+        "Language_Terran"
+      ]
+    },
+    {
+      "name": "DwarfHill",
+      "guid": "451ad40e6513f2d46a8afef7c7345175",
+      "content_pack": "BaseGame",
+      "features": [
+        {
+          "name": "AttributeModifierDwarfHillAbilityScoreIncrease",
+          "guid": "9a0a7079762266c4886d1bb26ca96a59",
+          "level": 1
+        },
+        {
+          "name": "AttributeModifierDwarfHillToughness",
+          "guid": "2a08e960f59c12d43bc6ec15d4a18f36",
+          "level": 1
+        },
+        {
+          "name": "SenseDarkvision",
+          "guid": "446f786482b07db45b6f4a0854be3056",
+          "level": 1
+        },
+        {
+          "name": "SenseNormalVision",
+          "guid": "222ef639393ed4e4bbd7152690597945",
+          "level": 1
+        },
+        {
+          "name": "ProficiencyDwarfLanguages",
+          "guid": "bc18fab78e7b7414590755243ca5b6d3",
+          "level": 1
+        }
+      ],
+      "subraces": [],
+      "language_preferences": []
+    },
+    {
+      "name": "DwarfSnow",
+      "guid": "a826525c554ef754ca0e841c8d072749",
+      "content_pack": "BaseGame",
+      "features": [
+        {
+          "name": "AttributeModifierDwarfSnowAbilityScoreIncrease",
+          "guid": "1c5c13b0b90a0604dae6ee9bbcd80025",
+          "level": 1
+        },
+        {
+          "name": "ProficiencyDwarfSnowWeaponTraining",
+          "guid": "5863c46d2b53b994d926862cf805e307",
+          "level": 1
+        },
+        {
+          "name": "SenseDarkvision",
+          "guid": "446f786482b07db45b6f4a0854be3056",
+          "level": 1
+        },
+        {
+          "name": "SenseNormalVision",
+          "guid": "222ef639393ed4e4bbd7152690597945",
+          "level": 1
+        },
+        {
+          "name": "ProficiencyDwarfLanguages",
+          "guid": "bc18fab78e7b7414590755243ca5b6d3",
+          "level": 1
+        },
+        {
+          "name": "SavingThrowAffinitySnowDwarfEndurance",
+          "guid": "1c2193d0dfb68564b8862bdc84c6df9f",
+          "level": 1
+        },
+        {
+          "name": "ConditionAffinityWeatherChilledImmunity",
+          "guid": "bc4e3a662c267ae498bb1f3c1d754980",
+          "level": 1
+        },
+        {
+          "name": "ConditionAffinityWeatherFrozenImmunity",
+          "guid": "6eedca541acbb494fa8aea97c7ff074a",
+          "level": 1
+        }
+      ],
+      "subraces": [],
+      "language_preferences": []
+    },
+    {
+      "name": "Elf",
+      "guid": "143998b174becf84682ae849dfe9d757",
+      "content_pack": "BaseGame",
+      "features": [
+        {
+          "name": "AttributeModifierElfAbilityScoreIncrease",
+          "guid": "122e862ec1d88c649b2d784db05233cd",
+          "level": 1
+        },
+        {
+          "name": "FeatureSetElfFeyAncestry",
+          "guid": "c123d2bc2667e7641a5b5bc9fdd94512",
+          "level": 1
+        },
+        {
+          "name": "SenseNormalVision",
+          "guid": "222ef639393ed4e4bbd7152690597945",
+          "level": 1
+        },
+        {
+          "name": "SenseDarkvision",
+          "guid": "446f786482b07db45b6f4a0854be3056",
+          "level": 1
+        },
+        {
+          "name": "ProficiencyElfKeenSenses",
+          "guid": "531f0b2fe59517a45a4c0cd65cd7acda",
+          "level": 1
+        },
+        {
+          "name": "CampAffinityElfTrance",
+          "guid": "02e0f7bc4afeb2b43ab60ec0a048f5ae",
+          "level": 1
+        },
+        {
+          "name": "ConditionAffinityParalyzedGhoulImmunity",
+          "guid": "50066743171e8354088998a971cacacd",
+          "level": 1
+        }
+      ],
+      "subraces": [
+        "ElfHigh",
+        "ElfSylvan"
+      ],
+      "language_preferences": [
+        "Language_Dwarvish",
+        "Language_Halfling",
+        "Language_Orc",
+        "Language_Goblin",
+        "Language_Gnomish"
+      ]
+    },
+    {
+      "name": "ElfHigh",
+      "guid": "4e42d1b55900cff4ab62dbfbd88f9b24",
+      "content_pack": "BaseGame",
+      "features": [
+        {
+          "name": "MoveModeMove6",
+          "guid": "6f358015fcdb8e147a7cfef7e2506430",
+          "level": 1
+        },
+        {
+          "name": "AttributeModifierElfHighAbilityScoreIncrease",
+          "guid": "73c548582398b1f4cba312925b63348b",
+          "level": 1
+        },
+        {
+          "name": "ProficiencyElfWeaponTraining",
+          "guid": "d834d84ae89d67846af1a9262e0f62ff",
+          "level": 1
+        },
+        {
+          "name": "CastSpellElfHigh",
+          "guid": "af29de11ba0046743bc46559b557e32a",
+          "level": 1
+        },
+        {
+          "name": "FeatureSetElfHighLanguages",
+          "guid": "752c07b8faab19c43af3b28543d9f15d",
+          "level": 1
+        }
+      ],
+      "subraces": [],
+      "language_preferences": []
+    },
+    {
+      "name": "ElfSylvan",
+      "guid": "1b0e27feb0a8d6944b907d5afaf28e0a",
+      "content_pack": "BaseGame",
+      "features": [
+        {
+          "name": "MoveModeElfSylvanMoveSpeed",
+          "guid": "fbc81596519eb0040a411d697eaef7a6",
+          "level": 1
+        },
+        {
+          "name": "AttributeModifierElfSylvanAbilityScoreIncrease",
+          "guid": "2780a01d36231c343b7453a2715f52db",
+          "level": 1
+        },
+        {
+          "name": "ProficiencyElfWeaponTraining",
+          "guid": "d834d84ae89d67846af1a9262e0f62ff",
+          "level": 1
+        },
+        {
+          "name": "ProficiencyElfSylvanSurvival",
+          "guid": "520175d245459b34080378dbcf19564e",
+          "level": 1
+        },
+        {
+          "name": "FeatureSetElfSylvanLanguages",
+          "guid": "01dc3c08b4f35e647a5593d87623f040",
+          "level": 1
+        }
+      ],
+      "subraces": [],
+      "language_preferences": []
+    },
+    {
+      "name": "Gnome",
+      "guid": "682d426d5aa652c41aa07364d32c9ad8",
+      "content_pack": "PalaceOfIce",
+      "features": [
+        {
+          "name": "MoveModeMove5",
+          "guid": "39236d1a5cbaf114d96e2709eb817529",
+          "level": 1
+        },
+        {
+          "name": "SenseNormalVision",
+          "guid": "222ef639393ed4e4bbd7152690597945",
+          "level": 1
+        },
+        {
+          "name": "SenseDarkvision",
+          "guid": "446f786482b07db45b6f4a0854be3056",
+          "level": 1
+        },
+        {
+          "name": "SavingThrowAffinityGnomeCunning",
+          "guid": "ed8900da5032eca4d8e98a00e3208dfc",
+          "level": 1
+        },
+        {
+          "name": "AttributeModifierGnomeAbilityScoreIncreaseInt",
+          "guid": "606b6b189e20fb944b5a17fa15c98139",
+          "level": 1
+        },
+        {
+          "name": "ProficiencyGnomeStaticLanguages",
+          "guid": "ea3e00dfdf6a13342aa514a212a0ed14",
+          "level": 1
+        }
+      ],
+      "subraces": [
+        "GnomeRock",
+        "GnomeShadow"
+      ],
+      "language_preferences": [
+        "Language_Common",
+        "Language_Gnomish",
+        "Language_Halfling",
+        "Language_Elvish",
+        "Language_Dwarvish",
+        "Language_Orc"
+      ]
+    },
+    {
+      "name": "GnomeRock",
+      "guid": "3f7461eb3501a6648876f182db33f8bd",
+      "content_pack": "PalaceOfIce",
+      "features": [
+        {
+          "name": "AttributeModifierGnomeShadowAbilityScoreIncreaseDex",
+          "guid": "9cd25e09b1b8b55448675f05ea018a17",
+          "level": 1
+        },
+        {
+          "name": "FeatureSetGnomeRockTinker",
+          "guid": "2487a51a800e67942a78a6fc2e189e22",
+          "level": 1
+        },
+        {
+          "name": "ProficiencyGnomeRockArtificersLore",
+          "guid": "7d282cbbaf257504089ab87cbb301c3d",
+          "level": 1
+        }
+      ],
+      "subraces": [],
+      "language_preferences": []
+    },
+    {
+      "name": "GnomeShadow",
+      "guid": "b7442825f83a42047a3c8f43122340fd",
+      "content_pack": "PalaceOfIce",
+      "features": [
+        {
+          "name": "AttributeModifierGnomeShadowAbilityScoreIncreaseDex",
+          "guid": "9cd25e09b1b8b55448675f05ea018a17",
+          "level": 1
+        },
+        {
+          "name": "ProficiencyGnomeShadowStealthy",
+          "guid": "58bf04232c701ce45b14a99183cd4d88",
+          "level": 1
+        },
+        {
+          "name": "CastSpellGnomeShadow",
+          "guid": "5d0826a2c11327149a98a1e1dac959f7",
+          "level": 1
+        }
+      ],
+      "subraces": [],
+      "language_preferences": []
+    },
+    {
+      "name": "HalfElf",
+      "guid": "bf7685e7b813d8c46a7d903080d23541",
+      "content_pack": "BaseGame",
+      "features": [
+        {
+          "name": "MoveModeMove6",
+          "guid": "6f358015fcdb8e147a7cfef7e2506430",
+          "level": 1
+        },
+        {
+          "name": "FeatureSetHalfElfAbilityScoreIncrease",
+          "guid": "38424c7fca90b024cb6fb8355d62b61d",
+          "level": 1
+        },
+        {
+          "name": "SenseNormalVision",
+          "guid": "222ef639393ed4e4bbd7152690597945",
+          "level": 1
+        },
+        {
+          "name": "PointPoolHalfElfSkillPool",
+          "guid": "7699f71e45129ba42889fef788f1a5e7",
+          "level": 1
+        },
+        {
+          "name": "SenseDarkvision",
+          "guid": "446f786482b07db45b6f4a0854be3056",
+          "level": 1
+        },
+        {
+          "name": "FeatureSetElfFeyAncestry",
+          "guid": "c123d2bc2667e7641a5b5bc9fdd94512",
+          "level": 1
+        },
+        {
+          "name": "FeatureSetHalfElfLanguages",
+          "guid": "3219c863ddf6e214dafa891d17e97375",
+          "level": 1
+        }
+      ],
+      "subraces": [],
+      "language_preferences": [
+        "Language_Dwarvish",
+        "Language_Halfling",
+        "Language_Orc",
+        "Language_Tirmarian"
+      ]
+    },
+    {
+      "name": "HalfOrc",
+      "guid": "6f259157cdf267c49994b97231d6feb0",
+      "content_pack": "PrimalCalling",
+      "features": [
+        {
+          "name": "MoveModeMove6",
+          "guid": "6f358015fcdb8e147a7cfef7e2506430",
+          "level": 1
+        },
+        {
+          "name": "FeatureSetHalfOrcAbilityScoreIncrease",
+          "guid": "8c8136a6d48e5604c8ef003e500d1e0d",
+          "level": 1
+        },
+        {
+          "name": "SenseNormalVision",
+          "guid": "222ef639393ed4e4bbd7152690597945",
+          "level": 1
+        },
+        {
+          "name": "SenseDarkvision12",
+          "guid": "b7ab84f45ce51764ca9c430f745a6b4e",
+          "level": 1
+        },
+        {
+          "name": "ProficiencyHalfOrcMenacing",
+          "guid": "3173eb62c1711bc4ba72f1ddae7a0c8a",
+          "level": 1
+        },
+        {
+          "name": "DamageAffinityHalfOrcRelentlessEndurance",
+          "guid": "883c6fa6fd742fa4cbb82666ffe6dfc8",
+          "level": 1
+        },
+        {
+          "name": "AdditionalDamageHalfOrcSavageAttacks",
+          "guid": "7b00c67d27fadfb41b864b007e6e3454",
+          "level": 1
+        },
+        {
+          "name": "ProficiencyHalfOrcStaticLanguages",
+          "guid": "7d93ec92bf7dabc419d2bfbccaa47543",
+          "level": 1
+        }
+      ],
+      "subraces": [],
+      "language_preferences": [
+        "Language_Dwarvish",
+        "Language_Halfling",
+        "Language_Orc",
+        "Language_Tirmarian"
+      ]
+    },
+    {
+      "name": "Halfling",
+      "guid": "d6a9a559998c0974abd8077d7012ef84",
+      "content_pack": "BaseGame",
+      "features": [
+        {
+          "name": "MoveModeMove5",
+          "guid": "39236d1a5cbaf114d96e2709eb817529",
+          "level": 1
+        },
+        {
+          "name": "SenseNormalVision",
+          "guid": "222ef639393ed4e4bbd7152690597945",
+          "level": 1
+        },
+        {
+          "name": "AttributeModifierHalflingAbilityScoreIncrease",
+          "guid": "572006887bc6cc94e982dc0ed8e5d903",
+          "level": 1
+        },
+        {
+          "name": "ConditionAffinityHalflingBrave",
+          "guid": "fe7490b0a47723c4998036a8c2dc5cce",
+          "level": 1
+        },
+        {
+          "name": "DieRollModifierHalfingLucky",
+          "guid": "8b06899d2a893244fabe45430b25530d",
+          "level": 1
+        },
+        {
+          "name": "MoveThroughEnemyModifierHalflingNimbleness",
+          "guid": "6ae832e9873b6e94289d046c87ea2e0f",
+          "level": 1
+        }
+      ],
+      "subraces": [
+        "HalflingMarsh",
+        "HalflingIsland"
+      ],
+      "language_preferences": [
+        "Language_Elvish",
+        "Language_Goblin",
+        "Language_Orc",
+        "Language_Terran"
+      ]
+    },
+    {
+      "name": "HalflingIsland",
+      "guid": "487b212a28e81714198a6acc3472e018",
+      "content_pack": "BaseGame",
+      "features": [
+        {
+          "name": "AttributeModifierHalflingIslandAbilityScoreIncrease",
+          "guid": "580823cc14dba644a9c966e8dd6c8228",
+          "level": 1
+        },
+        {
+          "name": "SenseNormalVision",
+          "guid": "222ef639393ed4e4bbd7152690597945",
+          "level": 1
+        },
+        {
+          "name": "FeatureSetHalflingIslandLanguages",
+          "guid": "619ddc92dc3043142be08e25640a2396",
+          "level": 1
+        },
+        {
+          "name": "AbilityCheckAffinityIslandHalflingAcrobatics",
+          "guid": "02e9c67e37288f040b19282529850014",
+          "level": 1
+        }
+      ],
+      "subraces": [],
+      "language_preferences": []
+    },
+    {
+      "name": "HalflingMarsh",
+      "guid": "7d54ea787abc11642a15214c750157f3",
+      "content_pack": "BaseGame",
+      "features": [
+        {
+          "name": "AttributeModifierHalflingMarshAbilityScoreIncrease",
+          "guid": "8f0935b9b6f1e1e459e22dc6cf92227b",
+          "level": 1
+        },
+        {
+          "name": "SenseNormalVision",
+          "guid": "222ef639393ed4e4bbd7152690597945",
+          "level": 1
+        },
+        {
+          "name": "FeatureSetHalflingMarshLanguages",
+          "guid": "5c6b5b13bc2694647b4f31784481f089",
+          "level": 1
+        },
+        {
+          "name": "TerrainTypeAffinityRangerNaturalExplorerSwamp",
+          "guid": "eeb7ef2e3cdb032408343e48ce4740ed",
+          "level": 1
+        },
+        {
+          "name": "SenseDarkvision",
+          "guid": "446f786482b07db45b6f4a0854be3056",
+          "level": 1
+        }
+      ],
+      "subraces": [],
+      "language_preferences": []
+    },
+    {
+      "name": "Human",
+      "guid": "d844f80cc9ab3cb4d95630e35163eedd",
+      "content_pack": "BaseGame",
+      "features": [
+        {
+          "name": "MoveModeMove6",
+          "guid": "6f358015fcdb8e147a7cfef7e2506430",
+          "level": 1
+        },
+        {
+          "name": "AttributeModifierHumanAbilityScoreIncrease",
+          "guid": "b0cd677e67d900d45aa4dc0ac9b1b707",
+          "level": 1
+        },
+        {
+          "name": "SenseNormalVision",
+          "guid": "222ef639393ed4e4bbd7152690597945",
+          "level": 1
+        },
+        {
+          "name": "FeatureSetHumanLanguages",
+          "guid": "6e66fbb7e912e664db535ce59f1f12be",
+          "level": 1
+        }
+      ],
+      "subraces": [],
+      "language_preferences": [
+        "Language_Dwarvish",
+        "Language_Halfling",
+        "Language_Elvish"
+      ]
+    },
+    {
+      "name": "Tiefling",
+      "guid": "5a0f67df27e0274438f46e6eb59448cb",
+      "content_pack": "PalaceOfIce",
+      "features": [
+        {
+          "name": "MoveModeMove6",
+          "guid": "6f358015fcdb8e147a7cfef7e2506430",
+          "level": 1
+        },
+        {
+          "name": "SenseNormalVision",
+          "guid": "222ef639393ed4e4bbd7152690597945",
+          "level": 1
+        },
+        {
+          "name": "SenseDarkvision",
+          "guid": "446f786482b07db45b6f4a0854be3056",
+          "level": 1
+        },
+        {
+          "name": "FeatureSetTieflingHellishResistance",
+          "guid": "ad681cc5b1544ab4e930bfc412e104c5",
+          "level": 1
+        },
+        {
+          "name": "AttributeModifierTieflingAbilityScoreIncreaseCha",
+          "guid": "ee857308581b2d0438b3d0f75d5c0447",
+          "level": 1
+        },
+        {
+          "name": "AttributeModifierTieflingAbilityScoreIncreaseInt",
+          "guid": "64c56ed57dc7abd4ab3714cea9d83618",
+          "level": 1
+        },
+        {
+          "name": "CastSpellTiefling",
+          "guid": "9775abc21053dc84cb6ff7ea6770f1ce",
+          "level": 1
+        },
+        {
+          "name": "ProficiencyTieflingStaticLanguages",
+          "guid": "8bd5b5d595078304981b5d982dbebdfd",
+          "level": 1
+        }
+      ],
+      "subraces": [],
+      "language_preferences": [
+        "Language_Common",
+        "Language_Elvish",
+        "Language_Halfling",
+        "Language_Dwarvish",
+        "Language_Gnomish"
+      ]
+    }
+  ],
+  "features": {
+    "AbilityCheckAffinityIslandHalflingAcrobatics": {
+      "name": "AbilityCheckAffinityIslandHalflingAcrobatics",
+      "guid": "02e9c67e37288f040b19282529850014",
+      "type": "FeatureDefinitionAbilityCheckAffinity",
+      "content_pack": "BaseGame",
+      "children": [],
+      "mode": null,
+      "player_selectable": true,
+      "bulk_selectable": true,
+      "selection_note": "Direct feature reference; dependencies/effects may still require in-game validation."
+    },
+    "AdditionalDamageHalfOrcSavageAttacks": {
+      "name": "AdditionalDamageHalfOrcSavageAttacks",
+      "guid": "7b00c67d27fadfb41b864b007e6e3454",
+      "type": "FeatureDefinitionAdditionalDamage",
+      "content_pack": "BaseGame",
+      "children": [],
+      "mode": null,
+      "player_selectable": true,
+      "bulk_selectable": true,
+      "selection_note": "Direct feature reference; dependencies/effects may still require in-game validation."
+    },
+    "AncestryDragonbornDraconicBlack": {
+      "name": "AncestryDragonbornDraconicBlack",
+      "guid": "61ee2b2f89217874e8eb235b7c8f152d",
+      "type": "FeatureDefinitionAncestry",
+      "content_pack": "BaseGame",
+      "children": [],
+      "mode": null,
+      "player_selectable": true,
+      "bulk_selectable": false,
+      "selection_note": "Explicit ancestry choice with mapped breath power; do not add in bulk."
+    },
+    "AncestryDragonbornDraconicBlue": {
+      "name": "AncestryDragonbornDraconicBlue",
+      "guid": "6fb28284f3de3f442a6c5a6fecff1fa1",
+      "type": "FeatureDefinitionAncestry",
+      "content_pack": "BaseGame",
+      "children": [],
+      "mode": null,
+      "player_selectable": true,
+      "bulk_selectable": false,
+      "selection_note": "Explicit ancestry choice with mapped breath power; do not add in bulk."
+    },
+    "AncestryDragonbornDraconicGold": {
+      "name": "AncestryDragonbornDraconicGold",
+      "guid": "44e10b05bc6a49f4297207e6c1af3ddb",
+      "type": "FeatureDefinitionAncestry",
+      "content_pack": "BaseGame",
+      "children": [],
+      "mode": null,
+      "player_selectable": true,
+      "bulk_selectable": false,
+      "selection_note": "Explicit ancestry choice with mapped breath power; do not add in bulk."
+    },
+    "AncestryDragonbornDraconicGreen": {
+      "name": "AncestryDragonbornDraconicGreen",
+      "guid": "e9da5ee9072b8a147925fdef59789905",
+      "type": "FeatureDefinitionAncestry",
+      "content_pack": "BaseGame",
+      "children": [],
+      "mode": null,
+      "player_selectable": true,
+      "bulk_selectable": false,
+      "selection_note": "Explicit ancestry choice with mapped breath power; do not add in bulk."
+    },
+    "AncestryDragonbornDraconicSilver": {
+      "name": "AncestryDragonbornDraconicSilver",
+      "guid": "b2cf7162e98ebe54fbca0fb23f66be49",
+      "type": "FeatureDefinitionAncestry",
+      "content_pack": "BaseGame",
+      "children": [],
+      "mode": null,
+      "player_selectable": true,
+      "bulk_selectable": false,
+      "selection_note": "Explicit ancestry choice with mapped breath power; do not add in bulk."
+    },
+    "AttributeModifierDragonbornAbilityScoreIncreaseCha": {
+      "name": "AttributeModifierDragonbornAbilityScoreIncreaseCha",
+      "guid": "3f0d5ad154575ec4e87226bd093345bf",
+      "type": "FeatureDefinitionAttributeModifier",
+      "content_pack": "InnerStrength",
+      "children": [],
+      "mode": null,
+      "attribute_modifier": {
+        "attribute": "Charisma",
+        "operation": "Additive",
+        "value": 1
+      },
+      "player_selectable": true,
+      "bulk_selectable": true,
+      "selection_note": "Direct feature reference; dependencies/effects may still require in-game validation."
+    },
+    "AttributeModifierDragonbornAbilityScoreIncreaseStr": {
+      "name": "AttributeModifierDragonbornAbilityScoreIncreaseStr",
+      "guid": "eb0d5d32a3399a14bb3d7f93129e8b57",
+      "type": "FeatureDefinitionAttributeModifier",
+      "content_pack": "InnerStrength",
+      "children": [],
+      "mode": null,
+      "attribute_modifier": {
+        "attribute": "Strength",
+        "operation": "Additive",
+        "value": 2
+      },
+      "player_selectable": true,
+      "bulk_selectable": true,
+      "selection_note": "Direct feature reference; dependencies/effects may still require in-game validation."
+    },
+    "AttributeModifierDwarfAbilityScoreIncrease": {
+      "name": "AttributeModifierDwarfAbilityScoreIncrease",
+      "guid": "a8185578e248d504584061f2ef4b8cd3",
+      "type": "FeatureDefinitionAttributeModifier",
+      "content_pack": "BaseGame",
+      "children": [],
+      "mode": null,
+      "attribute_modifier": {
+        "attribute": "Constitution",
+        "operation": "Additive",
+        "value": 2
+      },
+      "player_selectable": true,
+      "bulk_selectable": true,
+      "selection_note": "Direct feature reference; dependencies/effects may still require in-game validation."
+    },
+    "AttributeModifierDwarfHillAbilityScoreIncrease": {
+      "name": "AttributeModifierDwarfHillAbilityScoreIncrease",
+      "guid": "9a0a7079762266c4886d1bb26ca96a59",
+      "type": "FeatureDefinitionAttributeModifier",
+      "content_pack": "BaseGame",
+      "children": [],
+      "mode": null,
+      "attribute_modifier": {
+        "attribute": "Wisdom",
+        "operation": "Additive",
+        "value": 1
+      },
+      "player_selectable": true,
+      "bulk_selectable": true,
+      "selection_note": "Direct feature reference; dependencies/effects may still require in-game validation."
+    },
+    "AttributeModifierDwarfHillToughness": {
+      "name": "AttributeModifierDwarfHillToughness",
+      "guid": "2a08e960f59c12d43bc6ec15d4a18f36",
+      "type": "FeatureDefinitionAttributeModifier",
+      "content_pack": "BaseGame",
+      "children": [],
+      "mode": null,
+      "attribute_modifier": {
+        "attribute": "HitPointBonusPerLevel",
+        "operation": "Additive",
+        "value": 1
+      },
+      "player_selectable": true,
+      "bulk_selectable": true,
+      "selection_note": "Direct feature reference; dependencies/effects may still require in-game validation."
+    },
+    "AttributeModifierDwarfSnowAbilityScoreIncrease": {
+      "name": "AttributeModifierDwarfSnowAbilityScoreIncrease",
+      "guid": "1c5c13b0b90a0604dae6ee9bbcd80025",
+      "type": "FeatureDefinitionAttributeModifier",
+      "content_pack": "BaseGame",
+      "children": [],
+      "mode": null,
+      "attribute_modifier": {
+        "attribute": "Dexterity",
+        "operation": "Additive",
+        "value": 1
+      },
+      "player_selectable": true,
+      "bulk_selectable": true,
+      "selection_note": "Direct feature reference; dependencies/effects may still require in-game validation."
+    },
+    "AttributeModifierElfAbilityScoreIncrease": {
+      "name": "AttributeModifierElfAbilityScoreIncrease",
+      "guid": "122e862ec1d88c649b2d784db05233cd",
+      "type": "FeatureDefinitionAttributeModifier",
+      "content_pack": "BaseGame",
+      "children": [],
+      "mode": null,
+      "attribute_modifier": {
+        "attribute": "Dexterity",
+        "operation": "Additive",
+        "value": 2
+      },
+      "player_selectable": true,
+      "bulk_selectable": true,
+      "selection_note": "Direct feature reference; dependencies/effects may still require in-game validation."
+    },
+    "AttributeModifierElfHighAbilityScoreIncrease": {
+      "name": "AttributeModifierElfHighAbilityScoreIncrease",
+      "guid": "73c548582398b1f4cba312925b63348b",
+      "type": "FeatureDefinitionAttributeModifier",
+      "content_pack": "BaseGame",
+      "children": [],
+      "mode": null,
+      "attribute_modifier": {
+        "attribute": "Intelligence",
+        "operation": "Additive",
+        "value": 1
+      },
+      "player_selectable": true,
+      "bulk_selectable": true,
+      "selection_note": "Direct feature reference; dependencies/effects may still require in-game validation."
+    },
+    "AttributeModifierElfSylvanAbilityScoreIncrease": {
+      "name": "AttributeModifierElfSylvanAbilityScoreIncrease",
+      "guid": "2780a01d36231c343b7453a2715f52db",
+      "type": "FeatureDefinitionAttributeModifier",
+      "content_pack": "BaseGame",
+      "children": [],
+      "mode": null,
+      "attribute_modifier": {
+        "attribute": "Wisdom",
+        "operation": "Additive",
+        "value": 1
+      },
+      "player_selectable": true,
+      "bulk_selectable": true,
+      "selection_note": "Direct feature reference; dependencies/effects may still require in-game validation."
+    },
+    "AttributeModifierGnomeAbilityScoreIncreaseInt": {
+      "name": "AttributeModifierGnomeAbilityScoreIncreaseInt",
+      "guid": "606b6b189e20fb944b5a17fa15c98139",
+      "type": "FeatureDefinitionAttributeModifier",
+      "content_pack": "InnerStrength",
+      "children": [],
+      "mode": null,
+      "attribute_modifier": {
+        "attribute": "Intelligence",
+        "operation": "Additive",
+        "value": 2
+      },
+      "player_selectable": true,
+      "bulk_selectable": true,
+      "selection_note": "Direct feature reference; dependencies/effects may still require in-game validation."
+    },
+    "AttributeModifierGnomeShadowAbilityScoreIncreaseDex": {
+      "name": "AttributeModifierGnomeShadowAbilityScoreIncreaseDex",
+      "guid": "9cd25e09b1b8b55448675f05ea018a17",
+      "type": "FeatureDefinitionAttributeModifier",
+      "content_pack": "InnerStrength",
+      "children": [],
+      "mode": null,
+      "attribute_modifier": {
+        "attribute": "Dexterity",
+        "operation": "Additive",
+        "value": 1
+      },
+      "player_selectable": true,
+      "bulk_selectable": true,
+      "selection_note": "Direct feature reference; dependencies/effects may still require in-game validation."
+    },
+    "AttributeModifierHalfElfAbilityScoreIncreaseCha": {
+      "name": "AttributeModifierHalfElfAbilityScoreIncreaseCha",
+      "guid": "01876f0d401478c4f93226266203b5c0",
+      "type": "FeatureDefinitionAttributeModifier",
+      "content_pack": "BaseGame",
+      "children": [],
+      "mode": null,
+      "attribute_modifier": {
+        "attribute": "Charisma",
+        "operation": "Additive",
+        "value": 2
+      },
+      "player_selectable": true,
+      "bulk_selectable": true,
+      "selection_note": "Direct feature reference; dependencies/effects may still require in-game validation."
+    },
+    "AttributeModifierHalfOrcAbilityScoreIncreaseCon": {
+      "name": "AttributeModifierHalfOrcAbilityScoreIncreaseCon",
+      "guid": "8c41b17c1681bf248a3c7ab7140dbb70",
+      "type": "FeatureDefinitionAttributeModifier",
+      "content_pack": "BaseGame",
+      "children": [],
+      "mode": null,
+      "attribute_modifier": {
+        "attribute": "Constitution",
+        "operation": "Additive",
+        "value": 1
+      },
+      "player_selectable": true,
+      "bulk_selectable": true,
+      "selection_note": "Direct feature reference; dependencies/effects may still require in-game validation."
+    },
+    "AttributeModifierHalfOrcAbilityScoreIncreaseStr": {
+      "name": "AttributeModifierHalfOrcAbilityScoreIncreaseStr",
+      "guid": "27a0785356a34a04fbee157cf2e70d28",
+      "type": "FeatureDefinitionAttributeModifier",
+      "content_pack": "BaseGame",
+      "children": [],
+      "mode": null,
+      "attribute_modifier": {
+        "attribute": "Strength",
+        "operation": "Additive",
+        "value": 2
+      },
+      "player_selectable": true,
+      "bulk_selectable": true,
+      "selection_note": "Direct feature reference; dependencies/effects may still require in-game validation."
+    },
+    "AttributeModifierHalflingAbilityScoreIncrease": {
+      "name": "AttributeModifierHalflingAbilityScoreIncrease",
+      "guid": "572006887bc6cc94e982dc0ed8e5d903",
+      "type": "FeatureDefinitionAttributeModifier",
+      "content_pack": "BaseGame",
+      "children": [],
+      "mode": null,
+      "attribute_modifier": {
+        "attribute": "Dexterity",
+        "operation": "Additive",
+        "value": 2
+      },
+      "player_selectable": true,
+      "bulk_selectable": true,
+      "selection_note": "Direct feature reference; dependencies/effects may still require in-game validation."
+    },
+    "AttributeModifierHalflingIslandAbilityScoreIncrease": {
+      "name": "AttributeModifierHalflingIslandAbilityScoreIncrease",
+      "guid": "580823cc14dba644a9c966e8dd6c8228",
+      "type": "FeatureDefinitionAttributeModifier",
+      "content_pack": "BaseGame",
+      "children": [],
+      "mode": null,
+      "attribute_modifier": {
+        "attribute": "Charisma",
+        "operation": "Additive",
+        "value": 1
+      },
+      "player_selectable": true,
+      "bulk_selectable": true,
+      "selection_note": "Direct feature reference; dependencies/effects may still require in-game validation."
+    },
+    "AttributeModifierHalflingMarshAbilityScoreIncrease": {
+      "name": "AttributeModifierHalflingMarshAbilityScoreIncrease",
+      "guid": "8f0935b9b6f1e1e459e22dc6cf92227b",
+      "type": "FeatureDefinitionAttributeModifier",
+      "content_pack": "BaseGame",
+      "children": [],
+      "mode": null,
+      "attribute_modifier": {
+        "attribute": "Constitution",
+        "operation": "Additive",
+        "value": 1
+      },
+      "player_selectable": true,
+      "bulk_selectable": true,
+      "selection_note": "Direct feature reference; dependencies/effects may still require in-game validation."
+    },
+    "AttributeModifierHumanAbilityScoreIncrease": {
+      "name": "AttributeModifierHumanAbilityScoreIncrease",
+      "guid": "b0cd677e67d900d45aa4dc0ac9b1b707",
+      "type": "FeatureDefinitionAttributeModifier",
+      "content_pack": "BaseGame",
+      "children": [],
+      "mode": null,
+      "attribute_modifier": {
+        "attribute": "AllAbilityScore",
+        "operation": "Additive",
+        "value": 1
+      },
+      "player_selectable": true,
+      "bulk_selectable": true,
+      "selection_note": "Direct feature reference; dependencies/effects may still require in-game validation."
+    },
+    "AttributeModifierTieflingAbilityScoreIncreaseCha": {
+      "name": "AttributeModifierTieflingAbilityScoreIncreaseCha",
+      "guid": "ee857308581b2d0438b3d0f75d5c0447",
+      "type": "FeatureDefinitionAttributeModifier",
+      "content_pack": "InnerStrength",
+      "children": [],
+      "mode": null,
+      "attribute_modifier": {
+        "attribute": "Charisma",
+        "operation": "Additive",
+        "value": 2
+      },
+      "player_selectable": true,
+      "bulk_selectable": true,
+      "selection_note": "Direct feature reference; dependencies/effects may still require in-game validation."
+    },
+    "AttributeModifierTieflingAbilityScoreIncreaseInt": {
+      "name": "AttributeModifierTieflingAbilityScoreIncreaseInt",
+      "guid": "64c56ed57dc7abd4ab3714cea9d83618",
+      "type": "FeatureDefinitionAttributeModifier",
+      "content_pack": "InnerStrength",
+      "children": [],
+      "mode": null,
+      "attribute_modifier": {
+        "attribute": "Intelligence",
+        "operation": "Additive",
+        "value": 1
+      },
+      "player_selectable": true,
+      "bulk_selectable": true,
+      "selection_note": "Direct feature reference; dependencies/effects may still require in-game validation."
+    },
+    "CampAffinityElfTrance": {
+      "name": "CampAffinityElfTrance",
+      "guid": "02e0f7bc4afeb2b43ab60ec0a048f5ae",
+      "type": "FeatureDefinitionCampAffinity",
+      "content_pack": "BaseGame",
+      "children": [],
+      "mode": null,
+      "player_selectable": true,
+      "bulk_selectable": true,
+      "selection_note": "Direct feature reference; dependencies/effects may still require in-game validation."
+    },
+    "CastSpellElfHigh": {
+      "name": "CastSpellElfHigh",
+      "guid": "af29de11ba0046743bc46559b557e32a",
+      "type": "FeatureDefinitionCastSpell",
+      "content_pack": "BaseGame",
+      "children": [],
+      "mode": null,
+      "player_selectable": true,
+      "bulk_selectable": true,
+      "selection_note": "Direct feature reference; dependencies/effects may still require in-game validation."
+    },
+    "CastSpellGnomeShadow": {
+      "name": "CastSpellGnomeShadow",
+      "guid": "5d0826a2c11327149a98a1e1dac959f7",
+      "type": "FeatureDefinitionCastSpell",
+      "content_pack": "BaseGame",
+      "children": [],
+      "mode": null,
+      "player_selectable": true,
+      "bulk_selectable": true,
+      "selection_note": "Direct feature reference; dependencies/effects may still require in-game validation."
+    },
+    "CastSpellTiefling": {
+      "name": "CastSpellTiefling",
+      "guid": "9775abc21053dc84cb6ff7ea6770f1ce",
+      "type": "FeatureDefinitionCastSpell",
+      "content_pack": "BaseGame",
+      "children": [],
+      "mode": null,
+      "player_selectable": true,
+      "bulk_selectable": true,
+      "selection_note": "Direct feature reference; dependencies/effects may still require in-game validation."
+    },
+    "ConditionAffinityElfFeyAncestryCharm": {
+      "name": "ConditionAffinityElfFeyAncestryCharm",
+      "guid": "fd5a2310e4752064c89dbc160c531b65",
+      "type": "FeatureDefinitionConditionAffinity",
+      "content_pack": "BaseGame",
+      "children": [],
+      "mode": null,
+      "player_selectable": true,
+      "bulk_selectable": true,
+      "selection_note": "Direct feature reference; dependencies/effects may still require in-game validation."
+    },
+    "ConditionAffinityElfFeyAncestryCharmedByHypnoticPattern": {
+      "name": "ConditionAffinityElfFeyAncestryCharmedByHypnoticPattern",
+      "guid": "b167a3e7068de17408d30d8f85daeed5",
+      "type": "FeatureDefinitionConditionAffinity",
+      "content_pack": "BaseGame",
+      "children": [],
+      "mode": null,
+      "player_selectable": true,
+      "bulk_selectable": true,
+      "selection_note": "Direct feature reference; dependencies/effects may still require in-game validation."
+    },
+    "ConditionAffinityElfFeyAncestryCharmedDemonicInfluence": {
+      "name": "ConditionAffinityElfFeyAncestryCharmedDemonicInfluence",
+      "guid": "d829fe1016a9f47438e0aa9408af6ee7",
+      "type": "FeatureDefinitionConditionAffinity",
+      "content_pack": "BaseGame",
+      "children": [],
+      "mode": null,
+      "player_selectable": true,
+      "bulk_selectable": true,
+      "selection_note": "Direct feature reference; dependencies/effects may still require in-game validation."
+    },
+    "ConditionAffinityElfFeyAncestrySleep": {
+      "name": "ConditionAffinityElfFeyAncestrySleep",
+      "guid": "404060024724e934ab81c8c33398cd57",
+      "type": "FeatureDefinitionConditionAffinity",
+      "content_pack": "BaseGame",
+      "children": [],
+      "mode": null,
+      "player_selectable": true,
+      "bulk_selectable": true,
+      "selection_note": "Direct feature reference; dependencies/effects may still require in-game validation."
+    },
+    "ConditionAffinityHalflingBrave": {
+      "name": "ConditionAffinityHalflingBrave",
+      "guid": "fe7490b0a47723c4998036a8c2dc5cce",
+      "type": "FeatureDefinitionConditionAffinity",
+      "content_pack": "BaseGame",
+      "children": [],
+      "mode": null,
+      "player_selectable": true,
+      "bulk_selectable": true,
+      "selection_note": "Direct feature reference; dependencies/effects may still require in-game validation."
+    },
+    "ConditionAffinityParalyzedGhoulImmunity": {
+      "name": "ConditionAffinityParalyzedGhoulImmunity",
+      "guid": "50066743171e8354088998a971cacacd",
+      "type": "FeatureDefinitionConditionAffinity",
+      "content_pack": "BaseGame",
+      "children": [],
+      "mode": null,
+      "player_selectable": true,
+      "bulk_selectable": true,
+      "selection_note": "Direct feature reference; dependencies/effects may still require in-game validation."
+    },
+    "ConditionAffinityWeatherChilledImmunity": {
+      "name": "ConditionAffinityWeatherChilledImmunity",
+      "guid": "bc4e3a662c267ae498bb1f3c1d754980",
+      "type": "FeatureDefinitionConditionAffinity",
+      "content_pack": "BaseGame",
+      "children": [],
+      "mode": null,
+      "player_selectable": true,
+      "bulk_selectable": true,
+      "selection_note": "Direct feature reference; dependencies/effects may still require in-game validation."
+    },
+    "ConditionAffinityWeatherFrozenImmunity": {
+      "name": "ConditionAffinityWeatherFrozenImmunity",
+      "guid": "6eedca541acbb494fa8aea97c7ff074a",
+      "type": "FeatureDefinitionConditionAffinity",
+      "content_pack": "BaseGame",
+      "children": [],
+      "mode": null,
+      "player_selectable": true,
+      "bulk_selectable": true,
+      "selection_note": "Direct feature reference; dependencies/effects may still require in-game validation."
+    },
+    "CraftingAffinityGnomeRockTinker": {
+      "name": "CraftingAffinityGnomeRockTinker",
+      "guid": "55f28a487324a1c4080f176957ff16c2",
+      "type": "FeatureDefinitionCraftingAffinity",
+      "content_pack": "BaseGame",
+      "children": [],
+      "mode": null,
+      "player_selectable": true,
+      "bulk_selectable": true,
+      "selection_note": "Direct feature reference; dependencies/effects may still require in-game validation."
+    },
+    "DamageAffinityDragonbornDamageResistance": {
+      "name": "DamageAffinityDragonbornDamageResistance",
+      "guid": "e27f56c560e98e044b4cad421bb11646",
+      "type": "FeatureDefinitionDamageAffinity",
+      "content_pack": "InnerStrength",
+      "children": [],
+      "mode": null,
+      "player_selectable": true,
+      "bulk_selectable": true,
+      "selection_note": "Direct feature reference; dependencies/effects may still require in-game validation."
+    },
+    "DamageAffinityDwarfResilience": {
+      "name": "DamageAffinityDwarfResilience",
+      "guid": "33adf87f49e8adb4fb1a75f89972ec54",
+      "type": "FeatureDefinitionDamageAffinity",
+      "content_pack": "BaseGame",
+      "children": [],
+      "mode": null,
+      "player_selectable": true,
+      "bulk_selectable": true,
+      "selection_note": "Direct feature reference; dependencies/effects may still require in-game validation."
+    },
+    "DamageAffinityFireResistance": {
+      "name": "DamageAffinityFireResistance",
+      "guid": "65d64edf05bfa284999522d4c5375d17",
+      "type": "FeatureDefinitionDamageAffinity",
+      "content_pack": "BaseGame",
+      "children": [],
+      "mode": null,
+      "player_selectable": true,
+      "bulk_selectable": true,
+      "selection_note": "Direct feature reference; dependencies/effects may still require in-game validation."
+    },
+    "DamageAffinityHalfOrcRelentlessEndurance": {
+      "name": "DamageAffinityHalfOrcRelentlessEndurance",
+      "guid": "883c6fa6fd742fa4cbb82666ffe6dfc8",
+      "type": "FeatureDefinitionDamageAffinity",
+      "content_pack": "BaseGame",
+      "children": [],
+      "mode": null,
+      "player_selectable": true,
+      "bulk_selectable": true,
+      "selection_note": "Direct feature reference; dependencies/effects may still require in-game validation."
+    },
+    "DieRollModifierHalfingLucky": {
+      "name": "DieRollModifierHalfingLucky",
+      "guid": "8b06899d2a893244fabe45430b25530d",
+      "type": "FeatureDefinitionDieRollModifier",
+      "content_pack": "BaseGame",
+      "children": [],
+      "mode": null,
+      "player_selectable": true,
+      "bulk_selectable": true,
+      "selection_note": "Direct feature reference; dependencies/effects may still require in-game validation."
+    },
+    "FeatureSetDragonbornAbilityScoreIncrease": {
+      "name": "FeatureSetDragonbornAbilityScoreIncrease",
+      "guid": "37525dab947d10d4c9fe04f61c9d6835",
+      "type": "FeatureDefinitionFeatureSet",
+      "content_pack": "InnerStrength",
+      "children": [
+        {
+          "name": "AttributeModifierDragonbornAbilityScoreIncreaseCha",
+          "guid": "3f0d5ad154575ec4e87226bd093345bf"
+        },
+        {
+          "name": "AttributeModifierDragonbornAbilityScoreIncreaseStr",
+          "guid": "eb0d5d32a3399a14bb3d7f93129e8b57"
+        }
+      ],
+      "mode": "Union",
+      "player_selectable": true,
+      "bulk_selectable": true,
+      "selection_note": "Direct feature reference; dependencies/effects may still require in-game validation."
+    },
+    "FeatureSetDragonbornBreathWeapon": {
+      "name": "FeatureSetDragonbornBreathWeapon",
+      "guid": "74b1863afca4985418a4b258f1c2736c",
+      "type": "FeatureDefinitionFeatureSet",
+      "content_pack": "InnerStrength",
+      "children": [
+        {
+          "name": "PowerDragonbornBreathWeaponBlack",
+          "guid": "dca30e1e1a2112e4e933e870243a6362"
+        },
+        {
+          "name": "PowerDragonbornBreathWeaponBlue",
+          "guid": "8ae044db5645a5849a9315596a72a2a5"
+        },
+        {
+          "name": "PowerDragonbornBreathWeaponGold",
+          "guid": "41960a577c03ef34abae82d2201108d3"
+        },
+        {
+          "name": "PowerDragonbornBreathWeaponGreen",
+          "guid": "d1d9e610c2367b045a99a93613b53342"
+        },
+        {
+          "name": "PowerDragonbornBreathWeaponSilver",
+          "guid": "24f01c8e9b1c995498f0e7dab316db30"
+        }
+      ],
+      "mode": "DeterminedByAncestry",
+      "player_selectable": false,
+      "bulk_selectable": false,
+      "selection_note": "Internal selection set; resolve the choice in character creation."
+    },
+    "FeatureSetDragonbornDraconicChoice": {
+      "name": "FeatureSetDragonbornDraconicChoice",
+      "guid": "3e7d09f7510221a47b8cd7f74fb06d89",
+      "type": "FeatureDefinitionFeatureSet",
+      "content_pack": "InnerStrength",
+      "children": [
+        {
+          "name": "AncestryDragonbornDraconicBlack",
+          "guid": "61ee2b2f89217874e8eb235b7c8f152d"
+        },
+        {
+          "name": "AncestryDragonbornDraconicBlue",
+          "guid": "6fb28284f3de3f442a6c5a6fecff1fa1"
+        },
+        {
+          "name": "AncestryDragonbornDraconicGold",
+          "guid": "44e10b05bc6a49f4297207e6c1af3ddb"
+        },
+        {
+          "name": "AncestryDragonbornDraconicGreen",
+          "guid": "e9da5ee9072b8a147925fdef59789905"
+        },
+        {
+          "name": "AncestryDragonbornDraconicSilver",
+          "guid": "b2cf7162e98ebe54fbca0fb23f66be49"
+        }
+      ],
+      "mode": "Exclusion",
+      "player_selectable": false,
+      "bulk_selectable": false,
+      "selection_note": "Internal selection set; resolve the choice in character creation."
+    },
+    "FeatureSetElfFeyAncestry": {
+      "name": "FeatureSetElfFeyAncestry",
+      "guid": "c123d2bc2667e7641a5b5bc9fdd94512",
+      "type": "FeatureDefinitionFeatureSet",
+      "content_pack": "BaseGame",
+      "children": [
+        {
+          "name": "ConditionAffinityElfFeyAncestryCharm",
+          "guid": "fd5a2310e4752064c89dbc160c531b65"
+        },
+        {
+          "name": "ConditionAffinityElfFeyAncestryCharmedByHypnoticPattern",
+          "guid": "b167a3e7068de17408d30d8f85daeed5"
+        },
+        {
+          "name": "ConditionAffinityElfFeyAncestryCharmedDemonicInfluence",
+          "guid": "d829fe1016a9f47438e0aa9408af6ee7"
+        },
+        {
+          "name": "ConditionAffinityElfFeyAncestrySleep",
+          "guid": "404060024724e934ab81c8c33398cd57"
+        }
+      ],
+      "mode": "Union",
+      "player_selectable": true,
+      "bulk_selectable": true,
+      "selection_note": "Direct feature reference; dependencies/effects may still require in-game validation."
+    },
+    "FeatureSetElfHighLanguages": {
+      "name": "FeatureSetElfHighLanguages",
+      "guid": "752c07b8faab19c43af3b28543d9f15d",
+      "type": "FeatureDefinitionFeatureSet",
+      "content_pack": "BaseGame",
+      "children": [
+        {
+          "name": "PointPoolElfHighLanguageChoice",
+          "guid": "6f8719847860faa4393f2cc3a1b11e72"
+        },
+        {
+          "name": "ProficiencyElfStaticLanguages",
+          "guid": "29e56f27ba2f91848b052476f1b12901"
+        }
+      ],
+      "mode": "Union",
+      "player_selectable": false,
+      "bulk_selectable": false,
+      "selection_note": "Contains unresolved character-creation choices; use individual child features."
+    },
+    "FeatureSetElfSylvanLanguages": {
+      "name": "FeatureSetElfSylvanLanguages",
+      "guid": "01dc3c08b4f35e647a5593d87623f040",
+      "type": "FeatureDefinitionFeatureSet",
+      "content_pack": "BaseGame",
+      "children": [
+        {
+          "name": "ProficiencyElfSylvanStaticLanguages",
+          "guid": "ede392a046aa25a42a4e35e9d6fcf993"
+        }
+      ],
+      "mode": "Union",
+      "player_selectable": true,
+      "bulk_selectable": true,
+      "selection_note": "Direct feature reference; dependencies/effects may still require in-game validation."
+    },
+    "FeatureSetGnomeRockTinker": {
+      "name": "FeatureSetGnomeRockTinker",
+      "guid": "2487a51a800e67942a78a6fc2e189e22",
+      "type": "FeatureDefinitionFeatureSet",
+      "content_pack": "BaseGame",
+      "children": [
+        {
+          "name": "CraftingAffinityGnomeRockTinker",
+          "guid": "55f28a487324a1c4080f176957ff16c2"
+        },
+        {
+          "name": "ProficiencySmithTools",
+          "guid": "3c6eaf7ff81d3d34fa5cbf659e22dbef"
+        }
+      ],
+      "mode": "Union",
+      "player_selectable": true,
+      "bulk_selectable": true,
+      "selection_note": "Direct feature reference; dependencies/effects may still require in-game validation."
+    },
+    "FeatureSetHalfElfAbilityScoreIncrease": {
+      "name": "FeatureSetHalfElfAbilityScoreIncrease",
+      "guid": "38424c7fca90b024cb6fb8355d62b61d",
+      "type": "FeatureDefinitionFeatureSet",
+      "content_pack": "BaseGame",
+      "children": [
+        {
+          "name": "AttributeModifierHalfElfAbilityScoreIncreaseCha",
+          "guid": "01876f0d401478c4f93226266203b5c0"
+        },
+        {
+          "name": "PointPoolHalfElfAbilityScoreIncreasePool",
+          "guid": "71d041b597f3178429d73db217b29998"
+        }
+      ],
+      "mode": "Union",
+      "player_selectable": false,
+      "bulk_selectable": false,
+      "selection_note": "Contains unresolved character-creation choices; use individual child features."
+    },
+    "FeatureSetHalfElfLanguages": {
+      "name": "FeatureSetHalfElfLanguages",
+      "guid": "3219c863ddf6e214dafa891d17e97375",
+      "type": "FeatureDefinitionFeatureSet",
+      "content_pack": "BaseGame",
+      "children": [
+        {
+          "name": "PointPoolHalfElfLanguageChoice",
+          "guid": "cf3d31f4c63ec0f46a9a427a354a4be4"
+        },
+        {
+          "name": "ProficiencyHalfElfStaticLanguages",
+          "guid": "8a3ac0c3c1a77f8469667b482fea2ee8"
+        }
+      ],
+      "mode": "Union",
+      "player_selectable": false,
+      "bulk_selectable": false,
+      "selection_note": "Contains unresolved character-creation choices; use individual child features."
+    },
+    "FeatureSetHalfOrcAbilityScoreIncrease": {
+      "name": "FeatureSetHalfOrcAbilityScoreIncrease",
+      "guid": "8c8136a6d48e5604c8ef003e500d1e0d",
+      "type": "FeatureDefinitionFeatureSet",
+      "content_pack": "BaseGame",
+      "children": [
+        {
+          "name": "AttributeModifierHalfOrcAbilityScoreIncreaseCon",
+          "guid": "8c41b17c1681bf248a3c7ab7140dbb70"
+        },
+        {
+          "name": "AttributeModifierHalfOrcAbilityScoreIncreaseStr",
+          "guid": "27a0785356a34a04fbee157cf2e70d28"
+        }
+      ],
+      "mode": "Union",
+      "player_selectable": true,
+      "bulk_selectable": true,
+      "selection_note": "Direct feature reference; dependencies/effects may still require in-game validation."
+    },
+    "FeatureSetHalflingIslandLanguages": {
+      "name": "FeatureSetHalflingIslandLanguages",
+      "guid": "619ddc92dc3043142be08e25640a2396",
+      "type": "FeatureDefinitionFeatureSet",
+      "content_pack": "BaseGame",
+      "children": [
+        {
+          "name": "PointPoolHalflingIslandLanguageChoice",
+          "guid": "8e0b27e53d5323d49b59cd51b5a54b3c"
+        },
+        {
+          "name": "ProficiencyHalflingStaticLanguages",
+          "guid": "537bb3cfb33dc8d4f8a618bc4f7d85cc"
+        }
+      ],
+      "mode": "Union",
+      "player_selectable": false,
+      "bulk_selectable": false,
+      "selection_note": "Contains unresolved character-creation choices; use individual child features."
+    },
+    "FeatureSetHalflingMarshLanguages": {
+      "name": "FeatureSetHalflingMarshLanguages",
+      "guid": "5c6b5b13bc2694647b4f31784481f089",
+      "type": "FeatureDefinitionFeatureSet",
+      "content_pack": "BaseGame",
+      "children": [
+        {
+          "name": "ProficiencyHalflingStaticLanguages",
+          "guid": "537bb3cfb33dc8d4f8a618bc4f7d85cc"
+        }
+      ],
+      "mode": "Union",
+      "player_selectable": true,
+      "bulk_selectable": true,
+      "selection_note": "Direct feature reference; dependencies/effects may still require in-game validation."
+    },
+    "FeatureSetHumanLanguages": {
+      "name": "FeatureSetHumanLanguages",
+      "guid": "6e66fbb7e912e664db535ce59f1f12be",
+      "type": "FeatureDefinitionFeatureSet",
+      "content_pack": "BaseGame",
+      "children": [
+        {
+          "name": "PointPoolHumanLanguageChoice",
+          "guid": "4f7bfca6a657cbe4daa4fd797c47ebf6"
+        },
+        {
+          "name": "ProficiencyHumanStaticLanguages",
+          "guid": "02222a9bf6de8bf41ad758bea29829f8"
+        }
+      ],
+      "mode": "Union",
+      "player_selectable": false,
+      "bulk_selectable": false,
+      "selection_note": "Contains unresolved character-creation choices; use individual child features."
+    },
+    "FeatureSetTieflingHellishResistance": {
+      "name": "FeatureSetTieflingHellishResistance",
+      "guid": "ad681cc5b1544ab4e930bfc412e104c5",
+      "type": "FeatureDefinitionFeatureSet",
+      "content_pack": "InnerStrength",
+      "children": [
+        {
+          "name": "DamageAffinityFireResistance",
+          "guid": "65d64edf05bfa284999522d4c5375d17"
+        }
+      ],
+      "mode": "Union",
+      "player_selectable": true,
+      "bulk_selectable": true,
+      "selection_note": "Direct feature reference; dependencies/effects may still require in-game validation."
+    },
+    "MoveModeElfSylvanMoveSpeed": {
+      "name": "MoveModeElfSylvanMoveSpeed",
+      "guid": "fbc81596519eb0040a411d697eaef7a6",
+      "type": "FeatureDefinitionMoveMode",
+      "content_pack": "BaseGame",
+      "children": [],
+      "mode": null,
+      "player_selectable": true,
+      "bulk_selectable": true,
+      "selection_note": "Direct feature reference; dependencies/effects may still require in-game validation."
+    },
+    "MoveModeMove5": {
+      "name": "MoveModeMove5",
+      "guid": "39236d1a5cbaf114d96e2709eb817529",
+      "type": "FeatureDefinitionMoveMode",
+      "content_pack": "BaseGame",
+      "children": [],
+      "mode": null,
+      "player_selectable": true,
+      "bulk_selectable": true,
+      "selection_note": "Direct feature reference; dependencies/effects may still require in-game validation."
+    },
+    "MoveModeMove6": {
+      "name": "MoveModeMove6",
+      "guid": "6f358015fcdb8e147a7cfef7e2506430",
+      "type": "FeatureDefinitionMoveMode",
+      "content_pack": "BaseGame",
+      "children": [],
+      "mode": null,
+      "player_selectable": true,
+      "bulk_selectable": true,
+      "selection_note": "Direct feature reference; dependencies/effects may still require in-game validation."
+    },
+    "MoveThroughEnemyModifierHalflingNimbleness": {
+      "name": "MoveThroughEnemyModifierHalflingNimbleness",
+      "guid": "6ae832e9873b6e94289d046c87ea2e0f",
+      "type": "FeatureDefinitionMoveThroughEnemyModifier",
+      "content_pack": "BaseGame",
+      "children": [],
+      "mode": null,
+      "player_selectable": true,
+      "bulk_selectable": true,
+      "selection_note": "Direct feature reference; dependencies/effects may still require in-game validation."
+    },
+    "MovementAffinityHeavyArmorImmunity": {
+      "name": "MovementAffinityHeavyArmorImmunity",
+      "guid": "77421596eaccd5b4087a4c64e675d1e6",
+      "type": "FeatureDefinitionMovementAffinity",
+      "content_pack": "BaseGame",
+      "children": [],
+      "mode": null,
+      "player_selectable": true,
+      "bulk_selectable": true,
+      "selection_note": "Direct feature reference; dependencies/effects may still require in-game validation."
+    },
+    "PointPoolElfHighLanguageChoice": {
+      "name": "PointPoolElfHighLanguageChoice",
+      "guid": "6f8719847860faa4393f2cc3a1b11e72",
+      "type": "FeatureDefinitionPointPool",
+      "content_pack": "BaseGame",
+      "children": [],
+      "mode": null,
+      "player_selectable": false,
+      "bulk_selectable": false,
+      "selection_note": "Character-creation selection pool; no direct player feature."
+    },
+    "PointPoolHalfElfAbilityScoreIncreasePool": {
+      "name": "PointPoolHalfElfAbilityScoreIncreasePool",
+      "guid": "71d041b597f3178429d73db217b29998",
+      "type": "FeatureDefinitionPointPool",
+      "content_pack": "BaseGame",
+      "children": [],
+      "mode": null,
+      "player_selectable": false,
+      "bulk_selectable": false,
+      "selection_note": "Character-creation selection pool; no direct player feature."
+    },
+    "PointPoolHalfElfLanguageChoice": {
+      "name": "PointPoolHalfElfLanguageChoice",
+      "guid": "cf3d31f4c63ec0f46a9a427a354a4be4",
+      "type": "FeatureDefinitionPointPool",
+      "content_pack": "BaseGame",
+      "children": [],
+      "mode": null,
+      "player_selectable": false,
+      "bulk_selectable": false,
+      "selection_note": "Character-creation selection pool; no direct player feature."
+    },
+    "PointPoolHalfElfSkillPool": {
+      "name": "PointPoolHalfElfSkillPool",
+      "guid": "7699f71e45129ba42889fef788f1a5e7",
+      "type": "FeatureDefinitionPointPool",
+      "content_pack": "BaseGame",
+      "children": [],
+      "mode": null,
+      "player_selectable": false,
+      "bulk_selectable": false,
+      "selection_note": "Character-creation selection pool; no direct player feature."
+    },
+    "PointPoolHalflingIslandLanguageChoice": {
+      "name": "PointPoolHalflingIslandLanguageChoice",
+      "guid": "8e0b27e53d5323d49b59cd51b5a54b3c",
+      "type": "FeatureDefinitionPointPool",
+      "content_pack": "BaseGame",
+      "children": [],
+      "mode": null,
+      "player_selectable": false,
+      "bulk_selectable": false,
+      "selection_note": "Character-creation selection pool; no direct player feature."
+    },
+    "PointPoolHumanLanguageChoice": {
+      "name": "PointPoolHumanLanguageChoice",
+      "guid": "4f7bfca6a657cbe4daa4fd797c47ebf6",
+      "type": "FeatureDefinitionPointPool",
+      "content_pack": "BaseGame",
+      "children": [],
+      "mode": null,
+      "player_selectable": false,
+      "bulk_selectable": false,
+      "selection_note": "Character-creation selection pool; no direct player feature."
+    },
+    "PowerDragonbornBreathWeaponBlack": {
+      "name": "PowerDragonbornBreathWeaponBlack",
+      "guid": "dca30e1e1a2112e4e933e870243a6362",
+      "type": "FeatureDefinitionPower",
+      "content_pack": "InnerStrength",
+      "children": [],
+      "mode": null,
+      "power": {
+        "uses_determination": "Fixed",
+        "fixed_uses_per_recharge": 1,
+        "recharge_rate": "ShortRest",
+        "activation_time": "Action"
+      },
+      "player_selectable": true,
+      "bulk_selectable": true,
+      "selection_note": "Direct feature reference; dependencies/effects may still require in-game validation."
+    },
+    "PowerDragonbornBreathWeaponBlue": {
+      "name": "PowerDragonbornBreathWeaponBlue",
+      "guid": "8ae044db5645a5849a9315596a72a2a5",
+      "type": "FeatureDefinitionPower",
+      "content_pack": "InnerStrength",
+      "children": [],
+      "mode": null,
+      "power": {
+        "uses_determination": "Fixed",
+        "fixed_uses_per_recharge": 1,
+        "recharge_rate": "ShortRest",
+        "activation_time": "Action"
+      },
+      "player_selectable": true,
+      "bulk_selectable": true,
+      "selection_note": "Direct feature reference; dependencies/effects may still require in-game validation."
+    },
+    "PowerDragonbornBreathWeaponGold": {
+      "name": "PowerDragonbornBreathWeaponGold",
+      "guid": "41960a577c03ef34abae82d2201108d3",
+      "type": "FeatureDefinitionPower",
+      "content_pack": "InnerStrength",
+      "children": [],
+      "mode": null,
+      "power": {
+        "uses_determination": "Fixed",
+        "fixed_uses_per_recharge": 1,
+        "recharge_rate": "ShortRest",
+        "activation_time": "Action"
+      },
+      "player_selectable": true,
+      "bulk_selectable": true,
+      "selection_note": "Direct feature reference; dependencies/effects may still require in-game validation."
+    },
+    "PowerDragonbornBreathWeaponGreen": {
+      "name": "PowerDragonbornBreathWeaponGreen",
+      "guid": "d1d9e610c2367b045a99a93613b53342",
+      "type": "FeatureDefinitionPower",
+      "content_pack": "InnerStrength",
+      "children": [],
+      "mode": null,
+      "power": {
+        "uses_determination": "Fixed",
+        "fixed_uses_per_recharge": 1,
+        "recharge_rate": "ShortRest",
+        "activation_time": "Action"
+      },
+      "player_selectable": true,
+      "bulk_selectable": true,
+      "selection_note": "Direct feature reference; dependencies/effects may still require in-game validation."
+    },
+    "PowerDragonbornBreathWeaponSilver": {
+      "name": "PowerDragonbornBreathWeaponSilver",
+      "guid": "24f01c8e9b1c995498f0e7dab316db30",
+      "type": "FeatureDefinitionPower",
+      "content_pack": "InnerStrength",
+      "children": [],
+      "mode": null,
+      "power": {
+        "uses_determination": "Fixed",
+        "fixed_uses_per_recharge": 1,
+        "recharge_rate": "ShortRest",
+        "activation_time": "Action"
+      },
+      "player_selectable": true,
+      "bulk_selectable": true,
+      "selection_note": "Direct feature reference; dependencies/effects may still require in-game validation."
+    },
+    "ProficiencyDragonbornLanguages": {
+      "name": "ProficiencyDragonbornLanguages",
+      "guid": "1bca31a64e676814ba7566001c132d1c",
+      "type": "FeatureDefinitionProficiency",
+      "content_pack": "InnerStrength",
+      "children": [],
+      "mode": null,
+      "player_selectable": true,
+      "bulk_selectable": true,
+      "selection_note": "Direct feature reference; dependencies/effects may still require in-game validation."
+    },
+    "ProficiencyDwarfLanguages": {
+      "name": "ProficiencyDwarfLanguages",
+      "guid": "bc18fab78e7b7414590755243ca5b6d3",
+      "type": "FeatureDefinitionProficiency",
+      "content_pack": "BaseGame",
+      "children": [],
+      "mode": null,
+      "player_selectable": true,
+      "bulk_selectable": true,
+      "selection_note": "Direct feature reference; dependencies/effects may still require in-game validation."
+    },
+    "ProficiencyDwarfSnowWeaponTraining": {
+      "name": "ProficiencyDwarfSnowWeaponTraining",
+      "guid": "5863c46d2b53b994d926862cf805e307",
+      "type": "FeatureDefinitionProficiency",
+      "content_pack": "BaseGame",
+      "children": [],
+      "mode": null,
+      "player_selectable": true,
+      "bulk_selectable": true,
+      "selection_note": "Direct feature reference; dependencies/effects may still require in-game validation."
+    },
+    "ProficiencyDwarfWeaponTraining": {
+      "name": "ProficiencyDwarfWeaponTraining",
+      "guid": "a1e827cb544cb494daebb6c9084c4bb4",
+      "type": "FeatureDefinitionProficiency",
+      "content_pack": "BaseGame",
+      "children": [],
+      "mode": null,
+      "player_selectable": true,
+      "bulk_selectable": true,
+      "selection_note": "Direct feature reference; dependencies/effects may still require in-game validation."
+    },
+    "ProficiencyElfKeenSenses": {
+      "name": "ProficiencyElfKeenSenses",
+      "guid": "531f0b2fe59517a45a4c0cd65cd7acda",
+      "type": "FeatureDefinitionProficiency",
+      "content_pack": "BaseGame",
+      "children": [],
+      "mode": null,
+      "player_selectable": true,
+      "bulk_selectable": true,
+      "selection_note": "Direct feature reference; dependencies/effects may still require in-game validation."
+    },
+    "ProficiencyElfStaticLanguages": {
+      "name": "ProficiencyElfStaticLanguages",
+      "guid": "29e56f27ba2f91848b052476f1b12901",
+      "type": "FeatureDefinitionProficiency",
+      "content_pack": "BaseGame",
+      "children": [],
+      "mode": null,
+      "player_selectable": true,
+      "bulk_selectable": true,
+      "selection_note": "Direct feature reference; dependencies/effects may still require in-game validation."
+    },
+    "ProficiencyElfSylvanStaticLanguages": {
+      "name": "ProficiencyElfSylvanStaticLanguages",
+      "guid": "ede392a046aa25a42a4e35e9d6fcf993",
+      "type": "FeatureDefinitionProficiency",
+      "content_pack": "BaseGame",
+      "children": [],
+      "mode": null,
+      "player_selectable": true,
+      "bulk_selectable": true,
+      "selection_note": "Direct feature reference; dependencies/effects may still require in-game validation."
+    },
+    "ProficiencyElfSylvanSurvival": {
+      "name": "ProficiencyElfSylvanSurvival",
+      "guid": "520175d245459b34080378dbcf19564e",
+      "type": "FeatureDefinitionProficiency",
+      "content_pack": "BaseGame",
+      "children": [],
+      "mode": null,
+      "player_selectable": true,
+      "bulk_selectable": true,
+      "selection_note": "Direct feature reference; dependencies/effects may still require in-game validation."
+    },
+    "ProficiencyElfWeaponTraining": {
+      "name": "ProficiencyElfWeaponTraining",
+      "guid": "d834d84ae89d67846af1a9262e0f62ff",
+      "type": "FeatureDefinitionProficiency",
+      "content_pack": "BaseGame",
+      "children": [],
+      "mode": null,
+      "player_selectable": true,
+      "bulk_selectable": true,
+      "selection_note": "Direct feature reference; dependencies/effects may still require in-game validation."
+    },
+    "ProficiencyGnomeRockArtificersLore": {
+      "name": "ProficiencyGnomeRockArtificersLore",
+      "guid": "7d282cbbaf257504089ab87cbb301c3d",
+      "type": "FeatureDefinitionProficiency",
+      "content_pack": "BaseGame",
+      "children": [],
+      "mode": null,
+      "player_selectable": true,
+      "bulk_selectable": true,
+      "selection_note": "Direct feature reference; dependencies/effects may still require in-game validation."
+    },
+    "ProficiencyGnomeShadowStealthy": {
+      "name": "ProficiencyGnomeShadowStealthy",
+      "guid": "58bf04232c701ce45b14a99183cd4d88",
+      "type": "FeatureDefinitionProficiency",
+      "content_pack": "BaseGame",
+      "children": [],
+      "mode": null,
+      "player_selectable": true,
+      "bulk_selectable": true,
+      "selection_note": "Direct feature reference; dependencies/effects may still require in-game validation."
+    },
+    "ProficiencyGnomeStaticLanguages": {
+      "name": "ProficiencyGnomeStaticLanguages",
+      "guid": "ea3e00dfdf6a13342aa514a212a0ed14",
+      "type": "FeatureDefinitionProficiency",
+      "content_pack": "BaseGame",
+      "children": [],
+      "mode": null,
+      "player_selectable": true,
+      "bulk_selectable": true,
+      "selection_note": "Direct feature reference; dependencies/effects may still require in-game validation."
+    },
+    "ProficiencyHalfElfStaticLanguages": {
+      "name": "ProficiencyHalfElfStaticLanguages",
+      "guid": "8a3ac0c3c1a77f8469667b482fea2ee8",
+      "type": "FeatureDefinitionProficiency",
+      "content_pack": "BaseGame",
+      "children": [],
+      "mode": null,
+      "player_selectable": true,
+      "bulk_selectable": true,
+      "selection_note": "Direct feature reference; dependencies/effects may still require in-game validation."
+    },
+    "ProficiencyHalfOrcMenacing": {
+      "name": "ProficiencyHalfOrcMenacing",
+      "guid": "3173eb62c1711bc4ba72f1ddae7a0c8a",
+      "type": "FeatureDefinitionProficiency",
+      "content_pack": "BaseGame",
+      "children": [],
+      "mode": null,
+      "player_selectable": true,
+      "bulk_selectable": true,
+      "selection_note": "Direct feature reference; dependencies/effects may still require in-game validation."
+    },
+    "ProficiencyHalfOrcStaticLanguages": {
+      "name": "ProficiencyHalfOrcStaticLanguages",
+      "guid": "7d93ec92bf7dabc419d2bfbccaa47543",
+      "type": "FeatureDefinitionProficiency",
+      "content_pack": "BaseGame",
+      "children": [],
+      "mode": null,
+      "player_selectable": true,
+      "bulk_selectable": true,
+      "selection_note": "Direct feature reference; dependencies/effects may still require in-game validation."
+    },
+    "ProficiencyHalflingStaticLanguages": {
+      "name": "ProficiencyHalflingStaticLanguages",
+      "guid": "537bb3cfb33dc8d4f8a618bc4f7d85cc",
+      "type": "FeatureDefinitionProficiency",
+      "content_pack": "BaseGame",
+      "children": [],
+      "mode": null,
+      "player_selectable": true,
+      "bulk_selectable": true,
+      "selection_note": "Direct feature reference; dependencies/effects may still require in-game validation."
+    },
+    "ProficiencyHumanStaticLanguages": {
+      "name": "ProficiencyHumanStaticLanguages",
+      "guid": "02222a9bf6de8bf41ad758bea29829f8",
+      "type": "FeatureDefinitionProficiency",
+      "content_pack": "BaseGame",
+      "children": [],
+      "mode": null,
+      "player_selectable": true,
+      "bulk_selectable": true,
+      "selection_note": "Direct feature reference; dependencies/effects may still require in-game validation."
+    },
+    "ProficiencySmithTools": {
+      "name": "ProficiencySmithTools",
+      "guid": "3c6eaf7ff81d3d34fa5cbf659e22dbef",
+      "type": "FeatureDefinitionProficiency",
+      "content_pack": "BaseGame",
+      "children": [],
+      "mode": null,
+      "player_selectable": true,
+      "bulk_selectable": true,
+      "selection_note": "Direct feature reference; dependencies/effects may still require in-game validation."
+    },
+    "ProficiencyTieflingStaticLanguages": {
+      "name": "ProficiencyTieflingStaticLanguages",
+      "guid": "8bd5b5d595078304981b5d982dbebdfd",
+      "type": "FeatureDefinitionProficiency",
+      "content_pack": "BaseGame",
+      "children": [],
+      "mode": null,
+      "player_selectable": true,
+      "bulk_selectable": true,
+      "selection_note": "Direct feature reference; dependencies/effects may still require in-game validation."
+    },
+    "SavingThrowAffinityGnomeCunning": {
+      "name": "SavingThrowAffinityGnomeCunning",
+      "guid": "ed8900da5032eca4d8e98a00e3208dfc",
+      "type": "FeatureDefinitionSavingThrowAffinity",
+      "content_pack": "BaseGame",
+      "children": [],
+      "mode": null,
+      "player_selectable": true,
+      "bulk_selectable": true,
+      "selection_note": "Direct feature reference; dependencies/effects may still require in-game validation."
+    },
+    "SavingThrowAffinitySnowDwarfEndurance": {
+      "name": "SavingThrowAffinitySnowDwarfEndurance",
+      "guid": "1c2193d0dfb68564b8862bdc84c6df9f",
+      "type": "FeatureDefinitionSavingThrowAffinity",
+      "content_pack": "BaseGame",
+      "children": [],
+      "mode": null,
+      "player_selectable": true,
+      "bulk_selectable": true,
+      "selection_note": "Direct feature reference; dependencies/effects may still require in-game validation."
+    },
+    "SenseDarkvision": {
+      "name": "SenseDarkvision",
+      "guid": "446f786482b07db45b6f4a0854be3056",
+      "type": "FeatureDefinitionSense",
+      "content_pack": "BaseGame",
+      "children": [],
+      "mode": null,
+      "player_selectable": true,
+      "bulk_selectable": true,
+      "selection_note": "Direct feature reference; dependencies/effects may still require in-game validation."
+    },
+    "SenseDarkvision12": {
+      "name": "SenseDarkvision12",
+      "guid": "b7ab84f45ce51764ca9c430f745a6b4e",
+      "type": "FeatureDefinitionSense",
+      "content_pack": "BaseGame",
+      "children": [],
+      "mode": null,
+      "player_selectable": true,
+      "bulk_selectable": true,
+      "selection_note": "Direct feature reference; dependencies/effects may still require in-game validation."
+    },
+    "SenseNormalVision": {
+      "name": "SenseNormalVision",
+      "guid": "222ef639393ed4e4bbd7152690597945",
+      "type": "FeatureDefinitionSense",
+      "content_pack": "BaseGame",
+      "children": [],
+      "mode": null,
+      "player_selectable": true,
+      "bulk_selectable": true,
+      "selection_note": "Direct feature reference; dependencies/effects may still require in-game validation."
+    },
+    "TerrainTypeAffinityRangerNaturalExplorerSwamp": {
+      "name": "TerrainTypeAffinityRangerNaturalExplorerSwamp",
+      "guid": "eeb7ef2e3cdb032408343e48ce4740ed",
+      "type": "FeatureDefinitionTerrainTypeAffinity",
+      "content_pack": "BaseGame",
+      "children": [],
+      "mode": null,
+      "player_selectable": true,
+      "bulk_selectable": true,
+      "selection_note": "Direct feature reference; dependencies/effects may still require in-game validation."
+    }
+  }
+}

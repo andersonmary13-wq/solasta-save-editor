@@ -1,15 +1,15 @@
 import os
 
 os.environ["SOLASTA_LANG"] = "pt"
-import sys
 import tkinter as tk
 import tempfile
 from pathlib import Path
 from unittest.mock import patch
 from editor import App, Save
 import advanced05 as a
+from test_support import path_argument
 
-p = Path(sys.argv[1])
+p = path_argument(required=True)
 root = tk.Tk()
 app = App(root)
 app.src = p

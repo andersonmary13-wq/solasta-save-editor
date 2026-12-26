@@ -15,23 +15,46 @@ def set_language(lang):
     LANG = lang
 
 
+_CLASS_NAMES_PT = {
+    "Barbarian": "Bárbaro",
+    "Bard": "Bardo",
+    "Cleric": "Clérigo",
+    "Druid": "Druida",
+    "Fighter": "Guerreiro",
+    "Monk": "Monge",
+    "Paladin": "Paladino",
+    "Ranger": "Patrulheiro",
+    "Rogue": "Ladino",
+    "Sorcerer": "Feiticeiro",
+    "Warlock": "Bruxo",
+    "Wizard": "Mago",
+}
+
+
+def class_label(name):
+    return _CLASS_NAMES_PT.get(name, name) if LANG == "pt" else name
+
+
 # Each line is a Portuguese UI message and its English equivalent. Internal IDs stay unchanged.
 _PAIRS = """
 Abrir save|Open save
 Restaurar tela|Reset edits
 Comparar saves|Compare saves
 Exportar novo save + backup|Export new save + backup
-Selecione um save .sav.|Select a .sav file.
-O original nunca será sobrescrito.|The original is never overwritten.
+Escolha um arquivo .sav.|Choose a .sav file.
+Idioma|Language
+Catálogo global|Global catalog
+Lista nativa|Native list
+O editor mantém o arquivo original.|The editor keeps your original file.
 Crown of the Magister • local • sem mods • edição experimental|Crown of the Magister • local • no mods • experimental editor
-Atributos até 30 confirmados. Novas operações experimentais: teste em cópia.|Ability scores up to 30 observed in game. Advanced edits are experimental; use a copy.
+O modo avançado permite editar atributos até 30. O limite natural de 40 é opcional.|Advanced mode lets you edit scores up to 30. Raising the natural cap to 40 is optional.
 Personagens|Characters
 Tesouro|Party wealth
 Inventário|Inventory
 Catálogo / itens|Item catalog
 Avançado / campanha|Advanced / campaign
 Modo avançado: até 30|Advanced mode: up to 30
-Limite natural 40 (experimental; todos os heróis)|Natural cap 40 (experimental; all heroes)
+Limite natural de 40 para todos os heróis (experimental)|Natural cap of 40 for all heroes (experimental)
 Todos os atributos em 30|All ability scores to 30
 Todos os atributos em 20|All ability scores to 20
 Restaurar todos os PV|Restore all HP
@@ -49,7 +72,7 @@ Ouro (validado)|Gold (observed)
 Campo 3 (oculto; somente leitura)|Field 3 (hidden; read-only)
 Prata (validada)|Silver (observed)
 Cobre (validado)|Copper (observed)
-Ouro, platina, prata e cobre confirmados pelo jogador. Campo 3 permanece bloqueado: não há moeda correspondente visível.|Gold, platinum, silver and copper observed in game. Field 3 remains read-only: no corresponding visible currency identified.
+Você pode editar ouro, platina, prata e cobre. O campo 3 não corresponde a uma moeda visível.|You can edit gold, platinum, silver and copper. Field 3 has no visible currency.
 Buscar:|Search:
 Pesquisar:|Search:
 Excluir / desfazer exclusão|Delete / undo deletion
@@ -63,7 +86,7 @@ Limite|Limit
 Edição|Edit status
 Excluir remove a instância inteira. Prefira desequipar antes; itens de missão podem bloquear a campanha.|Deletion removes the entire instance. Unequip first if possible; quest items can break campaign progression.
 1. Escolha o personagem  •  2. Encontre o item  •  3. Adicione o item e exporte o save|1. Choose a character  •  2. Find an item  •  3. Add it and export the save
-Catálogo integral: itens sem modelo real usam hipótese genérica. Cargas e efeitos especiais não garantidos. Teste em cópias.|Full discovered catalog: items without a real template use experimental models. Charges and special effects are not guaranteed. Use copies.
+Itens criados com um modelo genérico podem perder cargas ou efeitos especiais.|Items created from a generic template may lose charges or special effects.
 Personagem:|Character:
 Categoria:|Category:
 Só itens disponíveis|Only available items
@@ -79,7 +102,7 @@ Itens pendentes|Pending items
 Ver / remover pendentes|View / remove pending items
 Exporte até 20 itens por vez.|Export up to 20 new items at a time.
 Modelo experimental|Experimental template
-O tipo e as propriedades podem não corresponder ao item real. Pode não funcionar ou impedir o carregamento. Adicionar mesmo assim?|The type and properties may not match the real item. It may fail or prevent loading. Add anyway?
+O item pode não funcionar ou impedir que o save abra. Adicionar mesmo assim?|This item may not work or may prevent the save from loading. Add it anyway?
 Remover selecionado|Remove selected
 Aumentar / criar|Increase / create
 Pode aumentar|Can increase
@@ -125,18 +148,50 @@ Outros|Other
 Modelo existente|Existing template
 Variante experimental|Experimental variant
 Exp: cópia de modelo real|Experimental: real template copy
+Exp: grimório vazio|Experimental: empty spellbook
 Exp: hipótese consumível|Experimental: inferred consumable
+Exp: hipótese de equipamento inferido|Experimental: inferred equipment
 Exp: hipótese genérica|Experimental: generic inferred template
 Exp: equipamento passivo|Experimental: passive equipment
 Exp: manual/tomo (hipótese)|Experimental: manual/tome (inferred)
 Exp: poção de cura|Experimental: healing potion
-Edição experimental — todas as alterações são aplicadas apenas ao exportar.|Experimental editing — changes are applied only on export.
+Edição experimental — todas as alterações são aplicadas apenas ao exportar.|Experimental edits take effect when you export.
 Importar definições de outro save|Import definitions from another save
-Maximizar facções|Maximize factions
+Maximizar facções|Maximize reputation
 Reputação|Reputation
 XP / nível desejado|XP / target level
 Talentos|Feats
+Adicionar talento|Add feat
+Remover talento|Remove feat
+Adicionar todos os talentos|Add all feats
+Remover todos os talentos|Remove all feats
+Adicionar talentos selecionados|Add selected feats
+Remover talentos selecionados|Remove selected feats
+Adicionar talentos selecionados ou remover|Manage selected feats
+Substituir talento pelo selecionado|Replace with selected feat
+Escolher talento atual para substituir|Choose current feat to replace
+Escolha uma operação de talento|Choose what to do with this feat
+O personagem não possui outro talento treinado para substituir.|Character has no other trained feat to replace.
+Nenhum talento disponível.|No feats available.
+Todos os talentos do catálogo já estão treinados.|All catalog feats are already trained.
+Nenhum dos talentos selecionados está treinado neste personagem.|None of the selected feats is trained on this character.
+Talento não treinado|Feat not trained
+Remoção pendente|Pending removal
+Substituição pendente|Pending replacement
+Catálogo permanente de talentos: IDs reais independentes dos saves carregados. RaiseShield concede proficiência com escudos e reação contra ataque à distância enquanto empunha escudo. FlawlessConcentration exige conjuração e concede vantagem em testes de concentração. Sem escolhas adicionais nesses dois talentos.|Permanent feat catalog: real IDs independent of loaded saves. RaiseShield grants shield proficiency and a reaction against ranged attacks while wielding a shield. FlawlessConcentration requires spellcasting and grants advantage on concentration checks. Neither feat has additional choices.
+Catálogo permanente dos 48 talentos BaseGame de Solasta 1.5.46, independente da party. Pré-requisitos originais são informativos e não bloqueiam a edição. Selecione vários talentos ou use os comandos de adicionar/remover todos. Features, modificadores e poderes são mantidos por referências reais do jogo.|Permanent catalog of all 48 Solasta 1.5.46 BaseGame feats, independent of party composition. Original prerequisites are informational and do not block editing. Select multiple feats or use add/remove all. Features, modifiers, and powers are preserved through real game references.
+Tipos de efeitos:|Effect types:
+Requisitos originais de criacao (apenas informativos):|Original creation requirements (informational only):
+classes compativeis:|compatible classes:
+exige conjuracao|requires spellcasting
+racas compativeis:|compatible races:
+atributo minimo:|minimum ability score:
+proficiencia de armadura:|armor proficiency:
+talentos exigidos:|required feats:
+familia exclusiva:|exclusive family:
+nenhum registrado|none recorded
 Magias|Spells
+Truques|Cantrips
 Proficiências armas / armaduras|Weapon / armor proficiencies
 Perícias|Skills
 Sintonização direta|Direct attunement
@@ -144,7 +199,24 @@ Missões / campanha|Quests / campaign
 Adicionar / editar selecionado|Add / edit selected
 Informar definição manual|Enter definition manually
 Aprender todas as perícias|Learn all available skills
-Adicionar todas as proficiências em armas e armaduras|Add all weapon and armor proficiencies
+Proficiências em lote (armas e armaduras)|Bulk weapon and armor proficiencies
+Restrição de armadura|Armor restriction
+O nome e o GUID da proficiência não correspondem ao catálogo.|The proficiency name and GUID do not match the catalog.
+Bloqueia|Blocks
+Leve|Light
+Média|Medium
+Pesada|Heavy
+Escudos|Shields
+Escudo (tipo)|Shield (type)
+Já consta no save. Selecione a linha para remover a concessão do editor.|Already in the save. Select the row to remove the editor grant.
+Restrição de outra origem. O editor a preserva.|Restriction from another source. The editor preserves it.
+Já está na fila. Use Remover da fila para cancelar.|Already queued. Use Remove from queue to cancel.
+Fora do lote. Disponível por seleção individual.|Excluded from the batch. Available by individual selection.
+A restrição pode impedir o uso da cota de malha e de escudos de metal mesmo com proficiência. Adicionar a seleção completa?|This restriction may prevent equipping chain mail and metal shields even with proficiency. Add the entire selection?
+Sem GUID|Missing GUID
+Todas as definições do lote já constam no save ou na fila.|All definitions in the batch are already in the save or queued.
+Adicionar {count} de {total} definições do lote?|Add {count} of {total} definitions in the batch?
+Remover as {count} concessões do editor deste save? As outras origens serão preservadas.|Remove the {count} editor grants from this save? Other sources will be preserved.
 Repertório automático|Automatic spell repertoire
 Mostrar registros internos de missões|Show internal quest records
 Limpar sintonizações incompatíveis antigas|Clear old incompatible attunements
@@ -159,7 +231,7 @@ Sintonização|Attunement
 Nenhum vínculo incompatível encontrado neste personagem.|No known incompatible attunement on this character.
 Limpar vínculos|Clear attunements
 Valores entre -100 e 100. Não altera facções de monstros.|Values from -100 to 100. Monster factions are not changed.
-Define o XP necessário; suba os níveis pelo jogo para que habilidades e escolhas sejam concedidas corretamente. Campanha base: até 12.|Sets required XP; level up in game to receive features and choices correctly. Base campaign: up to level 12.
+Limite deste save • nível {cap}. Nas campanhas oficiais, os níveis 13 a 16 exigem jogar a campanha da expansão Palace of Ice. Crown of the Magister e Lost Valley continuam no 12.|This save goes up to level {cap}. Only Palace of Ice supports levels 13–16 in official campaigns. Crown of the Magister and Lost Valley stop at 12.
 Já treinado|Already trained
 Já treinada|Already trained
 Importável|Importable
@@ -232,6 +304,7 @@ Enganação|Deception
 Intimidação|Intimidation
 Prestidigitação|Sleight of Hand
 Paladino — armaduras e escudos|Paladin — armor and shields
+Druida — armaduras e escudos|Druid — armor and shields
 Paladino — armas|Paladin — weapons
 Clérigo — armaduras e escudos|Cleric — armor and shields
 Clérigo — armas|Cleric — weapons
@@ -247,11 +320,66 @@ Saqueadores|Scavengers
 Torre do Conhecimento|Tower of Knowledge
 Mochila|Backpack
 Equipado|Equipped
+Repertórios / espaços de magia|Spellcasting repertoires / slots
+Idiomas aprendidos diretamente|Languages learned directly
+Magias selecionadas|Selected spells
+Proficiências selecionadas|Selected proficiencies
+Adicionar|Add
+Remover|Remove
+Aprender|Learn
+Remover completamente|Remove completely
+Remover concessões do editor|Remove editor grants
+Perícias selecionadas|Selected skills
+Idiomas selecionados|Selected languages
+Repertórios|Repertoires
+Repertório ausente ou ambíguo. Confira a fila.|Missing or ambiguous repertoire. Check the queue.
+A característica de conjuração já existe sem um repertório correspondente.|A casting feature already exists without a matching repertoire.
+Racial features|Racial features
+Características raciais|Racial features
+Progressão de conjuração|Spellcasting progression
+Classe para progressão de espaços|Class for slot progression
+Proficiências|Proficiencies
+Idiomas|Languages
+Disponível para talentos, magias, proficiências, perícias e idiomas.|Available for feats, spells, proficiencies, skills and languages.
+Remover idiomas|Remove languages
+Repertório para remover|Repertoire to remove
+Remover proficiências concedidas pelo editor|Remove editor-granted proficiencies
+Aprender todos os idiomas|Learn all languages
+Remover todos os idiomas|Remove all languages
+Nenhuma classe serializada para vincular a progressão de magia.|No serialized class is available to link spell progression.
+Este repertório não usa um perfil de conjuração gerenciado pelo editor.|This repertoire does not use an editor-managed spellcasting profile.
+Remover proficiências|Remove proficiencies
+Aprender idiomas|Learn languages
+Nenhum idioma aprendido ou pendente.|No languages learned or pending.
+Nenhum talento está treinado ou pendente.|No feats are trained or pending.
+GUID|GUID
+Concedida pelo editor|Granted by editor
+Outra origem|Other source
+Disponível|Available
+Aprendido|Learned
+Aprendida|Learned
+Já treinada|Already trained
+Slots|Slots
+descanso longo|long rest
+espaços|slots
+sem espaços neste nível|no slots at this level
+repertório existente|existing repertoire
+progressão completa|full progression
+adicionar a uma classe do personagem|add to a character class
+Definição oculta, não implementada ou interna|Hidden, unimplemented, or internal definition
+O lote usa o catálogo inteiro, mesmo com filtro. A remoção afeta apenas concessões do editor.|The batch uses the entire catalog, even when filtered. Removal only affects editor grants.
+Catálogo permanente das 18 perícias oficiais. Pré-requisitos de criação não bloqueiam as operações.|Permanent catalog of all 18 official skills. Character-creation prerequisites do not block operations.
+Somente equipamentos com exigência de sintonização identificada. Não aumenta o limite global; mais de três vínculos continuam experimentais.|Only equipment with an identified attunement requirement. Does not raise the global limit; more than three links remain experimental.
+Catálogo permanente de 15 idiomas. Aprendizado direto serializado em TrainedLanguagesCount; remoção não altera outras proficiências nem fontes raciais.|Permanent catalog of 15 languages. Direct learning is serialized in TrainedLanguagesCount; removal does not change other proficiencies or racial sources.
+Filtro por nomes internos (não confirmação do diário). Alterar estado não executa scripts, recompensas nem eventos. Marque Mostrar registros internos para ver todos.|Internal-name filter (not verified against the journal). Changing a state does not run scripts, rewards, or events. Enable Show internal records to see all.
+Valores entre -100 e 100. Não altera facções de monstros.|Values from -100 to 100. Monster factions are not changed.
+Nível fora dos limites deste save.|Level outside the limits of this save.
+Catálogo permanente dos 48 talentos BaseGame de Solasta 1.5.46, independente da party. Pré-requisitos originais são informativos e não bloqueiam a edição. Selecione vários talentos ou use os comandos de adicionar/remover todos. Features, modificadores e poderes são mantidos por referências reais do jogo.|Permanent catalog of all 48 Solasta 1.5.46 BaseGame feats, independent of party composition. Original prerequisites are informational and do not block editing. Select multiple feats or use add/remove all. Features, modifiers, and powers use real game references.
 """
 TRANSLATIONS = dict(line.split("|", 1) for line in _PAIRS.strip().splitlines())
 TRANSLATIONS.update(
     {
-        "XP não altera nível diretamente. PV: apenas cura de heróis vivos; altere atributos e cure em exportações separadas.\nModo avançado aumenta o limite natural sem apagar aumentos dos manuais. Equipamentos podem alterar o valor efetivo.": "XP does not directly change level. HP restoration is for living heroes; edit abilities and heal in separate exports.\nAdvanced mode raises natural limits without removing manual bonuses. Equipment can alter effective values.",
+        "XP permite subir de nível no jogo. Exporte a cura de heróis vivos e as mudanças de atributos separadamente.\nO modo avançado preserva os bônus de manuais. Equipamentos podem mudar o valor exibido no jogo.": "XP lets you level up in the game. Export healing for living heroes separately from ability changes.\nAdvanced mode keeps bonuses from manuals. Equipment can change the score shown in the game.",
         "\n\nNovo save e backup. Teste no jogo.": "\n\nNew save and backup. Test in game.",
         "\nNenhum save exportado. A fila foi preservada.": "\nNo save exported. The queue was preserved.",
         " - Editado": " - Edited",
@@ -259,6 +387,34 @@ TRANSLATIONS.update(
 )
 # For dynamic messages only, translate distinctive phrases, never internal names.
 _FRAGMENTS = {
+    ": Ativa": ": Active",
+    ": Concluída": ": Completed",
+    ": Falhou": ": Failed",
+    " / Lista nativa": " / Native list",
+    " / Catálogo global": " / Global catalog",
+    ": aprender idioma ": ": learn language ",
+    ": remover idioma ": ": remove language ",
+    ": lote racial (": ": racial traits (",
+    ": substituir talento ": ": replace feat ",
+    ": remover todos os talentos conhecidos": ": remove all known feats",
+    ": adicionar todos os ": ": add all ",
+    " talentos do catálogo": " feats in the catalog",
+    " talentos selecionados": " selected feats",
+    ": adicionar talento ": ": add feat ",
+    ": remover talento ": ": remove feat ",
+    " / repertório racial": " / racial repertoire",
+    ": registrar progressão ": ": link spell progression to ",
+    ": remover ": ": remove ",
+    " / truque conhecido (": " / known cantrip (",
+    " / conhecida (": " / known (",
+    " / preparada (": " / prepared (",
+    "Na fila: sintonizar ": "Queued: attune ",
+    "Na fila: dessintonizar ": "Queued: unattune ",
+    " · inicial": " · starter",
+    " dependências": " dependencies",
+    "Item adicionado: ": "Item added: ",
+    "Item removido: ": "Item removed: ",
+    "Local: ": "Location: ",
     " heróis  |  ": " heroes  |  ",
     " | PV ": " | HP ",
     "Nível ": "Level ",
@@ -283,6 +439,9 @@ _FRAGMENTS = {
     ": restaurar PV": ": restore HP",
     ": limite de ": ": limit of ",
     ": adicionar ": ": add ",
+    ": remover proficiência ": ": remove proficiency ",
+    ": remover repertório ": ": remove repertoire ",
+    ": remover magia ": ": remove spell ",
     "Excluir item ": "Delete item ",
     "\n... mais ": "\n... and ",
     " alterações": " edits",
@@ -296,6 +455,18 @@ _FRAGMENTS = {
     " definições disponíveis já foram aprendidas ou estão na fila.": " available definitions are already learned or queued.",
     " definições disponíveis?": " available definitions?",
     " novas definições na fila.": " new definitions queued.",
+    ": todos os idiomas do catálogo já foram aprendidos ou estão na fila.": ": all catalog languages are already learned or queued.",
+    ": aprender todos os ": ": learn all ",
+    " idiomas disponíveis?": " available languages?",
+    " idiomas aprendidos diretamente?": " directly learned languages?",
+    "Nenhum idioma aprendido ou pendente.": "No languages are learned or pending.",
+    "Nenhuma proficiência concedida pelo editor para remover.": "No editor-granted proficiency to remove.",
+    " concessões diretas do editor? Outras fontes serão preservadas.": " direct editor grants? Other sources will be preserved.",
+    ": todos os talentos do catálogo já estão treinados.": ": all catalog feats are already trained.",
+    " é uma definição interna/auxiliar e não pode ser aprendida diretamente.": " is an internal/helper definition and cannot be learned directly.",
+    " não está conhecida nem preparada neste personagem.": " is not known or prepared on this character.",
+    " não está treinado neste personagem.": " is not trained on this character.",
+    "nada acrescentado.": "nothing was added.",
     " vínculos de objetos identificados como incompatíveis? Os itens não serão excluídos. Itens desconhecidos não serão alterados.": " attunements on known incompatible items? Items will not be deleted. Unknown items are not changed.",
     ": limpar vínculo de ": ": clear attunement on ",
     "/18 definições de perícias conhecidas. O botão inclui todas as disponíveis, não inventa GUIDs. Importe outros saves para completar.": "/18 known skill definitions. The button adds all available definitions, without inventing GUIDs. Import other saves to complete the list.",
@@ -304,6 +475,9 @@ _FRAGMENTS = {
     "Pendente: ": "Pending: ",
     " — já está na fila.": " — already queued.",
     " — já possui; nada acrescentado.": " — already owned; nothing added.",
+    " — já está no repertório.": " — is already in the repertoire.",
+    " — já está no repertório racial.": " — is already in the racial repertoire.",
+    ": outra fonte foi preservada; remova-a pela origem correspondente.": ": another source was preserved; remove it from its original source.",
     ": reputação ": ": reputation ",
     ": XP para nível ": ": XP for level ",
     ": talento ": ": feat ",
@@ -322,6 +496,7 @@ _FRAGMENTS = {
     " bytes; offsets não comparáveis diretamente.": " bytes; offsets cannot be compared directly.",
     "Comparação semântica parcial; não abrange todos os estados, missões ou objetos do mundo.": "Partial semantic comparison; does not cover all states, quests or world objects.",
     "Novo save e backup.": "New save and backup.",
+    "Criar uma cópia e um backup?": "Create a copy and a backup?",
     "Nenhum save exportado. A fila foi preservada.": "No save exported. The queue was preserved.",
 }
 # Diagnostics shown by the existing binary editor.
@@ -358,6 +533,7 @@ Item não identificado|Unidentified item
 Lista de heróis inconsistente.|Inconsistent hero list.
 Lista de modificadores inconsistente.|Inconsistent modifier list.
 Modificador racial não suportado.|Unsupported ancestry modifier.
+Modificador permanente não suportado.|Unsupported permanent modifier.
 Moeda inválida|Invalid currency
 Moeda inválida (0 a 1.000.000).|Invalid currency (0 to 1,000,000).
 Nome de atributo inválido|Invalid attribute name
@@ -381,6 +557,7 @@ Texto inválido|Invalid text
 Valor fora do intervalo permitido.|Value outside allowed range.
 Valor inteiro inválido.|Invalid integer value.
 Valor-base fora dos limites após considerar os bônus raciais.|Base value outside limits after ancestry bonuses.
+Valor-base fora dos limites após considerar os bônus permanentes.|Base value outside limits after permanent bonuses.
 Versão de save não homologada (esperada: 12).|Unsupported save version (expected: 12).
 XP fora dos limites do save.|XP outside save limits.
 Ancestral inválido|Invalid parent
@@ -427,11 +604,6 @@ def tr(value):
     return _PATTERN.sub(lambda m: _FRAGMENTS[m.group(0)], value)
 
 
-_PATTERN = re.compile(
-    "|".join(re.escape(k) for k in sorted(_FRAGMENTS, key=len, reverse=True))
-)
-
-
 def display_internal(name):
     name = name.replace("_", " ")
     name = re.sub(r"(?<=[a-z0-9])(?=[A-Z])", " ", name)
@@ -439,10 +611,46 @@ def display_internal(name):
     return " ".join(name.split())
 
 
+_RACIAL_NOTES = {
+    "Character-creation selection pool; no direct player feature.": (
+        "Escolha na criação do personagem. Não concede um traço por si só.",
+        "Choose during character creation. This choice alone grants no trait.",
+    ),
+    "Internal ancestry choice without a mapped direct effect.": (
+        "Escolha de ancestralidade sem efeito direto identificado.",
+        "Ancestry choice with no known direct effect.",
+    ),
+    "Explicit ancestry choice with mapped breath power; do not add in bulk.": (
+        "Escolha o sopro desta ancestralidade individualmente.",
+        "Select this ancestry’s breath weapon separately.",
+    ),
+    "Internal selection set; resolve the choice in character creation.": (
+        "Faça esta escolha na criação do personagem.",
+        "Make this choice during character creation.",
+    ),
+    "Contains unresolved character-creation choices; use individual child features.": (
+        "Selecione cada opção de criação separadamente.",
+        "Select each character creation option separately.",
+    ),
+    "Direct feature reference; dependencies/effects may still require in-game validation.": (
+        "Este traço pode depender de outras escolhas. Confira o efeito no jogo.",
+        "This trait may depend on other choices. Check its effect in the game.",
+    ),
+    "Observed save reference; not classified in the permanent catalog.": (
+        "Traço encontrado no save e ausente do catálogo.",
+        "Found in this save but missing from the catalog.",
+    ),
+}
+
+
+def racial_note(note):
+    return _RACIAL_NOTES[note][LANG == "en"] if note in _RACIAL_NOTES else note
+
+
 def risk_warning():
     if LANG == "pt":
-        return "RECURSOS EXPERIMENTAIS: testes limitados não garantem segurança futura. Missões, magias, perícias, talentos, proficiências, sintonização e recursos de classe podem causar bugs mais adiante, inclusive bloquear a campanha. Mantenha backups separados e teste em outro slot."
-    return "EXPERIMENTAL FEATURES: limited tests do not guarantee future safety. Quest, spell, skill, feat, proficiency, attunement and class-specific edits may cause delayed bugs or block campaign progression. Keep separate backups and test in another slot."
+        return "Algumas alterações podem travar a campanha mais adiante. Guarde o original e jogue em uma cópia."
+    return "Some edits can have delayed effects and block campaign progress. Keep the original and play on a copy."
 
 
 def tr_values(values):
@@ -471,30 +679,183 @@ _FRAGMENTS.update(
         and any(c in k for c in (" ", "ã", "ç", "é", "ó", "í", "ê", "ú", "á"))
     }
 )
+
+
+_EFFECT_LABELS = {
+    "AbilityCheckAffinity": ("Testes de atributo", "Ability checks"),
+    "ActionAffinity": ("Ações", "Actions"),
+    "AdditionalDamage": ("Dano adicional", "Extra damage"),
+    "Ancestry": ("Ancestralidade", "Ancestry"),
+    "AttackModifier": ("Modificador de ataque", "Attack modifier"),
+    "AttributeModifier": ("Modificador de atributo", "Ability modifier"),
+    "CampAffinity": ("Acampamento", "Camping"),
+    "CastSpell": ("Conjuração", "Spellcasting"),
+    "CombatAffinity": ("Combate", "Combat"),
+    "ConditionAffinity": ("Condições", "Conditions"),
+    "CraftingAffinity": ("Fabricação", "Crafting"),
+    "DamageAffinity": ("Resistências e dano", "Damage and resistances"),
+    "DeathSavingThrowAffinity": ("Testes contra a morte", "Death saving throws"),
+    "DieRollModifier": ("Modificador de rolagem", "Roll modifier"),
+    "EquipmentAffinity": ("Equipamento", "Equipment"),
+    "FeatureSet": ("Conjunto de características", "Feature set"),
+    "HealingModifier": ("Modificador de cura", "Healing modifier"),
+    "MagicAffinity": ("Magia", "Magic"),
+    "MoveMode": ("Modo de movimento", "Movement mode"),
+    "MoveThroughEnemyModifier": ("Passagem por inimigos", "Moving through enemies"),
+    "MovementAffinity": ("Movimento", "Movement"),
+    "ObservedFeature": ("Característica do save", "Saved feature"),
+    "PointPool": ("Pontos para distribuir", "Points to spend"),
+    "Power": ("Poder", "Power"),
+    "Proficiency": ("Proficiência", "Proficiency"),
+    "SavingThrowAffinity": ("Testes de resistência", "Saving throws"),
+    "Sense": ("Sentidos", "Senses"),
+    "TerrainTypeAffinity": ("Terreno", "Terrain"),
+}
+_PT_NAMES = {
+    "Abyssal": "Abissal",
+    "Common": "Comum",
+    "Draconic": "Dracônico",
+    "Druidic": "Druídico",
+    "Dwarvish": "Anão",
+    "Elvish": "Élfico",
+    "Giant": "Gigante",
+    "Gnomish": "Gnômico",
+    "Goblin": "Goblin",
+    "Halfling": "Halfling",
+    "Infernal": "Infernal",
+    "Orc": "Orc",
+    "Spy Code": "Código de espiões",
+    "Terran": "Terran",
+    "Tirmarian": "Tirmariano",
+    "Dwarf": "Anão",
+    "HalfElf": "Meio-elfo",
+    "Human": "Humano",
+    "Strength": "Força",
+    "Dexterity": "Destreza",
+    "Constitution": "Constituição",
+    "Intelligence": "Inteligência",
+    "Wisdom": "Sabedoria",
+    "Charisma": "Carisma",
+    "LightArmorCategory": "armaduras leves",
+    "MediumArmorCategory": "armaduras médias",
+    "HeavyArmorCategory": "armaduras pesadas",
+    "BaseGame": "Jogo base",
+    "ObservedSave": "Save",
+    "InnerStrength": "Inner Strength",
+    "LostValley": "Lost Valley",
+    "PalaceOfIce": "Palace of Ice",
+}
+
+
+def language_source(name):
+    # Queued actions retain one source language when the UI language changes.
+    return _PT_NAMES.get(name, name)
+
+
+for _verb, _action in (("aprender", "learn"), ("remover", "remove")):
+    for _language in (
+        "Abyssal",
+        "Common",
+        "Draconic",
+        "Druidic",
+        "Dwarvish",
+        "Elvish",
+        "Giant",
+        "Gnomish",
+        "Goblin",
+        "Halfling",
+        "Infernal",
+        "Orc",
+        "Spy Code",
+        "Terran",
+        "Tirmarian",
+    ):
+        _FRAGMENTS[f": {_verb} idioma {language_source(_language)}"] = (
+            f": {_action} language {_language}"
+        )
+
 _PATTERN = re.compile(
     "|".join(re.escape(k) for k in sorted(_FRAGMENTS, key=len, reverse=True))
 )
 
 
+def display_name(key):
+    if LANG == "pt":
+        return _PT_NAMES.get(key, class_label(key))
+    return {
+        "HalfElf": "Half-Elf",
+        "LightArmorCategory": "light armor",
+        "MediumArmorCategory": "medium armor",
+        "HeavyArmorCategory": "heavy armor",
+        "ObservedSave": "Save",
+    }.get(key, display_internal(key))
+
+
+def effect_label(name):
+    value = name.removeprefix("FeatureDefinition")
+    return (
+        _EFFECT_LABELS[value][LANG == "en"]
+        if value in _EFFECT_LABELS
+        else display_internal(value)
+    )
+
+
+def feat_description(data):
+    """Render prerequisites in the selected language, including after a language switch."""
+    en = LANG == "en"
+    r = data["prerequisites"]
+    parts = [", ".join(map(effect_label, data["feature_types"]))]
+
+    def add(label, value):
+        parts.append(label[en] + " " + value)
+
+    if r["must_cast_spells"]:
+        parts.append("Requires spellcasting" if en else "Exige conjuração")
+    if r["minimal_ability_score"]:
+        score = r["minimal_ability_score"]
+        parts.append(f'{display_name(score["name"])} {score["value"]}+')
+    if r["armor_proficiency"]:
+        add(
+            ("Proficiência em", "Proficiency with"),
+            display_name(r["armor_proficiency"]["category"]),
+        )
+    for key, label in (
+        ("compatible_classes", ("Classes ·", "Classes ·")),
+        ("compatible_races", ("Raças ·", "Races ·")),
+        ("known_feats", ("Exige", "Requires")),
+    ):
+        if r[key]:
+            add(label, ", ".join(map(display_name, r[key])))
+    if r["family_tag"]:
+        add(("Família exclusiva ·", "Exclusive group ·"), r["family_tag"])
+    return "  |  ".join(filter(None, parts))
+
+
 def feature_warning(kind):
     en = (
-        "Observed in game; not tested throughout the campaign.",
-        "Partial: XP editing does not grant levels or class choices directly.",
-        "Experimental: feat effects and later level-up interactions are unverified.",
-        "Partial: an off-class spell appeared in a repertoire; casting and later progression are not fully tested.",
-        "Partial: proficiency edits observed; class progression and all equipment combinations unverified.",
-        "Partial: trained skills observed; not all skill definitions are available or tested.",
-        "Experimental: more than three effective attunements are not proven.",
-        "High risk: delayed quest locks, missed rewards or broken events are possible.",
+        "Changing reputation may affect later events.",
+        "Custom adventures can reach 16 without DLC. Playtests stop at 12. Level up in the game.",
+        "Some feats can only raise an ability score to 20.",
+        "Some repertoires hide cantrips on the action bar.",
+        "If your Strength is too low, armor can slow you down.",
+        "Duplicate proficiency does not grant expertise.",
+        "More than three attunements may have no effect.",
+        "Skipping quest stages may block progress or rewards.",
+        "Removing all racial movement traits can immobilize the character.",
+        "The character sheet hides Abyssal.",
+        "Adding a subclass repertoire before choosing a subclass can block level-up.",
     )
     pt = (
-        "Observado no jogo; não testado em toda a campanha.",
-        "Parcial: editar XP não concede níveis ou escolhas de classe diretamente.",
-        "Experimental: efeitos dos talentos e progressão posterior não validados.",
-        "Parcial: magia de outra classe apareceu no repertório; conjuração e progressão não foram testadas integralmente.",
-        "Parcial: proficiências observadas; progressão e todas as combinações de equipamento não validadas.",
-        "Parcial: perícias treinadas observadas; nem todas as definições estão disponíveis ou testadas.",
-        "Experimental: mais de três sintonizações efetivas não comprovadas.",
-        "Alto risco: possíveis bloqueios posteriores, recompensas perdidas ou eventos quebrados.",
+        "Alterar a reputação pode afetar eventos futuros.",
+        "Aventuras personalizadas podem chegar ao nível 16 sem DLC. O modo de teste vai até 12. Evolua no jogo.",
+        "Alguns talentos só aumentam o atributo até 20.",
+        "Alguns repertórios ocultam truques na barra.",
+        "Se faltar Força, a armadura pode reduzir seu movimento.",
+        "Repetir a mesma proficiência não concede especialização.",
+        "Mais de três sintonizações podem não ter efeito.",
+        "Pular etapas pode bloquear missões ou recompensas.",
+        "Remover todos os modos de movimento raciais pode imobilizar o personagem.",
+        "A ficha do jogo oculta Abissal.",
+        "Se o personagem ainda não tem subclasse, um repertório de subclasse pode travar a evolução.",
     )
     return (en if LANG == "en" else pt)[kind]

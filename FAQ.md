@@ -1,53 +1,97 @@
 # Solasta Save Editor FAQ / Perguntas frequentes
 
+[English](#english) · [Português (Brasil)](#português-brasil)
+
 ## English
 
-### Is there a free save editor for Solasta: Crown of the Magister?
-Yes. Solasta Save Editor is an independent, free, open-source (MIT) local utility that edits supported Solasta 1 `.sav` files directly. It is an experimental tool, not an official Tactical Adventures product.
+### Which version should I use?
 
-### Where can I download the editor (Windows EXE or Python source)?
-- **Windows x64 standalone executable (no Python required):** open [Releases](https://github.com/andersonmary13-wq/solasta-save-editor/releases) and download `SolastaSaveEditor-v0.5.5-Windows-x64.zip` (or download `SolastaSaveEditor.exe`, `SHA256SUMS.txt`, and `LICENSE` directly). Extract if needed and run `SolastaSaveEditor.exe`.
-- **Python source code:** download the source archive from [Releases](https://github.com/andersonmary13-wq/solasta-save-editor/releases) or [main.zip](https://github.com/andersonmary13-wq/solasta-save-editor/archive/refs/heads/main.zip), install Python 3.10+ with Tkinter, and run `START_EDITOR.bat` (or `python editor.py`). The source archive does not include the compiled `.exe`.
+The [browser editor](https://andersonmary13-wq.github.io/solasta-save-editor/) runs on your device. Your browser loads the app and Pyodide, then a Web Worker processes your save. The editor sends no save data or telemetry. Download the edited copy before closing or reloading the page.
 
-### Why does Windows SmartScreen show a warning on `SolastaSaveEditor.exe`?
-The executable is compiled automatically from this repository's public source code via GitHub Actions (`.github/workflows/build-windows.yml`), but it remains **digitally unsigned** (no paid Authenticode certificate). Because it is unsigned, Windows Defender SmartScreen may display an unknown-publisher prompt. Download binaries only from the official [Releases](https://github.com/andersonmary13-wq/solasta-save-editor/releases) page, verify the SHA-256 hash (`Get-FileHash SolastaSaveEditor.exe -Algorithm SHA256`) against `SHA256SUMS.txt`, or run directly from the Python source code (see [docs/BUILD.md](docs/BUILD.md) and [SECURITY.md](SECURITY.md)).
+For offline use on Windows x64, get `SolastaSaveEditor.exe` or the Windows ZIP from [Releases](https://github.com/andersonmary13-wq/solasta-save-editor/releases). You can also [download the source](https://github.com/andersonmary13-wq/solasta-save-editor/archive/refs/heads/main.zip) and run `python editor.py` or `START_EDITOR.bat` with Python 3.10 or newer and Tkinter. The source archive contains code and catalogs. The Windows download includes the executable.
 
-### Can I edit gold, character stats and inventory without mods?
-Yes, supported currency, ability score, XP, faction reputation, and inventory edits work directly on `.sav` files without installing game mods. Not every catalog item, class interaction, or campaign state has been individually validated; see the [validation table](README.md#features-and-validation-status) and [docs/VALIDATION.md](docs/VALIDATION.md).
+Both versions are free under the MIT license. This independent fan project edits supported format 12 saves from **Solasta: Crown of the Magister** without a game mod. Compatibility with Solasta 2, every DLC and modded campaigns remains unverified.
 
-### Where are Solasta save files on Windows?
-The usual location is `%USERPROFILE%\AppData\LocalLow\Tactical Adventures\Solasta\Saves`. Open a supported `.sav` file from the editor.
+### Where do I put the edited save?
 
-### Is it completely safe to edit my campaign?
-Automated static checks (Black, Ruff, Bandit) and safety tests (`test_safety.py`) verify structural rules and prevent overwriting your source file, **not** an absolute guarantee of absence of vulnerabilities or delayed gameplay bugs. Always keep **independent backups** outside the game's save folder, export to a new `.sav` slot, and be cautious with experimental quest, spell, feat, and progression edits.
+On Windows, paste this path into File Explorer.
 
-### Does it support Solasta 2 or every DLC?
-No such compatibility has been established. The current parser targets save format version 12.
+```text
+%USERPROFILE%\AppData\LocalLow\Tactical Adventures\Solasta\Saves
+```
 
----
+Give the copy a new name. If the browser saved it to Downloads, copy the new `.sav` into the folder above. In Solasta, use **Load Game** and select the new slot. Keep your original and a separate backup outside the game folder.
+
+The desktop editor writes a copy of the source beside the export as `.original.bak`. If either destination already exists, pick another name. To restore a backup, copy it to a new filename ending in `.sav`.
+
+### Why does Windows show an unknown publisher?
+
+The executable is unsigned. Compare the result of `Get-FileHash .\SolastaSaveEditor.exe -Algorithm SHA256` with `SHA256SUMS.txt` from the same release. If they differ, stop and get a fresh copy. See [Security](SECURITY.md) and [Build instructions](docs/BUILD.md).
+
+### Can I edit gold, attributes, equipment and reputation?
+
+Yes. Check the result in Solasta after saving and reloading. An item can still require proficiency, attunement, a minimum ability score or room in the backpack. The catalog lists 700 item definitions. Some rely on inferred templates and have yet to be tried in the game.
+
+Advanced edits let you enter ability scores up to 30. The optional natural cap of 40 leaves room for later increases through play. A feat can still have its own limit.
+
+### Why does the XP selector stop at 12?
+
+The editor reads the limits stored in your save. Crown of the Magister and Lost Valley stop at 12. Palace of Ice supports level 16. Custom adventures can also reach 16 without that expansion, while Dungeon Maker playtests stop at 12. Setting XP leaves level-up choices to the game. Rest and complete the level-up there.
+
+### Why is a spell on my character sheet missing from Cast Spell?
+
+Several repertoires can share the same tab title. The game gives the upper row of **Cast Spell** to the last repertoire. With four repertoires on a level 16 rogue, the menu showed 15 of 36 choices. All 36 appeared in exploration when added to a single Bard repertoire. That option uses Charisma and one shared pool of slots. Combat also separates actions and bonus actions.
+
+Check spell preparation, available slots and components. Wizards need spellbook entries. Warlocks recover pact slots on a short rest and Mystic Arcanum uses on a long rest. See [the test results](docs/VALIDATION.md).
+
+### Can an edit block a later level-up or quest?
+
+Yes. A full spell list can leave too few choices at level-up. A borrowed repertoire can also lose newly chosen spells. Review the warnings, try **Plan next-level choices** when available, and check the result after leveling up. Changing quest status can skip scripts and rewards. Keep your original until you have checked the next relevant event.
 
 ## Português (Brasil)
 
-### O editor de saves do Solasta é gratuito e de código aberto?
-Sim. O projeto é totalmente gratuito e distribuído sob a licença MIT, com código-fonte público. Trata-se de um utilitário independente e experimental feito por fã, sem vínculo oficial com a Tactical Adventures.
+### Qual versão devo usar?
 
-### Como baixar e usar o executável Windows ou o código-fonte?
-- **Executável Windows x64 (não requer Python):** acesse [Releases](https://github.com/andersonmary13-wq/solasta-save-editor/releases) e baixe `SolastaSaveEditor-v0.5.5-Windows-x64.zip` (ou baixe `SolastaSaveEditor.exe`, `SHA256SUMS.txt` e `LICENSE` diretamente). Extraia os arquivos (se usar o ZIP), execute `SolastaSaveEditor.exe` e selecione **Português (Brasil)** no topo da janela.
-- **Código-fonte em Python:** baixe o código-fonte nas [Releases](https://github.com/andersonmary13-wq/solasta-save-editor/releases) ou em [main.zip](https://github.com/andersonmary13-wq/solasta-save-editor/archive/refs/heads/main.zip), instale Python 3.10 ou superior com Tkinter e execute `ABRIR_EDITOR.bat` (ou `python editor.py`). O pacote de código-fonte não inclui o `.exe`.
+O [editor no navegador](https://andersonmary13-wq.github.io/solasta-save-editor/) carrega o aplicativo e o Pyodide. Um Web Worker processa o save no seu dispositivo. O editor não envia o save nem coleta telemetria. Baixe a cópia editada antes de fechar ou recarregar a página.
 
-### Por que o Windows SmartScreen pode exibir um aviso ao abrir o executável?
-O `SolastaSaveEditor.exe` é produzido automaticamente pelo GitHub Actions a partir do código-fonte público deste repositório, porém **permanece sem assinatura digital** (certificado Authenticode). Por isso, o Windows SmartScreen pode exibir um alerta de editor desconhecido. Baixe o executável exclusivamente da página oficial de [Releases](https://github.com/andersonmary13-wq/solasta-save-editor/releases), confira o checksum SHA-256 (`Get-FileHash SolastaSaveEditor.exe -Algorithm SHA256`) em relação ao `SHA256SUMS.txt` ou execute o projeto diretamente pelo código-fonte em Python (veja [docs/BUILD.md](docs/BUILD.md) e [SECURITY.md](SECURITY.md)).
+Para usar o editor sem internet no Windows x64, baixe `SolastaSaveEditor.exe` ou o ZIP para Windows em [Releases](https://github.com/andersonmary13-wq/solasta-save-editor/releases). Outra opção é [baixar o código-fonte](https://github.com/andersonmary13-wq/solasta-save-editor/archive/refs/heads/main.zip), instalar Python 3.10 ou superior com Tkinter e executar `ABRIR_EDITOR.bat` ou `python editor.py`. Selecione **Português (Brasil)** no topo da janela.
 
-### Posso editar ouro, atributos e inventário sem mods?
-Sim, para os campos e arquivos `.sav` suportados, sem modificar a instalação do jogo. Nem todos os itens do catálogo, DLCs ou campanhas foram validados individualmente; consulte as [funcionalidades e limitações](README.md#features-and-validation-status) e [docs/VALIDATION.md](docs/VALIDATION.md).
+As duas versões são gratuitas e usam a licença MIT. O projeto é independente e edita saves compatíveis de **Solasta: Crown of the Magister** no formato 12, sem instalar mods. A compatibilidade com Solasta 2, todas as DLCs e campanhas com mods ainda não foi confirmada.
 
-### Onde ficam os saves do Solasta no Windows?
-Normalmente em `%USERPROFILE%\AppData\LocalLow\Tactical Adventures\Solasta\Saves`.
+### Onde coloco o save editado?
 
-### As verificações automatizadas garantem ausência total de riscos ou perda de progresso?
-Não. As análises automatizadas de segurança e os testes públicos protegem contra sobrescrita do arquivo original e validam invariantes básicos, mas **não constituem garantia absoluta** de ausência de vulnerabilidades nem impedem possíveis erros tardios em missões, magias, talentos ou progressão. **Mantenha sempre backups independentes** dos seus saves fora da pasta do jogo e exporte cada teste para um novo arquivo `.sav`.
+No Windows, cole este caminho no Explorador de Arquivos.
 
-### Funciona no Solasta 2 ou em todas as DLCs?
-Essa compatibilidade não foi estabelecida. O leitor atual é voltado ao formato de save versão 12 do Solasta 1.
+```text
+%USERPROFILE%\AppData\LocalLow\Tactical Adventures\Solasta\Saves
+```
+
+Escolha outro nome para a cópia. Se o navegador a salvou em Downloads, copie o novo `.sav` para a pasta acima. No jogo, abra **Load Game** e selecione a cópia. Guarde o original e um backup separado fora da pasta do jogo.
+
+O editor para desktop cria um backup do original com a extensão `.original.bak` ao lado da cópia editada. Se algum desses nomes já existir, escolha outro. Para restaurar o backup, faça uma cópia dele com um nome novo e a extensão `.sav`.
+
+### Por que o Windows mostra um aviso de editor desconhecido?
+
+O executável não tem assinatura digital. Compare o resultado de `Get-FileHash .\SolastaSaveEditor.exe -Algorithm SHA256` com o arquivo `SHA256SUMS.txt` da mesma versão. Se houver diferença, descarte o arquivo e baixe outra cópia. Consulte as [orientações de segurança](SECURITY.md) e as [instruções de compilação](docs/BUILD.md).
+
+### Posso editar ouro, atributos, equipamentos e reputação?
+
+Sim. Salve e recarregue a partida no jogo para conferir o resultado. Um item ainda pode exigir proficiência, sintonização, um atributo mínimo ou espaço na mochila. O catálogo tem 700 definições de itens. Alguns usam modelos inferidos e ainda precisam de teste no jogo.
+
+A edição avançada aceita atributos até 30. O limite natural opcional de 40 permite aumentos posteriores durante o jogo. Cada talento ainda pode ter seu próprio limite.
+
+### Por que o seletor de XP para no nível 12?
+
+O editor lê os limites do save. Crown of the Magister e Lost Valley vão até o nível 12. Palace of Ice vai até o 16. Aventuras personalizadas também podem chegar ao 16 sem essa expansão. O modo de teste do Dungeon Maker vai até o 12. Depois de ajustar o XP, descanse e conclua a evolução no jogo.
+
+### Por que a magia aparece na ficha e some em Cast Spell?
+
+Vários repertórios podem ter abas com o mesmo título. O jogo reserva a fileira de cima de **Cast Spell** para o último repertório. Com quatro repertórios em um ladino de nível 16, o menu mostrou 15 das 36 opções. Ao reunir as mesmas magias num único repertório de Bardo, as 36 apareceram durante a exploração. Elas passaram a usar Carisma e a mesma reserva de espaços. Em combate, o jogo também separa as ações principais das ações bônus.
+
+Confira o preparo, os espaços e os componentes. O mago precisa das inscrições no grimório. O bruxo recupera os espaços de pacto no descanso curto e os usos de Arcano Místico no descanso longo. Veja os [resultados dos testes](docs/VALIDATION.md).
+
+### Uma edição pode travar a evolução ou uma missão?
+
+Sim. Uma lista completa pode deixar poucas opções ao subir de nível. Em um repertório concedido pelo editor, o jogo também pode descartar as novas escolhas. Leia os avisos e, quando disponível, use **Antecipar escolhas do próximo nível**. Confira as magias depois de evoluir. Alterar o estado de uma missão pode pular eventos e recompensas. Guarde o original até conferir a próxima etapa.
 
 [Main documentation / Documentação principal](README.md)

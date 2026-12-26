@@ -1,0 +1,104 @@
+{
+  "schema_version": 1,
+  "kind": "SkillDefinition",
+  "source": {
+    "repository": "EnderWiggin/SolastaUnfinishedBusiness",
+    "commit": "dad98f5b107c66760e8cb6d58ac3d0916a80c6b0",
+    "path": "Diagnostics/OfficialBlueprints",
+    "game_version": "Solasta 1.5.46.4",
+    "note": "Identifier/mechanics metadata only; no localized descriptions or artwork."
+  },
+  "count": 18,
+  "definitions": [
+    {
+      "name": "Acrobatics",
+      "guid": "a5e8cf519276005458599ed561c67d12",
+      "content_pack": "BaseGame"
+    },
+    {
+      "name": "AnimalHandling",
+      "guid": "3e77b855329cac849a201b3eb9fc6107",
+      "content_pack": "BaseGame"
+    },
+    {
+      "name": "Arcana",
+      "guid": "e1295c2833595bb4fa409c334ecab293",
+      "content_pack": "BaseGame"
+    },
+    {
+      "name": "Athletics",
+      "guid": "733f78d6085c0ca49b4bd9c8f6ea053b",
+      "content_pack": "BaseGame"
+    },
+    {
+      "name": "Deception",
+      "guid": "1a2284ad756689440adc82be064ee74a",
+      "content_pack": "BaseGame"
+    },
+    {
+      "name": "History",
+      "guid": "52953235d11abdb48a332fb5cdd6ed47",
+      "content_pack": "BaseGame"
+    },
+    {
+      "name": "Insight",
+      "guid": "dcd4db17379f1ff46b3e64ccea4d08e9",
+      "content_pack": "BaseGame"
+    },
+    {
+      "name": "Intimidation",
+      "guid": "b03ea0d36f705ff4686c0ead98c8e69f",
+      "content_pack": "BaseGame"
+    },
+    {
+      "name": "Investigation",
+      "guid": "8b846dda212bc004889f87b04b362425",
+      "content_pack": "BaseGame"
+    },
+    {
+      "name": "Medecine",
+      "guid": "03565a3d3d0abfd4b96888d66f0e48c9",
+      "content_pack": "BaseGame"
+    },
+    {
+      "name": "Nature",
+      "guid": "a7520c6f10163a44b91efb8cc6c74fd1",
+      "content_pack": "BaseGame"
+    },
+    {
+      "name": "Perception",
+      "guid": "a1f9e96999cca144986aa397a78b6220",
+      "content_pack": "BaseGame"
+    },
+    {
+      "name": "Performance",
+      "guid": "459d4dfd0d112c040b63f8acb73bed9d",
+      "content_pack": "BaseGame"
+    },
+    {
+      "name": "Persuasion",
+      "guid": "8f0bb49a1442b044da92f78ab8e34de9",
+      "content_pack": "BaseGame"
+    },
+    {
+      "name": "Religion",
+      "guid": "d174862c26974c8418d8d028a8e2c6a1",
+      "content_pack": "BaseGame"
+    },
+    {
+      "name": "SleightOfHand",
+      "guid": "263bac7da41ed694293d60a0df981c51",
+      "content_pack": "BaseGame"
+    },
+    {
+      "name": "Stealth",
+      "guid": "e2e0b16526a76914397a4a11c9379e06",
+      "content_pack": "BaseGame"
+    },
+    {
+      "name": "Survival",
+      "guid": "773640dfe542be342b838067c71d5859",
+      "content_pack": "BaseGame"
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#101921" />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; object-src 'none'; base-uri 'none'; form-action 'none'; connect-src 'self'; worker-src 'self'; img-src 'self'; font-src 'self'"
+    />
+    <meta
+      name="description"
+      content="Edit a Solasta campaign save in your browser. Change your party, inventory, spells and more, then download a separate copy. English and Brazilian Portuguese."
+    />
+    <link rel="icon" href="./crest.svg" type="image/svg+xml" />
+    <link
+      rel="preload"
+      href="./cinzel-latin-600-normal.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+    <link rel="stylesheet" href="./style.css" />
+    <title>Solasta Save Editor</title>
+  </head>
+  <body>
+    <a id="skip" href="#content">Skip to editor</a>
+    <aside>
+      <a class="logo" href="./" translate="no"
+        ><img alt="" src="./crest.svg" width="47" height="53" />
+        <span>Solasta<small>Save Editor</small></span>
+      </a>
+      <nav id="workspace" aria-label="Files"></nav>
+      <section id="links"></section>
+    </aside>
+    <main id="content" tabindex="-1"></main>
+    <input id="file" type="file" accept=".sav" multiple hidden />
+    <div id="notice" role="status" aria-live="polite" aria-atomic="true"></div>
+    <dialog id="sheet" aria-labelledby="dialog-title"></dialog>
+    <noscript
+      >Enable JavaScript to run the save editor. Ative o JavaScript para usar o
+      editor.</noscript
+    >
+    <script type="module" src="./app.js"></script>
+  </body>
+</html>

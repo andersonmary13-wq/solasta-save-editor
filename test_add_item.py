@@ -2,13 +2,13 @@ import os
 
 os.environ["SOLASTA_LANG"] = "pt"
 import unittest
-import sys
 import tempfile
 from pathlib import Path
 from editor_core import Save, FormatError
 from add_item import add_boot, export_boot, BOOT
+from test_support import path_argument
 
-ROOT = Path(sys.argv.pop(1))
+ROOT = path_argument(required=True)
 
 
 class Pilot(unittest.TestCase):

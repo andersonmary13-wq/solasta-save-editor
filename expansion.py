@@ -71,6 +71,16 @@ BASE_CHILDREN = [
 ]
 
 
+def header_attribute(name, value):
+    """A serialized header field includes its own four-byte length."""
+    payload = tag(name) + value
+    return struct.pack("<I", 4 + len(payload)) + payload
+
+
+def header_integer(name, value):
+    return header_attribute(name, struct.pack("<i", value))
+
+
 def block(k, header=b"", payload=b""):
     return (
         tag(k)
@@ -217,28 +227,33 @@ def safe_models(s, all_names=False):
 
 def expand_options(s, defs, templates, out):
     models = safe_models(s)
-    plain = next(
-        (
-            t
-            for t in templates.values()
-            if base_name(t[3]["name"]).lower() in WEAPONS | ARMOR
-        ),
-        None,
-    )
     for g, n in defs.items():
         if n in models and models[n][3]["definition"] == g:
             out.setdefault(g, ("Exp: cópia de modelo real", models[n]))
             continue
         if g in out:
             continue
-        if plain and (
-            n in PASSIVE
-            or (
-                base_name(n).lower() in WEAPONS | ARMOR
-                and base_name(n).lower() not in {"javelin", "dart", "monkgauntlet"}
+        family = base_name(n).lower()
+        if family in WEAPONS | ARMOR and family not in {
+            "javelin",
+            "dart",
+            "monkgauntlet",
+        }:
+            category = WEAPONS if family in WEAPONS else ARMOR
+            compatible = next(
+                (
+                    t
+                    for t in templates.values()
+                    if base_name(t[3]["name"]).lower() in category
+                ),
+                None,
             )
-        ):
-            out[g] = ("Exp: equipamento passivo", plain)
+            if compatible:
+                out[g] = ("Exp: hipótese de equipamento inferido", compatible)
+        elif n in PASSIVE:
+            compatible = next(iter(templates.values()), None)
+            if compatible:
+                out[g] = ("Exp: equipamento passivo", compatible)
         elif n in HEAL and n != "PotionRemedy" and "PotionOfHealing" in models:
             out[g] = ("Exp: poção de cura", models["PotionOfHealing"])
         elif n in BOOKS and "Potion_Antitoxin" in models:

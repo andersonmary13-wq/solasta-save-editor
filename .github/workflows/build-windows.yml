@@ -20,9 +20,7 @@ jobs:
           architecture: x64
       - name: Public regression tests
         run: |
-          python test_i18n.py
-          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
-          python test_safety.py
+          python -m unittest test_i18n test_safety test_permanent_catalogs test_profile_matrix.ProfileDefinitions test_progression_check.ChoicePoolTests
           if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
           python -m compileall -q .
           if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
@@ -31,13 +29,25 @@ jobs:
         env:
           TAG_NAME: ${{ github.ref_name }}
         run: |
-          python -c "import os, pathlib; tag = os.environ['TAG_NAME']; ver = tag.removeprefix('v'); src = pathlib.Path('editor.py').read_text(encoding='utf-8'); assert f'v{ver}' in src, f'editor.py version mismatch for {tag}'"
+          python -c "import os, editor; tag = os.environ['TAG_NAME']; assert editor.VERSION == tag, f'editor.py version mismatch for {tag}'"
           if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
       - name: Build executable
+        env:
+          PYTHONHASHSEED: '0'
         run: |
           python -m pip install pyinstaller==6.11.1
           if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
-          python -m PyInstaller --clean --noconfirm --onefile --windowed --name SolastaSaveEditor editor.py
+          $env:SOURCE_DATE_EPOCH = git log -1 --format=%ct
+          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+          $catalogs = @(
+            'feat_catalog.json', 'item_catalog.json', 'language_catalog.json',
+            'proficiency_catalog.json', 'racial_feature_catalog.json', 'skill_catalog.json',
+            'spell_catalog.json', 'spell_repertoire_templates.json', 'spellcasting_catalog.json'
+          )
+          $data = foreach ($file in $catalogs) { '--add-data'; "${file}:." }
+          python -m PyInstaller --clean --noconfirm --onefile --windowed --name SolastaSaveEditor @data editor.py
+          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+          python -c "from pathlib import Path; from PyInstaller.archive.readers import CArchiveReader; import sys; exe=CArchiveReader('dist/SolastaSaveEditor.exe'); mismatches=[name for name in sys.argv[1:] if exe.extract(name)!=Path(name).read_bytes()]; sys.exit(str(mismatches) if mismatches else 0)" @catalogs
           if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
       - name: Startup smoke test
         run: |

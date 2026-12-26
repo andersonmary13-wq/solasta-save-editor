@@ -1,5 +1,6 @@
 """Interface local, sem dependências externas."""
 
+import argparse
 from i18n import tr, tr_values, tr_filetypes, set_language, risk_warning
 import i18n
 import tkinter as tk
@@ -10,6 +11,8 @@ from compare import compare
 from inventory import catalog
 from create_item import options as creation_options, add as create_equipment
 from catalog_ui import label as friendly, category, CATEGORIES, matches
+
+VERSION = "v1.0.0"
 
 LABELS = dict(
     zip(
@@ -55,7 +58,7 @@ def display(name):
 class App:
     def __init__(self, root):
         self.root = root
-        root.title(tr("Solasta Save Editor | v0.5.5 preview"))
+        root.title(f"Solasta Save Editor {VERSION}")
         root.geometry("1120x770")
         root.minsize(920, 660)
         self.s = None
@@ -74,7 +77,7 @@ class App:
         self.main = main
         language = ttk.Frame(main)
         language.pack(fill="x")
-        ttk.Label(language, text="Language / Idioma:").pack(side="left")
+        ttk.Label(language, text=tr("Idioma")).pack(side="left")
         self.lang_choice = ttk.Combobox(
             language,
             values=("English", "Português (Brasil)"),
@@ -85,7 +88,7 @@ class App:
         self.lang_choice.pack(side="left", padx=6)
         self.lang_choice.bind("<<ComboboxSelected>>", self.switch_language)
         ttk.Label(
-            main, text=tr("SOLASTA  /  SAVE EDITOR  0.5.5 PREVIEW"), style="Head.TLabel"
+            main, text=f"SOLASTA  /  SAVE EDITOR  {VERSION}", style="Head.TLabel"
         ).pack(anchor="w")
         ttk.Label(
             main,
@@ -103,16 +106,16 @@ class App:
             btn = ttk.Button(bar, text=tr(label), command=cmd, state="disabled")
             btn.pack(side="right" if "Exportar" in label else "left", padx=4)
             self.buttons.append(btn)
-        self.info = tk.StringVar(value=tr("Selecione um save .sav."))
+        self.info = tk.StringVar(value=tr("Escolha um arquivo .sav."))
         ttk.Label(main, textvariable=self.info, wraplength=1000).pack(anchor="w")
         self.body = ttk.Frame(main)
         self.body.pack(fill="both", expand=True, pady=8)
-        self.status = tk.StringVar(value=tr("O original nunca será sobrescrito."))
+        self.status = tk.StringVar(value=tr("O editor mantém o arquivo original."))
         ttk.Label(main, textvariable=self.status, wraplength=1000).pack(anchor="w")
         ttk.Label(
             main,
             text=tr(
-                "Atributos até 30 confirmados. Novas operações experimentais: teste em cópia."
+                "O modo avançado permite editar atributos até 30. O limite natural de 40 é opcional."
             ),
             wraplength=1050,
         ).pack(anchor="w")
@@ -198,11 +201,13 @@ class App:
                 else "Idioma alterado. Alterações pendentes preservadas."
             )
 
-    def open(self):
-        p = filedialog.askopenfilename(
-            initialdir=str(DEFAULT if DEFAULT.is_dir() else Path.home()),
-            filetypes=tr_filetypes([("Save Solasta", "*.sav")]),
-        )
+    def open(self, path=None):
+        p = path
+        if p is None:
+            p = filedialog.askopenfilename(
+                initialdir=str(DEFAULT if DEFAULT.is_dir() else Path.home()),
+                filetypes=tr_filetypes([("Save Solasta", "*.sav")]),
+            )
         if not p:
             return
         try:
@@ -263,7 +268,7 @@ class App:
         ).pack(side="right", padx=5)
         ttk.Checkbutton(
             f,
-            text=tr("Limite natural 40 (experimental; todos os heróis)"),
+            text=tr("Limite natural de 40 para todos os heróis (experimental)"),
             variable=self.natural_cap,
             command=self.enable_natural_cap,
         ).pack(anchor="w")
@@ -311,7 +316,7 @@ class App:
         ttk.Label(
             f,
             text=tr(
-                "XP não altera nível diretamente. PV: apenas cura de heróis vivos; altere atributos e cure em exportações separadas.\nModo avançado aumenta o limite natural sem apagar aumentos dos manuais. Equipamentos podem alterar o valor efetivo."
+                "XP permite subir de nível no jogo. Exporte a cura de heróis vivos e as mudanças de atributos separadamente.\nO modo avançado preserva os bônus de manuais. Equipamentos podem mudar o valor exibido no jogo."
             ),
             wraplength=900,
         ).pack(anchor="w")
@@ -334,7 +339,7 @@ class App:
         ttk.Label(
             f,
             text=tr(
-                "Ouro, platina, prata e cobre confirmados pelo jogador. Campo 3 permanece bloqueado: não há moeda correspondente visível."
+                "Você pode editar ouro, platina, prata e cobre. O campo 3 não corresponde a uma moeda visível."
             ),
             wraplength=800,
         ).grid(row=6, column=0, columnspan=2, sticky="w")
@@ -411,7 +416,7 @@ class App:
         ttk.Label(
             f,
             text=tr(
-                "Catálogo integral: itens sem modelo real usam hipótese genérica. Cargas e efeitos especiais não garantidos. Teste em cópias."
+                "Itens criados com um modelo genérico podem perder cargas ou efeitos especiais."
             ),
             wraplength=920,
         ).pack(anchor="w", pady=(3, 8))
@@ -506,10 +511,13 @@ class App:
         if len(self.pending_items) >= 20:
             messagebox.showwarning(tr("Limite"), tr("Exporte até 20 itens por vez."))
             return
-        if "hipótese" in self.creation[guid][0] and not messagebox.askyesno(
+        experimental = self.creation[guid][0].casefold()
+        if any(
+            marker in experimental for marker in ("hipótese", "hypothesis")
+        ) and not messagebox.askyesno(
             tr("Modelo experimental"),
             tr(
-                "O tipo e as propriedades podem não corresponder ao item real. Pode não funcionar ou impedir o carregamento. Adicionar mesmo assim?"
+                "O item pode não funcionar ou impedir que o save abra. Adicionar mesmo assim?"
             ),
             parent=self.root,
         ):
@@ -554,11 +562,35 @@ class App:
 
         for idx, guid in self.removals:
             result = remove_item(Save(result), idx, guid).raw
-        for fn, args, desc in self.extra.queue:
+        import advanced05 as profiles
+        import racial_features as rf
+        from repertoire_removal import remove_editor_repertoire, repertoire_key
+
+        # Resolve references before deleting class repertoires. A previous edit
+        # can also have removed an empty racial record and shifted list indices.
+        queue = sorted(
+            self.extra.queue, key=lambda op: op[0] == remove_editor_repertoire
+        )
+        for fn, args, desc in queue:
             try:
-                result = fn(Save(result), *args).raw
+                current = Save(result)
+                if fn in (rf.remove_spell, profiles.add_spell):
+                    hero, index = args[:2]
+                    key = repertoire_key(self.s, hero, index)
+                    matches = [
+                        r
+                        for r, _, _, _ in profiles.repertoire_info(current, hero)
+                        if repertoire_key(current, hero, r) == key
+                    ]
+                    if len(matches) != 1:
+                        raise ValueError(
+                            tr("Repertório ausente ou ambíguo. Confira a fila.")
+                        )
+                    args = (hero, matches[0], *args[2:])
+                result = fn(current, *args).raw
             except Exception as e:
                 raise ValueError(f"{desc}: {e}") from e
+        # Validate the final racial state, allowing remove-then-add replacements.
         for pos, (idx, guid) in enumerate(self.pending_items, 1):
             try:
                 result, _, _ = create_equipment(
@@ -693,7 +725,7 @@ class App:
         owned = {it["definition"] for h in self.s.heroes for it in h["items"]}
         self.save_report(
             "\n".join(
-                f'{name} | {guid} | {"no grupo" if guid in owned else "referência externa"}'
+                f'{name} | {guid} | {tr("no grupo" if guid in owned else "referência externa")}'
                 for guid, name in sorted(
                     self.catalog_items.items(), key=lambda x: x[1].lower()
                 )
@@ -941,7 +973,7 @@ class App:
                 advanced=self.advanced.get(),
                 natural_cap=self.selected_natural_cap(),
             )
-            self.build_export(changes, opts)
+            preview = Save(self.build_export(changes, opts))
         except Exception as e:
             messagebox.showerror(tr("Valores inválidos"), tr(str(e)))
             return
@@ -971,9 +1003,63 @@ class App:
             > self.s.heroes[j]["attrs"][k]["editable"]
         ]
         details += [
-            f"Excluir item {guid} de {self.s.heroes[idx]['name']}"
+            f"{self.s.heroes[idx]['name']} · {tr('Excluir item ')}{guid}"
             for idx, guid in self.removals
         ] + [desc for _, _, desc in self.extra.queue]
+        import racial_features as racial_data
+        import re
+
+        for j, hero in enumerate(preview.heroes):
+            if not any(
+                n == "MoveModeElfSylvanMoveSpeed"
+                or re.fullmatch(r"MoveModeMove[1-9][0-9]*", n)
+                for n in racial_data.racial(preview, j)
+            ):
+                details.insert(
+                    0,
+                    f"{hero['name']}: "
+                    + self.extra.racial_text(
+                        "Without a movement trait, this character may be unable to move.",
+                        "Sem um modo de movimento, o personagem pode ficar imóvel.",
+                    ),
+                )
+        import advanced05 as spell_data
+        from progression_check import warnings_for_hero
+        from repertoire_ui import preview_notes
+
+        for j, hero in enumerate(preview.heroes):
+            if set(changes.get(j, ())).intersection(ABILITIES) and (
+                spell_data.feats(self.s, j) != spell_data.feats(preview, j)
+                or racial_data.racial(self.s, j) != racial_data.racial(preview, j)
+            ):
+                details.insert(
+                    0,
+                    hero["name"]
+                    + " — "
+                    + self.extra.racial_text(
+                        "Ability scores change first. Feats and ancestry bonuses can change the final score.",
+                        "Os atributos mudam primeiro. Talentos e bônus raciais podem alterar o resultado.",
+                    ),
+                )
+            profiles = [
+                feature
+                for _, _, race, feature in spell_data.repertoire_info(preview, j)
+                if not race and feature in spell_data.spellcasting_profiles()
+            ]
+            if profiles:
+                for warning in preview_notes(preview, j) + warnings_for_hero(
+                    preview, j, i18n.LANG
+                ):
+                    details.insert(0, f"{hero['name']}: {warning}")
+            if len(profiles) > 1:
+                details.insert(
+                    0,
+                    f"{hero['name']}: "
+                    + self.extra.racial_text(
+                        "Multiple class repertoires may block level-up.",
+                        "Com múltiplos repertórios de classe, a evolução pode travar.",
+                    ),
+                )
         details += [
             f'{self.s.heroes[idx]["name"]}: adicionar {friendly(self.catalog_items[g])}'
             for idx, g in self.pending_items
@@ -1045,7 +1131,28 @@ class App:
             messagebox.showerror(tr("Falha"), tr(str(e)))
 
 
-if __name__ == "__main__":
+def main(argv=None):
+    parser = argparse.ArgumentParser(description="Open and edit a local Solasta save.")
+    parser.add_argument(
+        "save",
+        nargs="?",
+        help="optional .sav file to open on startup",
+    )
+    args = parser.parse_args(argv)
+    save_path = Path(args.save) if args.save else None
+    if save_path is not None:
+        if save_path.suffix.lower() != ".sav":
+            parser.error("save path must have a .sav extension")
+        if not save_path.is_file():
+            parser.error(f"save file does not exist: {save_path}")
+
     root = tk.Tk()
-    App(root)
+    app = App(root)
+    if save_path is not None:
+        app.open(save_path)
     root.mainloop()
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())

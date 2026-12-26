@@ -6,10 +6,57 @@ import unittest
 from pathlib import Path
 from unittest.mock import patch
 
-from editor_core import FormatError, Save, unpack
+from editor_core import FormatError, Save, chunk, field, i, string_field, tag, unpack
+from inventory import child, read_item, scalar_str
+from permanent_catalogs import catalog
+from wizard_spellbook import _spellbook_record
 
 
 class SafetyTests(unittest.TestCase):
+    def test_synthetic_spellbook_has_no_donor_data(self):
+        for names, pages in (([], 100), (["Sunburst", "MagicMissile"], 91)):
+            with self.subTest(names=names):
+                record = _spellbook_record(7001, 7002, names)
+                start, end = chunk(record, 0, "EquipedItem", len(record))
+                self.assertEqual(end, len(record))
+                item = read_item(record, 0, start, end, "0", "Mochila", 7002)
+                self.assertEqual(item["type"], "RulesetItemSpellbook")
+                self.assertEqual((item["guid"], item["bearer"]), (7001, 7002))
+                self.assertEqual(
+                    item["definition"], catalog("items")["Spellbook"]["guid"]
+                )
+                header = len(tag("EquipedItem")) + 8
+                self.assertEqual(
+                    string_field(record, header, start, "OwnerName")[2], ""
+                )
+                _, attributes, limit = child(record, start, end, "Attributes")
+                value = attributes + len(tag("ItemSpellbookPages"))
+                payload, _ = chunk(record, value, "Value", limit)
+                header = value + len(tag("Value")) + 8
+                for name in ("BaseValue", "CurrentValue"):
+                    self.assertEqual(
+                        i(record, field(record, header, payload, name, 4)), pages
+                    )
+                _, count, _ = child(record, start, end, "ScribedSpellsCount")
+                self.assertEqual(i(record, count), len(names))
+                for index, name in enumerate(sorted(names)):
+                    key = f"Spell.{index}"
+                    self.assertEqual(
+                        scalar_str(record, *child(record, start, end, key)), name
+                    )
+                    self.assertEqual(
+                        scalar_str(
+                            record, *child(record, start, end, key + "StringGuid")
+                        ),
+                        catalog("spells")[name]["guid"],
+                    )
+
+    def test_invalid_spellbook_writes_rejected(self):
+        with self.assertRaises(FormatError):
+            _spellbook_record(1001, 1002, ["MagicMissile", "MagicMissile"])
+        with self.assertRaises(FormatError):
+            _spellbook_record(1001, 1002, list(catalog("spells")))
+
     def test_non_gzip_rejected(self):
         with self.assertRaises(FormatError):
             unpack(b"not a save")
