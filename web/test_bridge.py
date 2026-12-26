@@ -196,7 +196,21 @@ class WorkerTests(unittest.TestCase):
     def request(self, key, method, raw=None, **options):
         message = json.dumps({"id": key, "method": method, **options})
         response = dispatch(message, raw)
-        return response if method == "export" else json.loads(response)
+        return response if method in ("export", "checkpoint") else json.loads(response)
+
+    def test_worker_recovery(self):
+        self.addCleanup(self.request, "r", "close")
+        raw = make_save()
+        original = self.request("r", "open", raw, language="en")["state"]
+        self.request("r", "apply", value={"type": "coins", "values": {"1": 1357}})
+        checkpoint = self.request("r", "checkpoint")
+        self.request("r", "close")
+        self.request("r", "open", raw, language="en")
+        recovered = self.request("r", "restore", checkpoint)
+        self.assertEqual(recovered["coins"][1], 1357)
+        self.assertTrue(recovered["dirty"])
+        self.assertFalse(recovered["undo"])
+        self.assertEqual(self.request("r", "reset"), original)
 
     def test_session_isolation(self):
         raw = make_save()

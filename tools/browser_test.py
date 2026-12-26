@@ -129,7 +129,19 @@ def exercise(page, base):
 
     tab(page, "stats")
     expect(page.locator("#Strength")).to_have_value("10")
+    page.locator("#Strength").fill("17")
+    page.locator("[data-action=download]").click()
+    expect(sheet).to_contain_text("Unapplied changes")
+    expect(sheet.locator("input[name=filename]")).to_have_count(0)
+    sheet.locator("[data-action=cancel]").click()
+    expect(page.locator("#Strength")).to_have_value("17")
+    page.locator("#xpValue").fill("350")
     submit(page, "abilities", "Strength", 18)
+    expect(page.locator("#xpValue")).to_have_value("350")
+    page.locator("[data-tab=campaign]").click()
+    expect(sheet).to_contain_text("Unapplied changes")
+    sheet.locator("button[type=submit]").click()
+    expect(page.locator("#coin1")).to_have_value("2")
     language(page, "pt")
     tab(page, "stats")
     expect(page.locator("#Strength")).to_have_value("18")
@@ -153,6 +165,18 @@ def exercise(page, base):
         Save(exported).data == Save(expected).data,
         "Downloaded save differs from core edits",
     )
+    page.locator("[data-action=close]").click()
+    expect(sheet).to_contain_text("Closing discards this working copy")
+    sheet.locator("[data-action=cancel]").click()
+    page.evaluate("window.stopEditorWorker()")
+    expect(sheet).to_contain_text("Undo history has been cleared")
+    sheet.locator("[data-action=cancel]").click()
+    expect(page.locator("[data-action=undo]")).to_be_disabled()
+    check(download(page, title) == exported, "Worker recovery changed the save")
+    page.locator("[data-action=reset]").click()
+    sheet.locator("button[type=submit]").click()
+    idle(page)
+    expect(page.locator("#Strength")).to_have_value("10")
     open_file(page, title + ".sav", exported)
     expect(page.locator("h1")).to_contain_text(title)
     idle(page)
@@ -188,6 +212,18 @@ def run(browser, base, width, height, mobile):
     try:
         audit(context, base, errors)
         page = context.new_page()
+        # Deliver a worker failure without crashing the browser or its test runner.
+        page.add_init_script(
+            """window.Worker = class extends Worker {
+              constructor(...args) {
+                super(...args);
+                window.stopEditorWorker = () => {
+                  this.terminate();
+                  this.dispatchEvent(new ErrorEvent("error"));
+                };
+              }
+            }"""
+        )
         page.set_default_timeout(60000)
         page.on("pageerror", lambda error: errors.append(str(error)))
         page.on("websocket", lambda ws: errors.append(f"Unexpected socket: {ws.url}"))

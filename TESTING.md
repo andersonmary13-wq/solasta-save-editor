@@ -41,7 +41,9 @@ python -m playwright install chromium
 python -c "import runpy,sys; sys.path[:0]=['web','tools']; runpy.run_path('tools/browser_test.py',run_name='__main__')" http://127.0.0.1:8000/
 ```
 
-The browser tests use synthetic files at 1366 × 768 and 375 × 812. They verify both languages and compare the downloaded save with the desktop engine. They also reject unexpected network requests.
+The browser tests use synthetic files at 1366 × 768 and 375 × 812. They verify both languages, check for unapplied edits and compare the downloaded save with the desktop engine. The tests also stop the worker, confirm that the recovered download matches the first one byte for byte and check that Reset restores the original. Unexpected network requests fail the test.
+
+Recovery works while the tab stays open. Restarting the worker clears the undo history. Closing or refreshing the tab clears all open saves, so keep the original and verify the download before leaving.
 
 Open [the local build](http://127.0.0.1:8000/). Try this check with two expendable copies of saves you own.
 

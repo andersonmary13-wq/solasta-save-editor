@@ -25,6 +25,14 @@ async function initialize() {
 
 let ready;
 let queue = Promise.resolve();
+function copyBytes(proxy) {
+  try {
+    return proxy.toJs().slice().buffer;
+  } finally {
+    proxy.destroy();
+  }
+}
+
 self.onmessage = ({ data }) => {
   queue = queue.then(async () => {
     const { serial, bytes, ...message } = data;
@@ -37,9 +45,21 @@ self.onmessage = ({ data }) => {
         bytes ? new Uint8Array(bytes) : undefined,
       );
       if (message.method === "export") {
-        const copy = result.toJs().slice();
-        result.destroy();
-        self.postMessage({ serial, result: copy.buffer }, [copy.buffer]);
+        const copy = copyBytes(result);
+        self.postMessage({ serial, result: copy }, [copy]);
+      } else if (["apply", "undo", "reset"].includes(message.method)) {
+        const state = JSON.parse(result);
+        const checkpoint = state.dirty
+          ? copyBytes(
+              dispatch(
+                JSON.stringify({ id: message.id, method: "checkpoint" }),
+              ),
+            )
+          : null;
+        self.postMessage(
+          { serial, result: state, checkpoint },
+          checkpoint ? [checkpoint] : [],
+        );
       } else {
         self.postMessage({ serial, result: JSON.parse(result) });
       }

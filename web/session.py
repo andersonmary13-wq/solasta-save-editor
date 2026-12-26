@@ -33,6 +33,10 @@ def dispatch(message, raw=None):
         )
     if method == "export":
         return context["export"](request["value"])
+    if method == "checkpoint":
+        return context["checkpoint"]()
+    if method == "restore":
+        return json.dumps(context["restore"](raw))
     if method == "apply":
         return json.dumps(context["apply"](request["value"]))
     if method in ("undo", "reset", "state"):

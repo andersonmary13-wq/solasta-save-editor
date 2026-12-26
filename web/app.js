@@ -1,4 +1,4 @@
-// All game data stays in this tab's worker. Only the language preference persists.
+// Game data stays in memory in this tab. Only the language preference persists.
 const repo = "https://github.com/andersonmary13-wq/solasta-save-editor";
 const folder =
   "%USERPROFILE%\\AppData\\LocalLow\\Tactical Adventures\\Solasta\\Saves";
@@ -81,7 +81,49 @@ const active = () => sessions.get(focusId);
 const hero = () => active().state.heroes[active().index];
 const catalog = () => active().catalogs;
 const label = (id) => active()?.labels[id]?.name || readable(id);
-const hasChanges = () => Array.from(sessions.values()).some((s) => s.unsaved);
+const hasChanges = () =>
+  selected.size ||
+  draftFields().length ||
+  Array.from(sessions.values()).some((s) => s.state.dirty);
+
+// Controls outside forms are usually filters. Only stack sizes also edit the file.
+function draftFields(except) {
+  return $$("form input, form select, [data-guid] input", content).filter(
+    (field) => {
+      if (except?.contains(field) || ["level", "advanced"].includes(field.id))
+        return false;
+      if (field.type === "checkbox")
+        return field.checked !== field.defaultChecked;
+      if (field.tagName === "SELECT")
+        return (
+          field.selectedIndex !==
+          Math.max(
+            0,
+            Array.from(field.options).findIndex((o) => o.defaultSelected),
+          )
+        );
+      return field.validity.badInput || field.value !== field.defaultValue;
+    },
+  );
+}
+
+function guardDraft(proceed) {
+  if (!selected.size && !draftFields().length) return proceed();
+  modal(
+    t("Unapplied changes", "Alterações pendentes"),
+    "<p>" +
+      t(
+        "Cancel to go back and apply your changes. If you discard them, they won’t be in the download.",
+        "Cancele para voltar e aplicar as alterações. Se descartá-las, elas ficarão fora da cópia.",
+      ) +
+      "</p>",
+    t("Discard changes", "Descartar alterações"),
+    () => {
+      render();
+      proceed();
+    },
+  );
+}
 
 function notify(message, persistent = false) {
   clearTimeout(timer);
@@ -131,22 +173,50 @@ function createWorker() {
   });
   instance.onmessage = ({ data }) => {
     if (pending?.serial !== data.serial) return;
+    if ("checkpoint" in data)
+      sessions.get(pending.id).checkpoint = data.checkpoint;
     if (data.error) pending.reject(new Error(data.error));
     else pending.resolve(data.result);
     pending = null;
   };
   instance.onerror = () => {
-    pending?.reject(new Error("runtime"));
+    const error = new Error(
+      sessions.size
+        ? t(
+            "The editor stopped. Your last applied changes are still in this tab. Try again. Undo history has been cleared.",
+            "O editor parou. As alterações aplicadas continuam nesta aba. Tente novamente. O histórico de desfazer foi limpo.",
+          )
+        : "runtime",
+    );
+    for (const s of sessions.values()) {
+      s.recover = true;
+      s.state.undo = 0;
+    }
+    const undo = $('[data-action="undo"]');
+    if (undo) undo.disabled = true;
+    if (pending) pending.reject(error);
+    else report(error);
     pending = null;
     instance.terminate();
     worker = null;
   };
   return instance;
 }
-function call(id, method, value, bytes) {
+async function call(id, method, value, bytes) {
+  const s = sessions.get(id);
+  if (s?.recover && method !== "close") {
+    const result = await send(id, "open", null, s.original.slice(0));
+    s.state = s.checkpoint
+      ? await send(id, "restore", null, s.checkpoint.slice(0))
+      : result.state;
+    s.recover = false;
+  }
+  return send(id, method, value, bytes);
+}
+function send(id, method, value, bytes) {
   worker ??= createWorker();
   return new Promise((resolve, reject) => {
-    pending = { resolve, reject, serial: ++serial };
+    pending = { resolve, reject, id, serial: ++serial };
     worker.postMessage(
       { id, method, language, value, bytes, serial },
       bytes ? [bytes] : [],
@@ -201,14 +271,15 @@ async function openFiles(files) {
         }
         const id = ++ids;
         try {
-          const data = await call(id, "open", null, await file.arrayBuffer());
+          const original = await file.arrayBuffer();
+          const data = await call(id, "open", null, original.slice(0));
           sessions.set(id, {
             ...data,
             id,
             filename: file.name,
             index: 0,
             tab: "stats",
-            unsaved: false,
+            original,
           });
           focusId = id;
         } catch (err) {
@@ -233,14 +304,34 @@ async function openFiles(files) {
     ),
   );
 }
-function change(value, method = "apply") {
+function change(value, method = "apply", submitted) {
   const s = active();
+  // Applying a form must not erase values typed in another form on the same page.
+  const remaining = submitted ? draftFields(submitted) : [];
   task(async () => {
     const y = window.scrollY;
     const state = await call(s.id, method, { hero: s.index, ...value });
     s.state = state;
-    s.unsaved = state.dirty;
     render();
+    for (const field of remaining) {
+      const guid = field.closest("[data-guid]")?.dataset.guid;
+      const next = guid
+        ? $$("[data-guid] input", content).find(
+            (el) => el.closest("[data-guid]").dataset.guid === guid,
+          )
+        : document.getElementById(field.id);
+      if (!next) continue;
+      if (field.type === "checkbox") next.checked = field.checked;
+      else next.value = field.value;
+    }
+    if (remaining.some((f) => f.form?.id === "abilities")) {
+      $("#advanced").checked = remaining.some(
+        (f) =>
+          f.form?.id === "abilities" &&
+          f.form.querySelector("#advanced").checked,
+      );
+      $("#advanced").dispatchEvent(new Event("change", { bubbles: true }));
+    }
     window.scrollTo(0, y);
     return method === "apply"
       ? t(
@@ -289,8 +380,7 @@ function download() {
           a.click();
           a.remove();
           setTimeout(() => URL.revokeObjectURL(url), 60000);
-          s.unsaved = false;
-          rail();
+          // A click cannot tell us whether the browser actually saved the file.
           return t(
             "Download started. Check your Downloads folder.",
             "Download iniciado. Confira a pasta Downloads.",
@@ -319,7 +409,7 @@ function rail() {
       .map(
         (s) => `<div class="session">
       <button data-action="session" data-id="${s.id}" class="rail-link" title="${esc(s.filename)}" ${focusId === s.id ? 'aria-current="page"' : ""}>
-        ${icon("file")}<span>${s.unsaved ? "• " : ""}${esc(s.filename)}</span></button>
+        ${icon("file")}<span>${s.state.dirty ? "• " : ""}${esc(s.filename)}</span></button>
       <button class="plain" data-action="close" data-id="${s.id}" aria-label="${t("Close", "Fechar")} ${esc(s.filename)}">${icon("x")}</button></div>`,
       )
       .join("");
@@ -933,11 +1023,11 @@ function closeSession(id) {
         worker = null;
       }
     });
-  if (sessions.get(id).unsaved)
+  if (sessions.get(id).state.dirty)
     confirmAction(
       t(
-        "Close without downloading your changes?",
-        "Fechar sem baixar as alterações?",
+        "Did you save your download? Closing discards this working copy.",
+        "Já salvou o arquivo baixado? Ao fechar, você perde esta cópia de trabalho.",
       ),
       close,
     );
@@ -975,6 +1065,29 @@ function traitsCommand(remove) {
 document.addEventListener("click", (event) => {
   const b = event.target.closest("button[data-action]");
   if (!b || busy) return;
+  const guarded = [
+    "home",
+    "session",
+    "close",
+    "pt",
+    "en",
+    "tab",
+    "hero",
+    "download",
+    "undo",
+    "reset",
+    "heal",
+    "attune",
+    "remove_item",
+    "batch",
+    "grant",
+    "starter",
+    "remove-rep",
+  ];
+  if (guarded.includes(b.dataset.action)) guardDraft(() => handleButton(b));
+  else handleButton(b);
+});
+function handleButton(b) {
   const action = b.dataset.action,
     id = Number(b.dataset.id),
     s = active();
@@ -1064,7 +1177,11 @@ document.addEventListener("click", (event) => {
     if (action === "quantity") {
       const field = $("input", row);
       if (field.reportValidity())
-        change({ type: action, guid, value: field.valueAsNumber });
+        change(
+          { type: action, guid, value: field.valueAsNumber },
+          "apply",
+          row,
+        );
     } else if (action === "attune")
       change({ type: action, guid, enable: !item.attuned });
     else if (action === "remove_item")
@@ -1085,7 +1202,7 @@ document.addEventListener("click", (event) => {
     "racial-spells": "racial",
   }[action];
   if (op && selected.size) magicCommand(op, { names: Array.from(selected) });
-});
+}
 content.addEventListener("change", (event) => {
   const e = event.target;
   if (e.name === "entry") {
@@ -1096,8 +1213,12 @@ content.addEventListener("change", (event) => {
   if (e.id === "level" && e.value)
     $("#xpValue").value = catalog().xp[Number(e.value)];
   if (e.id === "profile") {
-    active().feature = e.value;
-    render();
+    const next = e.value;
+    e.value = spellContext().feature;
+    guardDraft(() => {
+      active().feature = next;
+      render();
+    });
   }
   if (e.id === "scope" || e.id === "circle" || e.id === "filter") listEntries();
   if (e.id === "advanced" || e.id === "cap40") {
@@ -1118,6 +1239,7 @@ content.addEventListener("submit", (event) => {
   event.preventDefault();
   if (busy) return;
   const f = event.target;
+  const apply = (value) => change(value, "apply", f);
   if (f.id === "abilities") {
     const values = {};
     for (const k of catalog().abilities) {
@@ -1125,16 +1247,16 @@ content.addEventListener("submit", (event) => {
       if (n !== hero().abilities[k] || $("#cap40").checked) values[k] = n;
     }
     if (Object.keys(values).length)
-      change({
+      apply({
         type: f.id,
         values,
         advanced: $("#advanced").checked,
         cap40: $("#cap40").checked,
       });
   }
-  if (f.id === "xp") change({ type: "xp", value: $("#xpValue").valueAsNumber });
+  if (f.id === "xp") apply({ type: "xp", value: $("#xpValue").valueAsNumber });
   if (f.id === "coins")
-    change({
+    apply({
       type: "coins",
       values: Object.fromEntries(
         [0, 1, 3, 4].map((i) => [i, $("#coin" + i).valueAsNumber]),
@@ -1147,12 +1269,12 @@ content.addEventListener("submit", (event) => {
       catalog().items.find(
         (k) => label(k).toLowerCase() === name.toLowerCase(),
       );
-    if (id) change({ type: "add_item", name: id });
+    if (id) apply({ type: "add_item", name: id });
     else
       notify(t("Choose an item from the list.", "Escolha um item da lista."));
   }
   if (f.dataset.kind === "reputation")
-    change({
+    apply({
       type: "reputation",
       name: f.dataset.key,
       value: $("input", f).valueAsNumber,
@@ -1164,7 +1286,7 @@ content.addEventListener("submit", (event) => {
         "Alterar esta missão? Pular etapas pode bloquear a campanha.",
       ),
       () =>
-        change({
+        apply({
           type: "quest",
           name: f.dataset.key,
           status: $("select", f).value,
@@ -1174,7 +1296,7 @@ content.addEventListener("submit", (event) => {
 fileInput.onchange = () => {
   const files = Array.from(fileInput.files);
   fileInput.value = "";
-  if (files.length) openFiles(files);
+  if (files.length && !busy && !sheet.open) guardDraft(() => openFiles(files));
 };
 window.addEventListener("dragover", (event) => {
   event.preventDefault();
@@ -1186,8 +1308,8 @@ window.addEventListener("dragleave", (event) => {
 window.addEventListener("drop", (event) => {
   event.preventDefault();
   $("#drop")?.classList.remove("dragging");
-  if (!busy && !sheet.open && event.dataTransfer.files.length)
-    openFiles(Array.from(event.dataTransfer.files));
+  const files = Array.from(event.dataTransfer.files);
+  if (!busy && !sheet.open && files.length) guardDraft(() => openFiles(files));
 });
 window.addEventListener("beforeunload", (event) => {
   if (hasChanges() || busy) {

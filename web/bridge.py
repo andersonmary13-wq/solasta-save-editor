@@ -259,6 +259,18 @@ def state() -> dict:
     return _snapshot(_loaded(), _original, len(_history))
 
 
+def checkpoint() -> bytes:
+    """Keep the compressed file in the tab in case the worker stops."""
+    return _loaded().raw
+
+
+@_localized
+def restore(raw: bytes) -> dict:
+    """Recover the last applied edit while keeping Reset tied to the original."""
+    _loaded()
+    return _commit(Save(bytes(raw)), _original, [])
+
+
 @_localized
 def undo() -> dict:
     if not _history:
