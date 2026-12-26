@@ -36,7 +36,7 @@ python -m http.server --directory dist/site 8000 --bind 127.0.0.1
 For the automated tests in [GitHub Actions](.github/workflows/pages.yml), leave the local server running. In a second shell at the repository root, run the following commands.
 
 ```sh
-python -m pip install playwright==1.56.0
+python -m pip install playwright==1.66.1
 python -m playwright install chromium
 python -c "import runpy,sys; sys.path[:0]=['web','tools']; runpy.run_path('tools/browser_test.py',run_name='__main__')" http://127.0.0.1:8000/
 ```
