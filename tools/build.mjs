@@ -47,6 +47,7 @@ for (const file of [
   "app.js",
   "worker.js",
   "crown.webp",
+  "buy-me-a-coffee.png",
   "crest.svg",
 ]) {
   await copy("web/" + file);

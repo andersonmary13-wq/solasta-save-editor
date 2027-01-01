@@ -431,7 +431,13 @@ function rail() {
 function home() {
   return `<header class="heading"><div><h1>${t("Save files", "Saves de campanha")}</h1>
     <p translate="no">Solasta: Crown of the Magister</p></div>
-    <a class="btn" href="${repo}/releases/latest/download/SolastaSaveEditor.exe">${icon("down")}${t("Download for Windows", "Baixar para Windows")}</a></header>
+    <div class="home-actions">
+      <a class="coffee-link" href="https://www.buymeacoffee.com/andersonmada" target="_blank" rel="noopener noreferrer"
+        aria-label="${t("Buy me a coffee (opens in a new tab)", "Me pague um café (abre em nova aba)")}">
+        <img src="./buy-me-a-coffee.png" alt="Buy Me a Coffee" width="217" height="60" />
+      </a>
+      <a class="btn" href="${repo}/releases/latest/download/SolastaSaveEditor.exe">${icon("down")}${t("Download for Windows", "Baixar para Windows")}</a>
+    </div></header>
     <section class="landscape" id="drop">
       <h2 class="display">${t("Open a save", "Abrir um save")}</h2>
       <p>${t("Drop your .sav files here or choose them from your computer.", "Arraste seus arquivos .sav para cá ou escolha no computador.")}</p>

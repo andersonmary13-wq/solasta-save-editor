@@ -304,6 +304,7 @@ main {
   padding: clamp(28px, 5.1vh, 65px) var(--gap) 75px;
 }
 .heading,
+.home-actions,
 .line,
 .row,
 .controls,
@@ -324,6 +325,28 @@ main {
 }
 .heading p {
   margin-top: 5px;
+}
+.coffee-link img {
+  display: block;
+  width: 154px;
+  height: auto;
+  max-width: 100%;
+}
+.coffee-link:hover {
+  filter: brightness(1.08);
+}
+@media (max-width: 620px) {
+  .home-actions {
+    gap: 10px;
+  }
+  .home-actions .btn {
+    padding-inline: 10px;
+    gap: 5px;
+  }
+  .coffee-link img {
+    width: 136px;
+    height: auto;
+  }
 }
 .landscape {
   position: relative;
